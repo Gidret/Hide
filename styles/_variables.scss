@@ -1,0 +1,61 @@
+@use 'helpers' as *;
+
+:root {
+    // Цветовая палитра тёмная тема + зелёный акцент
+    --color-primary: #228e5d;          
+    --color-primary-hover: #28a76d;    
+    --color-primary-light: rgba(34, 142, 93, 0.16);
+    --color-accent: #00ba78;           
+
+    --color-dark: #272727;             
+    --color-dark-surface: #2d2d2d;     
+    --color-elevated: #363636;         
+    --color-body-bg: #1a1a1a;          
+
+    --color-text-main: #e0e0e0;        
+    --color-text-secondary: #8c8c8c;   
+    --color-text-light: #ffffff;       
+
+    // Статусы и уведомления
+    --color-success: #2bad72;          
+    --color-warning: #f5a623;          
+    --color-danger: #e53935;           
+
+    // Шрифты
+    --font-family-headings: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-family-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+    // Размеры шрифтов
+    --font-size-sm:   #{rem(14)};      
+    --font-size-base: #{rem(16)};      
+    --font-size-lg:   #{rem(18)};      
+    --font-size-h2:   #{rem(25.6)};    
+    --font-size-h1:   #{rem(35.2)};    
+
+    // Отступы
+    --spacing-xs: #{rem(4)};           
+    --spacing-sm: #{rem(8)};           
+    --spacing-md: #{rem(16)};          
+    --spacing-lg: #{rem(24)};          
+    --spacing-xl: #{rem(40)};          
+    --spacing-xxl: #{rem(1600)};       
+
+    // Скругления
+    --border-radius-sm:   #{rem(6)};   
+    --border-radius-md:   #{rem(10)};  
+    --border-radius-lg:   #{rem(16)};  
+    --border-radius-full: #{rem(9999)}; 
+
+    // Тени и границы
+    --border-color-light: #363636;
+    --shadow-sm: 0 #{rem(2)} #{rem(8)} rgba(0, 0, 0, 0.28);
+    --shadow-md: 0 #{rem(6)} #{rem(16)} rgba(0, 0, 0, 0.38);
+    --shadow-lg: 0 #{rem(12)} #{rem(32)} rgba(0, 0, 0, 0.5);
+
+    // Переходы и анимации
+    --transition-duration: 0.2s;
+    --transition-normal: 0.3s ease;
+
+    --container-width: #{rem(1600)};
+    --container-padding-x: #{rem(16)}; 
+}
