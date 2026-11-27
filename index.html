@@ -1,12 +1,393 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="">
-    <title></title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Лента — Форум-блог</title>
+  <link rel="stylesheet" href="styles/main.css" />
+  <script type="module" defer src="js/main.js"></script>
 </head>
 <body>
-    
+  <header class="header" data-header>
+    <div class="header__inner container">
+      <div class="header__left">
+        <!-- 1. Лого -->
+        <a class="header__logo" href="index.html" aria-label="На главную">
+          <svg class="header__logo-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+            <rect width="28" height="28" rx="6" fill="currentColor" />
+          </svg>
+        </a>
+
+        <!-- 2. Навигация: Соц. сети форума, Другое -->
+        <nav class="header__nav" aria-label="Навигация по сайту">
+          <ul class="header__nav-list">
+            <li class="header__nav-item header__nav-item--has-dropdown" data-dropdown>
+              <button
+                class="header__nav-link header__nav-link--dropdown"
+                type="button"
+                aria-expanded="false"
+                data-dropdown-toggle
+              >
+                <span>Соц. сети</span>
+                <span class="header__caret" aria-hidden="true">⌄</span>
+              </button>
+              <ul class="header__dropdown" hidden data-dropdown-menu>
+                <li class="header__dropdown-item">
+                  <a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer">
+                    Telegram
+                  </a>
+                </li>
+                <li class="header__dropdown-item">
+                  <a class="header__dropdown-link" href="https://discord.com/" target="_blank" rel="noopener noreferrer">
+                    Discord
+                  </a>
+                </li>
+                <li class="header__dropdown-item">
+                  <a class="header__dropdown-link" href="https://vk.com/" target="_blank" rel="noopener noreferrer">
+                    VK
+                  </a>
+                </li>
+              </ul>
+            </li>
+
+            <li class="header__nav-item header__nav-item--has-dropdown" data-dropdown>
+              <button
+                class="header__nav-link header__nav-link--dropdown header__nav-link--dot"
+                type="button"
+                aria-expanded="false"
+                data-dropdown-toggle
+              >
+                <span>Другое</span>
+                <span class="header__caret" aria-hidden="true">⌄</span>
+              </button>
+              <ul class="header__dropdown" hidden data-dropdown-menu>
+                <li class="header__dropdown-item">
+                  <a class="header__dropdown-link" href="notifications.html">
+                    Уведомления
+                    <span class="header__dropdown-badge" data-unread-count>1</span>
+                  </a>
+                </li>
+                <li class="header__dropdown-item">
+                  <button class="header__dropdown-link" type="button" data-open-modal="create-post">
+                    Создать статью
+                  </button>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- 3. Поисковик по названиям статей по центру -->
+      <form class="header__search search-box" role="search" data-header-search-form>
+        <label class="visually-hidden" for="header-search-input">Поиск по названиям статей</label>
+        <span class="search-box__icon" aria-hidden="true">🔍</span>
+        <input
+          class="search-box__input"
+          id="header-search-input"
+          type="search"
+          name="q"
+          placeholder="Найти статью..."
+          autocomplete="off"
+          data-feed-search
+        />
+      </form>
+
+      <!-- 4. Быстрые иконки + Кнопки входа и регистрации справа -->
+      <div class="header__user-panel" data-header-auth>
+        <a class="header__icon-btn" href="notifications.html" aria-label="Уведомления">
+          <span class="header__icon" aria-hidden="true">🔔</span>
+          <span class="header__counter" data-unread-count>1</span>
+        </a>
+
+        <div class="header__auth-buttons">
+          <a class="header__auth-btn header__auth-btn--login" href="profile.html#login" data-open-auth="login">
+            Войти
+          </a>
+          <a class="header__auth-btn header__auth-btn--register" href="profile.html#register" data-open-auth="register">
+            Регистрация
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main container">
+    <div class="layout">
+      <!-- Левый сайдбар с темами и разделами -->
+      <aside class="sidebar" aria-label="Разделы и темы статей" data-sidebar>
+        <div class="sidebar__top">
+          <button
+            class="sidebar__create-btn button button--primary"
+            type="button"
+            data-open-modal="create-post"
+          >
+            Создать статью
+          </button>
+
+          <div class="sidebar__filter-search">
+            <label class="visually-hidden" for="sidebar-topic-search">Поиск по темам</label>
+            <input
+              class="sidebar__search-input"
+              id="sidebar-topic-search"
+              type="search"
+              placeholder="Поиск темы..."
+              autocomplete="off"
+              data-topic-search
+            />
+          </div>
+        </div>
+
+        <ul class="sidebar__nav">
+          <li class="sidebar__item">
+            <button class="sidebar__link is-active" type="button" data-topic="all">
+              <span class="sidebar__link-icon" aria-hidden="true">💬</span>
+              <span class="sidebar__link-text">Все статьи</span>
+            </button>
+          </li>
+          <li class="sidebar__item">
+            <button class="sidebar__link" type="button" data-feed-filter="my">
+              <span class="sidebar__link-icon" aria-hidden="true">≡</span>
+              <span class="sidebar__link-text">Мои статьи</span>
+            </button>
+          </li>
+          <li class="sidebar__item">
+            <button class="sidebar__link" type="button" data-feed-filter="read">
+              <span class="sidebar__link-icon" aria-hidden="true">👁</span>
+              <span class="sidebar__link-text">Прочитанные</span>
+            </button>
+          </li>
+          <li class="sidebar__item">
+            <button class="sidebar__link" type="button" data-feed-filter="bookmarks">
+              <span class="sidebar__link-icon" aria-hidden="true">🔖</span>
+              <span class="sidebar__link-text">Закладки</span>
+            </button>
+          </li>
+        </ul>
+
+        <div class="sidebar__group" data-topic-group="main">
+          <h2 class="sidebar__group-title">Основная категория</h2>
+          <ul class="sidebar__list">
+            <li class="sidebar__item">
+              <button class="sidebar__link" type="button" data-topic="Разработка">
+                <span class="sidebar__link-icon" aria-hidden="true">💻</span>
+                <span class="sidebar__link-text">Разработка</span>
+              </button>
+            </li>
+            <li class="sidebar__item">
+              <button class="sidebar__link" type="button" data-topic="Безопасность">
+                <span class="sidebar__link-icon" aria-hidden="true">🛡</span>
+                <span class="sidebar__link-text">Безопасность</span>
+              </button>
+            </li>
+            <li class="sidebar__item">
+              <button class="sidebar__link" type="button" data-topic="Гайды">
+                <span class="sidebar__link-icon" aria-hidden="true">📘</span>
+                <span class="sidebar__link-text">Гайды</span>
+              </button>
+            </li>
+            <li class="sidebar__item">
+              <button class="sidebar__link" type="button" data-topic="Обсуждение">
+                <span class="sidebar__link-icon" aria-hidden="true">💭</span>
+                <span class="sidebar__link-text">Обсуждение</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <div class="sidebar__group" data-topic-group="custom">
+          <h2 class="sidebar__group-title">Свои темы</h2>
+          <ul class="sidebar__list" data-custom-topics-list></ul>
+        </div>
+      </aside>
+
+      <section class="feed" aria-labelledby="feed-heading" data-feed>
+        <div class="feed__top">
+          <h1 class="feed__title visually-hidden" id="feed-heading">Лента статей</h1>
+
+          <div class="feed-controls" data-feed-controls>
+            <div class="feed-controls__sort" role="group" aria-label="Сортировка статей">
+              <button class="feed-controls__sort-btn is-active" type="button" data-sort="new">
+                Сначала новые
+              </button>
+              <button class="feed-controls__sort-btn" type="button" data-sort="old">
+                Сначала старые
+              </button>
+              <button class="feed-controls__sort-btn" type="button" data-sort="popular">
+                Популярные
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="feed__list" data-feed-list>
+          <article class="post-card" data-post-id="101" data-author-id="7" data-following="false">
+            <div class="post-card__header">
+              <div class="post-card__author">
+                <a class="post-card__author-link" href="profile.html?user=7">
+                  <img
+                    class="post-card__avatar"
+                    src="assets/images/avatar-default.png"
+                    alt="Аватар пользователя mrlarp"
+                    width="32"
+                    height="32"
+                  />
+                  <span class="post-card__username">mrlarp</span>
+                </a>
+                <button class="post-card__follow-btn" type="button" data-action="follow" data-user-id="7">
+                  Подписаться
+                </button>
+              </div>
+
+              <div class="post-card__meta">
+                <span class="post-card__topic">Разработка</span>
+                <time class="post-card__date" datetime="2026-11-27T16:40:00Z">27 ноя, 16:40</time>
+              </div>
+            </div>
+
+            <div class="post-card__body">
+              <h2 class="post-card__title">
+                <a class="post-card__title-link" href="post.html?id=101">
+                  Как устроена архитектура форума и мини-блога
+                </a>
+              </h2>
+              <p class="post-card__excerpt">
+                Краткий обзор разделов ленты, карточек публикаций, системы уведомлений и личного кабинета пользователя.
+              </p>
+            </div>
+
+            <div class="post-card__footer">
+              <div class="post-card__actions">
+                <button
+                  class="post-card__action"
+                  type="button"
+                  data-action="like"
+                  aria-pressed="false"
+                >
+                  <span class="post-card__action-label">Лайк</span>
+                  <span class="post-card__action-count" data-likes-count>24</span>
+                </button>
+
+                <button
+                  class="post-card__action"
+                  type="button"
+                  data-action="comment"
+                  aria-label="Открыть комментарии"
+                >
+                  <span class="post-card__action-label">Комментарии</span>
+                  <span class="post-card__action-count" data-comments-count>8</span>
+                </button>
+
+                <button
+                  class="post-card__action"
+                  type="button"
+                  data-action="repost"
+                  aria-pressed="false"
+                >
+                  <span class="post-card__action-label">Репост</span>
+                  <span class="post-card__action-count" data-reposts-count>3</span>
+                </button>
+              </div>
+
+              <div class="post-card__stats">
+                <span class="post-card__views" data-views-count>410 просмотров</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="feed__empty" hidden data-feed-empty>По вашему запросу ничего не найдено.</p>
+
+        <div class="feed__loader" data-scroll-sentinel>
+          <span class="feed__loader-text" data-loader-text>Подгрузка статей...</span>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <p class="footer__copy">FORUM BLOG — платформа статей и обсуждений</p>
+    </div>
+  </footer>
+
+  <!-- Модальное окно: пользователь не вошёл в аккаунт -->
+  <div class="modal" id="modal-auth-required" hidden data-modal="auth-required">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="auth-required-title">
+      <button class="modal__close" type="button" aria-label="Закрыть окно" data-close-modal>×</button>
+      <h2 class="modal__title" id="auth-required-title">Вы не вошли в аккаунт</h2>
+      <p class="modal__description">
+        Читать статьи можно без аккаунта, но ставить лайки, делать репосты и оставлять комментарии доступно только после входа.
+      </p>
+      <div class="modal__actions">
+        <a class="button button--primary" href="profile.html#login">Войти в аккаунт</a>
+        <a class="button button--secondary" href="profile.html#register">Зарегистрироваться</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно: создание новой статьи -->
+  <div class="modal" id="modal-create-post" hidden data-modal="create-post">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="create-post-title">
+      <button class="modal__close" type="button" aria-label="Закрыть окно" data-close-modal>×</button>
+      <h2 class="modal__title" id="create-post-title">Новая статья</h2>
+
+      <form class="post-form" data-create-post-form>
+        <div class="post-form__field">
+          <label class="post-form__label" for="post-title">Заголовок статьи</label>
+          <input
+            class="post-form__input"
+            id="post-title"
+            type="text"
+            name="title"
+            required
+            placeholder="Введите заголовок"
+          />
+        </div>
+
+        <div class="post-form__field">
+          <label class="post-form__label" for="post-topic-select">Тема статьи</label>
+          <select class="post-form__select" id="post-topic-select" name="topic" required data-topic-select>
+            <option value="" selected disabled>Выберите тему</option>
+            <option value="Разработка">Разработка</option>
+            <option value="Безопасность">Безопасность</option>
+            <option value="Гайды">Гайды</option>
+            <option value="Обсуждение">Обсуждение</option>
+            <option value="__custom__">Своя тема...</option>
+          </select>
+        </div>
+
+        <div class="post-form__field" hidden data-custom-topic-field>
+          <label class="post-form__label" for="post-custom-topic">Название своей темы</label>
+          <input
+            class="post-form__input"
+            id="post-custom-topic"
+            type="text"
+            name="customTopic"
+            placeholder="Укажите тему"
+          />
+        </div>
+
+        <div class="post-form__field">
+          <label class="post-form__label" for="post-content">Текст статьи</label>
+          <textarea
+            class="post-form__textarea"
+            id="post-content"
+            name="content"
+            rows="6"
+            required
+            placeholder="Напишите содержание статьи..."
+          ></textarea>
+        </div>
+
+        <div class="post-form__actions">
+          <button class="button button--primary" type="submit">Опубликовать</button>
+          <button class="button button--secondary" type="button" data-close-modal>Отмена</button>
+        </div>
+      </form>
+    </div>
+  </div>
 </body>
 </html>

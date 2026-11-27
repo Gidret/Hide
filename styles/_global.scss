@@ -113,3 +113,22 @@ button{
         }
     }
 }
+
+.layout {
+    display: flex;
+    align-items: flex-start;
+    column-gap: rem(16);
+    padding-block: rem(12);
+
+    @include mobile {
+        flex-direction: column;
+        row-gap: rem(10);
+        padding-block: rem(10);
+    }
+
+    .feed {
+        flex: 1 1 auto;
+        min-width: 0;
+        width: 100%;
+    }
+}

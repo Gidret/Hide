@@ -2,3 +2,9 @@
 @use 'global';
 @use 'variables';
 @use 'utils';
+
+
+@use 'blocks/header';
+@use 'blocks/search-box';
+@use 'blocks/sidebar';
+@use 'blocks/post-card';

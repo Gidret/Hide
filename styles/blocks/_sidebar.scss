@@ -1,0 +1,193 @@
+@use '../helpers' as *;
+
+.sidebar {
+    flex: 0 0 rem(210);
+    width: rem(210);
+    max-width: rem(210);
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    row-gap: rem(10);
+    padding-block: rem(2);
+    background: transparent;
+    align-self: flex-start;
+    position: sticky;
+    top: rem(58);
+    max-height: calc(100vh - rem(68));
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-elevated) transparent;
+
+    &::-webkit-scrollbar {
+        width: rem(4);
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background-color: var(--color-elevated);
+        border-radius: var(--border-radius-full);
+    }
+
+    @include laptop {
+        flex-basis: rem(190);
+        width: rem(190);
+        max-width: rem(190);
+    }
+
+    @include mobile {
+        position: static;
+        flex: none;
+        width: 100%;
+        max-width: 100%;
+        max-height: none;
+        row-gap: rem(8);
+    }
+
+    &__top {
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(6);
+    }
+
+    &__create-btn {
+        width: 100%;
+        height: rem(32);
+        padding-inline: rem(10);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: var(--font-size-sm);
+        font-weight: 600;
+        color: var(--color-text-light);
+        background-color: var(--color-primary);
+        border: none;
+        border-radius: var(--border-radius-sm);
+        cursor: pointer;
+
+        @include hover {
+            background-color: var(--color-primary-hover);
+        }
+    }
+
+    &__filter-search {
+        width: 100%;
+    }
+
+    &__search-input {
+        width: 100%;
+        height: rem(30);
+        padding: rem(4) rem(8);
+        font-size: var(--font-size-sm);
+        color: var(--color-text-main);
+        background-color: var(--color-dark-surface);
+        border: rem(1) solid var(--border-color-light);
+        border-radius: var(--border-radius-sm);
+
+        &::placeholder {
+            color: var(--color-text-secondary);
+        }
+
+        @include hover {
+            border-color: var(--color-elevated);
+        }
+
+        &:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            background-color: var(--color-body-bg);
+        }
+    }
+
+    &__nav,
+    &__list {
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(1);
+    }
+
+    &__group {
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(3);
+        padding-top: rem(8);
+
+        &:empty {
+            display: none;
+        }
+
+        &-title {
+            padding-inline: rem(6);
+            margin-bottom: rem(2);
+            font-size: rem(11.5);
+            font-weight: 500;
+            color: var(--color-text-secondary);
+        }
+    }
+
+    &__item {
+        width: 100%;
+        min-width: 0;
+
+        &.is-hidden {
+            display: none;
+        }
+    }
+
+    &__link {
+        display: flex;
+        align-items: center;
+        column-gap: rem(7);
+        width: 100%;
+        min-width: 0;
+        min-height: rem(28);
+        padding: rem(4) rem(8);
+        font-size: var(--font-size-sm);
+        font-weight: 400;
+        color: var(--color-text-secondary);
+        background: transparent;
+        border: none;
+        border-radius: var(--border-radius-sm);
+        text-align: left;
+        cursor: pointer;
+
+        @include hover {
+            color: var(--color-text-main);
+            background-color: var(--color-dark-surface);
+        }
+
+        &.is-active {
+            color: var(--color-text-light);
+            font-weight: 500;
+            background-color: var(--color-primary-light);
+
+            .sidebar__link-icon,
+            .sidebar__link-count {
+                color: var(--color-accent);
+            }
+        }
+
+        &-icon {
+            flex-shrink: 0;
+            width: rem(15);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: rem(12.5);
+            color: var(--color-text-secondary);
+        }
+
+        &-text {
+            flex: 1;
+            min-width: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        &-count {
+            flex-shrink: 0;
+            font-size: rem(11);
+            color: var(--color-text-secondary);
+        }
+    }
+}
