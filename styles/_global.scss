@@ -7,12 +7,12 @@ html{
 }
 
 body{
-    @include fluid-text(18, 24);
+    @include fluid-text(16, 15);
 
     display: flex;
     flex-direction: column;
     font-family: var(--font-family-body);
-    letter-spacing: -0.03em;
+    letter-spacing: -0.01em;
     color: var(--color-text-secondary);
     background-color: var(--color-body-bg);
 }
@@ -36,6 +36,7 @@ h2, .h2,
 h3, .h3{
     font-family: var(--font-family-headings);
     font-weight: 500;
+    letter-spacing: -0.03em;
 }
 
 h4, .h4,
@@ -107,7 +108,7 @@ button{
         &::before{
             content: '';
 
-            @include abs-center;
+            @include abs-y;
             @include square(#{rem(44)});
         }
     }
