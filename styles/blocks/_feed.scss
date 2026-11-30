@@ -1,0 +1,106 @@
+@use '../helpers' as *;
+
+.feed {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+
+    &__top {
+        margin-bottom: rem(12);
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(12);
+
+        @include mobile {
+            row-gap: rem(10);
+        }
+    }
+
+    &__empty {
+        padding: rem(30) rem(20);
+        text-align: center;
+        font-size: rem(13.5);
+        color: var(--color-text-secondary);
+        background-color: rgba(255, 255, 255, 0.015);
+        border: rem(1) dashed #3a3a3a;
+        border-radius: var(--border-radius-md);
+        animation: feed-fade 0.25s ease;
+
+        &::before {
+            content: '🔍';
+            display: block;
+            margin-bottom: rem(8);
+            font-size: rem(22);
+            opacity: 0.6;
+        }
+    }
+
+    &__loader {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        column-gap: rem(14);
+        padding: rem(20) 0 rem(8);
+        font-size: rem(12.5);
+        color: var(--color-text-secondary);
+
+        &::before {
+            content: '';
+            @include square(rem(6));
+            flex-shrink: 0;
+            border-radius: var(--border-radius-full);
+            background-color: var(--color-accent);
+            box-shadow:
+                rem(12) 0 0 rgba(0, 186, 120, 0.55),
+                rem(24) 0 0 rgba(0, 186, 120, 0.25);
+            margin-right: rem(24);
+            animation: feed-dots 0.9s ease-in-out infinite alternate;
+        }
+
+        &-text {
+            font-variant-numeric: tabular-nums;
+        }
+    }
+}
+
+@keyframes feed-dots {
+    to {
+        background-color: rgba(0, 186, 120, 0.25);
+        box-shadow:
+            rem(12) 0 0 rgba(0, 186, 120, 0.55),
+            rem(24) 0 0 var(--color-accent);
+    }
+}
+
+@keyframes feed-fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Скроллбар страницы в палитре сайта */
+html {
+    scrollbar-width: thin;
+    scrollbar-color: #3a3a3a var(--color-body-bg);
+}
+
+::-webkit-scrollbar {
+    width: rem(10);
+    height: rem(10);
+}
+
+::-webkit-scrollbar-track {
+    background-color: var(--color-body-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #363636;
+    border: rem(2) solid var(--color-body-bg);
+    border-radius: var(--border-radius-full);
+
+    @include hover {
+        background-color: rgba(0, 186, 120, 0.5);
+    }
+}

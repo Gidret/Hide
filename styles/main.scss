@@ -9,4 +9,7 @@
 @use 'blocks/sidebar';
 @use 'blocks/post-card';
 @use 'blocks/feed-controls';
-@use 'blocks/_recently-viewed.scss';
+@use 'blocks/recently-viewed.scss';
+@use 'blocks/create-post.scss';
+@use 'blocks/feed.scss';
+@use 'blocks/auth-required.scss';

@@ -36,23 +36,82 @@
                 <span>Соц. сети</span>
                 <span class="header__caret" aria-hidden="true">⌄</span>
               </button>
-              <ul class="header__dropdown" hidden data-dropdown-menu>
-                <li class="header__dropdown-item">
-                  <a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer">
-                    Telegram
-                  </a>
-                </li>
-                <li class="header__dropdown-item">
-                  <a class="header__dropdown-link" href="https://discord.com/" target="_blank" rel="noopener noreferrer">
-                    Discord
-                  </a>
-                </li>
-                <li class="header__dropdown-item">
-                  <a class="header__dropdown-link" href="https://vk.com/" target="_blank" rel="noopener noreferrer">
-                    VK
-                  </a>
-                </li>
-              </ul>
+
+              <div class="header__dropdown header__dropdown--grid" data-dropdown-menu>
+                <div class="header__dropdown-section">
+                  <h3 class="header__dropdown-heading">Официальные</h3>
+                  <ul class="header__dropdown-list">
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="img/logo.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">HIDETEAM</span>
+                        <span class="header__dropdown-dot" aria-hidden="true"></span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="img/logo.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">HDM</span>
+                        <span class="header__dropdown-tag header__dropdown-tag--danger">SCAM</span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="img/logo.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">HIDE DEV BLOG</span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://vk.com/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="assets/images/avatar-default.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">Группа ВКонтакте</span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://youtube.com/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="assets/images/avatar-default.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">YouTube канал</span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="img/logo.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">HIDE TG чат</span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://discord.com/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="img/logo.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">Discord сервер</span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="assets/images/avatar-default.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">УЛЬТА</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="header__dropdown-section">
+                  <h3 class="header__dropdown-heading">Сообщество</h3>
+                  <ul class="header__dropdown-list">
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="assets/images/avatar-default.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">ХРОНИКИ CMOGATIREIY</span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="assets/images/avatar-default.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">HD</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
             </li>
 
             <li class="header__nav-item header__nav-item--has-dropdown" data-dropdown>
@@ -65,23 +124,81 @@
                 <span>Другое</span>
                 <span class="header__caret" aria-hidden="true">⌄</span>
               </button>
-              <ul class="header__dropdown" hidden data-dropdown-menu>
-                <li class="header__dropdown-item">
-                  <a class="header__dropdown-link" href="notifications.html">
-                    Уведомления
-                    <span class="header__dropdown-badge" data-unread-count>1</span>
-                  </a>
-                </li>
-                <li class="header__dropdown-item">
-                  <button class="header__dropdown-link" type="button" data-open-modal="create-post">
-                    Создать статью
-                  </button>
-                </li>
-              </ul>
+
+              <div class="header__dropdown" data-dropdown-menu>
+                <ul class="header__dropdown-list">
+                  <li class="header__dropdown-item">
+                    <a class="header__dropdown-link" href="support.html">
+                      <span class="header__dropdown-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                      </span>
+                      <span class="header__dropdown-label">Не пришли деньги?</span>
+                    </a>
+                  </li>
+                  <li class="header__dropdown-item">
+                    <a class="header__dropdown-link" href="help.html">
+                      <span class="header__dropdown-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="4.93" y1="4.93" x2="9.17" y2="9.17"/><line x1="14.83" y1="14.83" x2="19.07" y2="19.07"/><line x1="14.83" y1="9.17" x2="19.07" y2="4.93"/><line x1="4.93" y1="19.07" x2="9.17" y2="14.83"/></svg>
+                      </span>
+                      <span class="header__dropdown-label">Нужна помощь</span>
+                    </a>
+                  </li>
+                  <li class="header__dropdown-item">
+                    <a class="header__dropdown-link" href="faq.html">
+                      <span class="header__dropdown-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                      </span>
+                      <span class="header__dropdown-label">FAQ</span>
+                    </a>
+                  </li>
+                  <li class="header__dropdown-item">
+                    <a class="header__dropdown-link" href="rules.html">
+                      <span class="header__dropdown-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                      </span>
+                      <span class="header__dropdown-label">Правила форума</span>
+                    </a>
+                  </li>
+                  <li class="header__dropdown-item">
+                    <a class="header__dropdown-link" href="changelog.html">
+                      <span class="header__dropdown-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="16 12 12 8 8 12"/><line x1="12" y1="16" x2="12" y2="8"/></svg>
+                      </span>
+                      <span class="header__dropdown-label">Изменения на сайте</span>
+                      <span class="header__dropdown-dot" aria-hidden="true"></span>
+                    </a>
+                  </li>
+                  <li class="header__dropdown-item">
+                    <a class="header__dropdown-link" href="ads.html">
+                      <span class="header__dropdown-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l19-9v20L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+                      </span>
+                      <span class="header__dropdown-label">Реклама</span>
+                    </a>
+                  </li>
+                  <li class="header__dropdown-item">
+                    <a class="header__dropdown-link" href="notifications.html">
+                      <span class="header__dropdown-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                      </span>
+                      <span class="header__dropdown-label">Уведомления</span>
+                      <span class="header__dropdown-badge" data-unread-count>1</span>
+                    </a>
+                  </li>
+                  <li class="header__dropdown-item">
+                    <button class="header__dropdown-link" type="button" data-open-modal="create-post">
+                      <span class="header__dropdown-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                      </span>
+                      <span class="header__dropdown-label">Создать статью</span>
+                    </button>
+                  </li>
+                </ul>
+              </div>
             </li>
           </ul>
         </nav>
-      </div>
+        </div>
 
       <!-- 3. Поисковик по названиям статей по центру -->
       <form class="header__search search-box" role="search" data-header-search-form>
@@ -118,7 +235,7 @@
           </a>
         </div>
       </div>
-    </div>
+
   </header>
 
       <section class="recently-viewed" data-recently-viewed aria-label="Недавно просмотренные темы">
@@ -551,91 +668,198 @@
           </div>
 
         <div class="feed__list" data-feed-list>
-          <article class="post-card" data-post-id="101" data-author-id="7" data-following="false">
-            <div class="post-card__header">
-              <div class="post-card__author">
-                <a class="post-card__author-link" href="profile.html?user=7">
-                  <img
-                    class="post-card__avatar"
-                    src="assets/images/avatar-default.png"
-                    alt="Аватар пользователя mrlarp"
-                    width="22"
-                    height="22"
-                  />
-                  <span class="post-card__username">mrlarp</span>
-                </a>
-                <span class="post-card__topic">Разработка</span>
-              </div>
+  <article class="post-card" data-post-id="101" data-author-id="7" data-following="false">
+    <div class="post-card__header">
+      <div class="post-card__author">
+        <a class="post-card__author-link" href="profile.html?user=7">
+          <img class="post-card__avatar" src="assets/images/avatar-default.png" alt="Аватар пользователя mrlarp" width="22" height="22" />
+          <span class="post-card__username">mrlarp</span>
+        </a>
+        <span class="post-card__topic">Разработка</span>
+      </div>
+      <div class="post-card__meta">
+        <time class="post-card__date" datetime="2026-11-27T16:40:00Z">27.11.2026 (поднята 27.11.2026)</time>
+      </div>
+    </div>
+    <div class="post-card__body">
+      <h2 class="post-card__title">
+        <a class="post-card__title-link" href="post.html?id=101">Как устроена архитектура форума и мини-блога</a>
+      </h2>
+      <p class="post-card__excerpt">Краткий обзор разделов ленты, карточек публикаций, системы уведомлений и личного кабинета пользователя.</p>
+      <details class="post-card__spoiler">
+        <summary class="post-card__spoiler-summary">Спойлер / детали</summary>
+        <div class="post-card__spoiler-content">Дополнительные технические заметки и ссылки по разделу.</div>
+      </details>
+      <button class="post-card__expand" type="button" data-post-expand>Нажмите, чтобы раскрыть...</button>
+    </div>
+    <div class="post-card__footer">
+      <div class="post-card__actions">
+  <button class="post-card__action" type="button" data-action="like" aria-pressed="false">
+    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M4.46 21.0795C3.86 21.0795 3.56 21.0795 3.3 21.0095C2.95607 20.9197 2.64228 20.7399 2.39094 20.4885C2.13959 20.2372 1.95978 19.9234 1.87 19.5795C1.81 19.3395 1.81 19.0295 1.81 18.4295V12.8795C1.81 12.2795 1.81 11.9695 1.87 11.7195C1.95978 11.3755 2.13959 11.0618 2.39094 10.8104C2.64228 10.5591 2.95607 10.3793 3.3 10.2895C3.55 10.2295 3.85 10.2295 4.46 10.2295L4.75 10.2395C4.8349 10.2633 4.91199 10.3091 4.97346 10.3724C5.03493 10.4356 5.07858 10.5139 5.1 10.5995C5.11333 10.6528 5.12 10.7495 5.12 10.8895V20.4195C5.12 20.5528 5.11333 20.6495 5.1 20.7095C5.07705 20.7932 5.03271 20.8695 4.97135 20.9308C4.90998 20.9922 4.8337 21.0365 4.75 21.0595C4.68 21.0795 4.61 21.0795 4.45 21.0795M13.45 21.0695H9.92C8.97 21.0695 8.5 21.0695 8.21 20.7895C7.91 20.4895 7.91 20.0195 7.91 19.0795V10.9295C7.91 10.3995 7.91 10.1295 7.97 9.88947C8.03 9.64947 8.17 9.38947 8.45 8.85947C8.8 8.18947 9.23 7.29947 9.43 6.56947C9.59 6.03947 9.66 5.45947 9.69 4.91947C9.74 3.89947 9.77 3.38947 10.1 3.11947C10.43 2.82947 10.81 2.87947 11.57 2.96947C12.45 3.06947 13.4 3.37947 13.87 4.16947C14.4 5.06947 14.42 6.36947 14.27 7.53947C14.1 8.91947 14.02 9.60947 14.32 9.93947C14.62 10.2695 15.23 10.2795 16.47 10.2795H17.27C20.06 10.2795 21.45 10.2795 22.04 11.1895C22.63 12.1095 22.06 13.3795 20.92 15.9195L20.73 16.3395C19.71 18.6395 19.19 19.7795 18.2 20.4195C17.21 21.0595 15.96 21.0695 13.45 21.0695Z" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span class="post-card__action-count" data-likes-count>24</span>
+  </button>
 
-              <div class="post-card__meta">
-                <time class="post-card__date" datetime="2026-11-27T16:40:00Z">27.11.2026 (поднята 27.11.2026)</time>
-              </div>
-            </div>
+  <button class="post-card__action" type="button" data-action="comment" aria-label="Открыть комментарии">
+    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M14 19C17.771 19 19.657 19 20.828 17.828C21.999 16.656 22 14.771 22 11C22 7.229 22 5.343 20.828 4.172C19.656 3.001 17.771 3 14 3H10C6.229 3 4.343 3 3.172 4.172C2.001 5.344 2 7.229 2 11C2 14.771 2 16.657 3.172 17.828C3.825 18.482 4.7 18.771 6 18.898" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M14 19C12.764 19 11.402 19.5 10.159 20.145C8.161 21.182 7.162 21.701 6.67 21.37C6.178 21.039 6.271 20.015 6.458 17.966L6.5 17.5" stroke-width="2" stroke="currentColor" stroke-linecap="round"/>
+    </svg>
+    <span class="post-card__action-count" data-comments-count>8</span>
+  </button>
 
-            <div class="post-card__body">
-              <h2 class="post-card__title">
-                <a class="post-card__title-link" href="post.html?id=101">
-                  Как устроена архитектура форума и мини-блога
-                </a>
-              </h2>
-              <p class="post-card__excerpt">
-                Краткий обзор разделов ленты, карточек публикаций, системы уведомлений и личного кабинета пользователя.
-              </p>
-
-              <details class="post-card__spoiler">
-                <summary class="post-card__spoiler-summary">Спойлер / детали</summary>
-                <div class="post-card__spoiler-content">
-                  Дополнительные технические заметки и ссылки по разделу.
-                </div>
-              </details>
-
-              <button class="post-card__expand" type="button" data-post-expand>
-                Нажмите, чтобы раскрыть...
-              </button>
-            </div>
-
-            <div class="post-card__footer">
-              <div class="post-card__actions">
-                <button class="post-card__action" type="button" data-action="like" aria-pressed="false">
-                  <span class="post-card__action-icon" aria-hidden="true">👍</span>
-                  <span class="post-card__action-count" data-likes-count>24</span>
-                </button>
-
-                <button class="post-card__action" type="button" data-action="comment" aria-label="Открыть комментарии">
-                  <span class="post-card__action-icon" aria-hidden="true">💬</span>
-                  <span class="post-card__action-count" data-comments-count>8</span>
-                </button>
-
-                <button class="post-card__action" type="button" data-action="repost" aria-pressed="false">
-                  <span class="post-card__action-icon" aria-hidden="true">🔁</span>
-                  <span class="post-card__action-count" data-reposts-count>3</span>
-                </button>
-              </div>
-
-              <div class="post-card__stats">
-                <span class="post-card__views" data-views-count>410 просмотров</span>
-              </div>
-            </div>
-
-            <div class="post-card__comment-preview">
-              <img
-                class="post-card__comment-preview-avatar"
-                src="assets/images/avatar-default.png"
-                alt=""
-                width="24"
-                height="24"
-              />
-              <div class="post-card__comment-preview-content">
-                <div class="post-card__comment-preview-head">
-                  <span class="post-card__comment-preview-author">user_dev</span>
-                  <span class="post-card__comment-preview-time">33c</span>
-                </div>
-                <p class="post-card__comment-preview-text">Отличная база, дальше удобно навешивать API.</p>
-              </div>
-            </div>
-          </article>
+  <button class="post-card__action" type="button" data-action="repost" aria-pressed="false">
+    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M8 18.5H12.5C15.787 18.5 17.431 18.5 18.538 17.592C18.7407 17.4253 18.9253 17.2407 19.092 17.038C20 15.93 20 14.288 20 11M16 5.5H11.5C8.213 5.5 6.569 5.5 5.462 6.408C5.25965 6.57409 5.07409 6.75965 4.908 6.962C4 8.07 4 9.712 4 13" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M13.5 2C13.5 2 17 4.578 17 5.5C17 6.422 13.5 9 13.5 9M10.5 15C10.5 15 7 17.578 7 18.5C7 19.422 10.5 22 10.5 22" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span class="post-card__action-count" data-reposts-count>34</span>
+  </button>
+</div>
+      <div class="post-card__stats">
+        <span class="post-card__views" data-views-count>410 просмотров</span>
+      </div>
+    </div>
+    <div class="post-card__comment-preview">
+      <img class="post-card__comment-preview-avatar" src="assets/images/avatar-default.png" alt="" width="24" height="24" />
+      <div class="post-card__comment-preview-content">
+        <div class="post-card__comment-preview-head">
+          <span class="post-card__comment-preview-author">user_dev33c</span>
+          <span class="post-card__comment-preview-time">2 ч. назад</span>
         </div>
+        <p class="post-card__comment-preview-text">Отличная база, дальше удобно навешивать API.</p>
+      </div>
+    </div>
+  </article>
 
+  <article class="post-card" data-post-id="102" data-author-id="12" data-following="false">
+    <div class="post-card__header">
+      <div class="post-card__author">
+        <a class="post-card__author-link" href="profile.html?user=12">
+          <img class="post-card__avatar" src="assets/images/avatar-default.png" alt="Аватар пользователя aimlock_228" width="22" height="22" />
+          <span class="post-card__username">aimlock_228</span>
+        </a>
+        <span class="post-card__topic">Counter-Strike 2</span>
+      </div>
+      <div class="post-card__meta">
+        <time class="post-card__date" datetime="2026-11-29T10:15:00Z">29.11.2026</time>
+      </div>
+    </div>
+    <div class="post-card__body">
+      <h2 class="post-card__title">
+        <a class="post-card__title-link" href="post.html?id=102">Гайд по Counter-Strike 2: раскладки и тактики</a>
+      </h2>
+      <p class="post-card__excerpt">Свежий разбор смоков на Mirage и Anubis, тайминги пиков и экономика пистолетных раундов после патча.</p>
+      <button class="post-card__expand" type="button" data-post-expand>Нажмите, чтобы раскрыть...</button>
+    </div>
+    <div class="post-card__footer">
+      <div class="post-card__actions">
+  <button class="post-card__action" type="button" data-action="like" aria-pressed="false" data-auth-required="like">
+    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M4.46 21.0795C3.86 21.0795 3.56 21.0795 3.3 21.0095C2.95607 20.9197 2.64228 20.7399 2.39094 20.4885C2.13959 20.2372 1.95978 19.9234 1.87 19.5795C1.81 19.3395 1.81 19.0295 1.81 18.4295V12.8795C1.81 12.2795 1.81 11.9695 1.87 11.7195C1.95978 11.3755 2.13959 11.0618 2.39094 10.8104C2.64228 10.5591 2.95607 10.3793 3.3 10.2895C3.55 10.2295 3.85 10.2295 4.46 10.2295L4.75 10.2395C4.8349 10.2633 4.91199 10.3091 4.97346 10.3724C5.03493 10.4356 5.07858 10.5139 5.1 10.5995C5.11333 10.6528 5.12 10.7495 5.12 10.8895V20.4195C5.12 20.5528 5.11333 20.6495 5.1 20.7095C5.07705 20.7932 5.03271 20.8695 4.97135 20.9308C4.90998 20.9922 4.8337 21.0365 4.75 21.0595C4.68 21.0795 4.61 21.0795 4.45 21.0795M13.45 21.0695H9.92C8.97 21.0695 8.5 21.0695 8.21 20.7895C7.91 20.4895 7.91 20.0195 7.91 19.0795V10.9295C7.91 10.3995 7.91 10.1295 7.97 9.88947C8.03 9.64947 8.17 9.38947 8.45 8.85947C8.8 8.18947 9.23 7.29947 9.43 6.56947C9.59 6.03947 9.66 5.45947 9.69 4.91947C9.74 3.89947 9.77 3.38947 10.1 3.11947C10.43 2.82947 10.81 2.87947 11.57 2.96947C12.45 3.06947 13.4 3.37947 13.87 4.16947C14.4 5.06947 14.42 6.36947 14.27 7.53947C14.1 8.91947 14.02 9.60947 14.32 9.93947C14.62 10.2695 15.23 10.2795 16.47 10.2795H17.27C20.06 10.2795 21.45 10.2795 22.04 11.1895C22.63 12.1095 22.06 13.3795 20.92 15.9195L20.73 16.3395C19.71 18.6395 19.19 19.7795 18.2 20.4195C17.21 21.0595 15.96 21.0695 13.45 21.0695Z" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span class="post-card__action-count" data-likes-count>24</span>
+  </button>
+
+  <button class="post-card__action" type="button" data-action="comment" aria-label="Открыть комментарии">
+    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M14 19C17.771 19 19.657 19 20.828 17.828C21.999 16.656 22 14.771 22 11C22 7.229 22 5.343 20.828 4.172C19.656 3.001 17.771 3 14 3H10C6.229 3 4.343 3 3.172 4.172C2.001 5.344 2 7.229 2 11C2 14.771 2 16.657 3.172 17.828C3.825 18.482 4.7 18.771 6 18.898" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M14 19C12.764 19 11.402 19.5 10.159 20.145C8.161 21.182 7.162 21.701 6.67 21.37C6.178 21.039 6.271 20.015 6.458 17.966L6.5 17.5" stroke-width="2" stroke="currentColor" stroke-linecap="round"/>
+    </svg>
+    <span class="post-card__action-count" data-comments-count>8</span>
+  </button>
+
+  <button class="post-card__action" type="button" data-action="repost" aria-pressed="false">
+    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M8 18.5H12.5C15.787 18.5 17.431 18.5 18.538 17.592C18.7407 17.4253 18.9253 17.2407 19.092 17.038C20 15.93 20 14.288 20 11M16 5.5H11.5C8.213 5.5 6.569 5.5 5.462 6.408C5.25965 6.57409 5.07409 6.75965 4.908 6.962C4 8.07 4 9.712 4 13" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M13.5 2C13.5 2 17 4.578 17 5.5C17 6.422 13.5 9 13.5 9M10.5 15C10.5 15 7 17.578 7 18.5C7 19.422 10.5 22 10.5 22" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span class="post-card__action-count" data-reposts-count>34</span>
+  </button>
+</div>
+      <div class="post-card__stats">
+        <span class="post-card__views" data-views-count>96 просмотров</span>
+      </div>
+    </div>
+    <div class="post-card__comment-preview">
+      <img class="post-card__comment-preview-avatar" src="assets/images/avatar-default.png" alt="" width="24" height="24" />
+      <div class="post-card__comment-preview-content">
+        <div class="post-card__comment-preview-head">
+          <span class="post-card__comment-preview-author">s1mple_fan</span>
+          <span class="post-card__comment-preview-time">40 мин. назад</span>
+        </div>
+        <p class="post-card__comment-preview-text">Раскладки топ, добавил в закладки.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="post-card" data-post-id="103" data-author-id="3" data-following="false">
+    <div class="post-card__header">
+      <div class="post-card__author">
+        <a class="post-card__author-link" href="profile.html?user=3">
+          <img class="post-card__avatar" src="assets/images/avatar-default.png" alt="Аватар пользователя skintrader" width="22" height="22" />
+          <span class="post-card__username">skintrader</span>
+        </a>
+        <span class="post-card__topic">Торговля</span>
+      </div>
+      <div class="post-card__meta">
+        <time class="post-card__date" datetime="2026-11-22T09:00:00Z">22.11.2026</time>
+      </div>
+    </div>
+    <div class="post-card__body">
+      <h2 class="post-card__title">
+        <a class="post-card__title-link" href="post.html?id=103">Торговля скинами — как не попасть на скам</a>
+      </h2>
+      <p class="post-card__excerpt">Проверка гаранта, красные флаги в переписке и безопасные сделки через посредников форума.</p>
+      <details class="post-card__spoiler">
+        <summary class="post-card__spoiler-summary">Спойлер / чек-лист</summary>
+        <div class="post-card__spoiler-content">Никогда не переходи в «личный Telegram гаранта» — сверяй ID на форуме.</div>
+      </details>
+      <button class="post-card__expand" type="button" data-post-expand>Нажмите, чтобы раскрыть...</button>
+    </div>
+    <div class="post-card__footer">
+      <div class="post-card__actions">
+  <button class="post-card__action" type="button" data-action="like" aria-pressed="false">
+    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M4.46 21.0795C3.86 21.0795 3.56 21.0795 3.3 21.0095C2.95607 20.9197 2.64228 20.7399 2.39094 20.4885C2.13959 20.2372 1.95978 19.9234 1.87 19.5795C1.81 19.3395 1.81 19.0295 1.81 18.4295V12.8795C1.81 12.2795 1.81 11.9695 1.87 11.7195C1.95978 11.3755 2.13959 11.0618 2.39094 10.8104C2.64228 10.5591 2.95607 10.3793 3.3 10.2895C3.55 10.2295 3.85 10.2295 4.46 10.2295L4.75 10.2395C4.8349 10.2633 4.91199 10.3091 4.97346 10.3724C5.03493 10.4356 5.07858 10.5139 5.1 10.5995C5.11333 10.6528 5.12 10.7495 5.12 10.8895V20.4195C5.12 20.5528 5.11333 20.6495 5.1 20.7095C5.07705 20.7932 5.03271 20.8695 4.97135 20.9308C4.90998 20.9922 4.8337 21.0365 4.75 21.0595C4.68 21.0795 4.61 21.0795 4.45 21.0795M13.45 21.0695H9.92C8.97 21.0695 8.5 21.0695 8.21 20.7895C7.91 20.4895 7.91 20.0195 7.91 19.0795V10.9295C7.91 10.3995 7.91 10.1295 7.97 9.88947C8.03 9.64947 8.17 9.38947 8.45 8.85947C8.8 8.18947 9.23 7.29947 9.43 6.56947C9.59 6.03947 9.66 5.45947 9.69 4.91947C9.74 3.89947 9.77 3.38947 10.1 3.11947C10.43 2.82947 10.81 2.87947 11.57 2.96947C12.45 3.06947 13.4 3.37947 13.87 4.16947C14.4 5.06947 14.42 6.36947 14.27 7.53947C14.1 8.91947 14.02 9.60947 14.32 9.93947C14.62 10.2695 15.23 10.2795 16.47 10.2795H17.27C20.06 10.2795 21.45 10.2795 22.04 11.1895C22.63 12.1095 22.06 13.3795 20.92 15.9195L20.73 16.3395C19.71 18.6395 19.19 19.7795 18.2 20.4195C17.21 21.0595 15.96 21.0695 13.45 21.0695Z" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span class="post-card__action-count" data-likes-count>24</span>
+  </button>
+
+  <button class="post-card__action" type="button" data-action="comment" aria-label="Открыть комментарии">
+    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M14 19C17.771 19 19.657 19 20.828 17.828C21.999 16.656 22 14.771 22 11C22 7.229 22 5.343 20.828 4.172C19.656 3.001 17.771 3 14 3H10C6.229 3 4.343 3 3.172 4.172C2.001 5.344 2 7.229 2 11C2 14.771 2 16.657 3.172 17.828C3.825 18.482 4.7 18.771 6 18.898" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M14 19C12.764 19 11.402 19.5 10.159 20.145C8.161 21.182 7.162 21.701 6.67 21.37C6.178 21.039 6.271 20.015 6.458 17.966L6.5 17.5" stroke-width="2" stroke="currentColor" stroke-linecap="round"/>
+    </svg>
+    <span class="post-card__action-count" data-comments-count>8</span>
+  </button>
+
+  <button class="post-card__action" type="button" data-action="repost" aria-pressed="false">
+    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M8 18.5H12.5C15.787 18.5 17.431 18.5 18.538 17.592C18.7407 17.4253 18.9253 17.2407 19.092 17.038C20 15.93 20 14.288 20 11M16 5.5H11.5C8.213 5.5 6.569 5.5 5.462 6.408C5.25965 6.57409 5.07409 6.75965 4.908 6.962C4 8.07 4 9.712 4 13" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M13.5 2C13.5 2 17 4.578 17 5.5C17 6.422 13.5 9 13.5 9M10.5 15C10.5 15 7 17.578 7 18.5C7 19.422 10.5 22 10.5 22" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span class="post-card__action-count" data-reposts-count>34</span>
+  </button>
+</div>
+      <div class="post-card__stats">
+        <span class="post-card__views" data-views-count>2 410 просмотров</span>
+      </div>
+    </div>
+    <div class="post-card__comment-preview">
+      <img class="post-card__comment-preview-avatar" src="assets/images/avatar-default.png" alt="" width="24" height="24" />
+      <div class="post-card__comment-preview-content">
+        <div class="post-card__comment-preview-head">
+          <span class="post-card__comment-preview-author">trade_guru</span>
+          <span class="post-card__comment-preview-time">5 ч. назад</span>
+        </div>
+        <p class="post-card__comment-preview-text">Гарант с форума — единственный нормальный вариант.</p>
+      </div>
+    </div>
+  </article>
+</div>
+        
         <p class="feed__empty" hidden data-feed-empty>По вашему запросу ничего не найдено.</p>
 
         <div class="feed__loader" data-scroll-sentinel>
@@ -747,5 +971,475 @@
       </form>
     </div>
   </div>
+
+  <!-- Модалка создания статьи: шаг 1 (выбор раздела) и шаг 2 (форма) -->
+  <div class="create-post-modal" id="create-post-modal" data-create-post-modal hidden>
+    <div class="create-post-modal__backdrop" data-close-create-post></div>
+
+    <div class="create-post-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="create-post-title">
+      <!-- ШАГ 1: ВЫБОР РАЗДЕЛА -->
+      <div class="section-picker" data-step="picker">
+        <div class="section-picker__header">
+          <div class="section-picker__titles">
+            <h2 class="section-picker__title" id="create-post-title">Выбор раздела</h2>
+            <p class="section-picker__subtitle">Выберите раздел для создания темы</p>
+          </div>
+          <button
+            class="section-picker__close"
+            type="button"
+            aria-label="Закрыть окно"
+            data-close-create-post
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="section-picker__body">
+          <div class="section-picker__search">
+            <span class="section-picker__search-icon" aria-hidden="true">🔍</span>
+            <input
+              class="section-picker__search-input"
+              type="search"
+              placeholder="Поиск"
+              aria-label="Поиск раздела"
+              data-section-search
+            />
+          </div>
+
+
+          <!-- Основная категория -->
+          <section class="section-picker__group">
+            <h3 class="section-picker__group-title">Основная категория</h3>
+            <div class="section-picker__grid">
+              <button class="section-card" type="button" data-select-section="Основная категория / Халява|Халява">
+                <span class="section-card__icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_805_4)"><path d="M3 2.5C3 1.83696 3.26339 1.20107 3.73223 0.732233C4.20107 0.263392 4.83696 0 5.5 0C6.16304 0 6.79893 0.263392 7.26777 0.732233C7.73661 1.20107 8 1.83696 8 2.5C8 1.83696 8.26339 1.20107 8.73223 0.732233C9.20107 0.263392 9.83696 0 10.5 0C11.163 0 11.7989 0.263392 12.2678 0.732233C12.7366 1.20107 13 1.83696 13 2.5V2.506C13 2.576 13 2.776 12.962 3H15C15.2652 3 15.5196 3.10536 15.7071 3.29289C15.8946 3.48043 16 3.73478 16 4V5C16 5.26522 15.8946 5.51957 15.7071 5.70711C15.5196 5.89464 15.2652 6 15 6H1C0.734784 6 0.48043 5.89464 0.292893 5.70711C0.105357 5.51957 0 5.26522 0 5V4C0 3.73478 0.105357 3.48043 0.292893 3.29289C0.48043 3.10536 0.734784 3 1 3H3.038C3.01173 2.83666 2.99902 2.67143 3 2.506V2.5ZM4.068 3H7V2.5C7 2.30302 6.9612 2.10796 6.88582 1.92597C6.81044 1.74399 6.69995 1.57863 6.56066 1.43934C6.42137 1.30005 6.25601 1.18956 6.07403 1.11418C5.89204 1.0388 5.69698 1 5.5 1C5.30302 1 5.10796 1.0388 4.92597 1.11418C4.74399 1.18956 4.57863 1.30005 4.43934 1.43934C4.30005 1.57863 4.18956 1.74399 4.11418 1.92597C4.0388 2.10796 4 2.30302 4 2.5C4 2.585 4.002 2.774 4.045 2.93L4.068 3ZM9 3H11.932L11.955 2.93C11.998 2.774 12 2.585 12 2.5C12 2.10218 11.842 1.72064 11.5607 1.43934C11.2794 1.15804 10.8978 1 10.5 1C10.1022 1 9.72064 1.15804 9.43934 1.43934C9.15804 1.72064 9 2.10218 9 2.5V3ZM15 7V14.5C15 14.8978 14.842 15.2794 14.5607 15.5607C14.2794 15.842 13.8978 16 13.5 16H9V7H15ZM2.5 16C2.10218 16 1.72064 15.842 1.43934 15.5607C1.15804 15.2794 1 14.8978 1 14.5V7H7V16H2.5Z" fill="currentColor"/></g></svg></span>
+                <span class="section-card__label">Халява</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Основная категория / Торговля|Торговля">
+                <span class="section-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 8L8 7C8 4.79086 9.79086 3 12 3C14.2091 3 16 4.79086 16 7L16 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3.58579 7.58579C3 8.17157 3 9.11438 3 11V14C3 17.7712 3 19.6569 4.17157 20.8284C5.34315 22 7.22876 22 11 22H13C16.7712 22 18.6569 22 19.8284 20.8284C21 19.6569 21 17.7712 21 14V11C21 9.11438 21 8.17157 20.4142 7.58579C19.8284 7 18.8856 7 17 7H7C5.11438 7 4.17157 7 3.58579 7.58579ZM8 12V14C8 14.5523 8.44772 15 9 15C9.55228 15 10 14.5523 10 14V12C10 11.4477 9.55228 11 9 11C8.44772 11 8 11.4477 8 12ZM14 12V14C14 14.5523 14.4477 15 15 15C15.5523 15 16 14.5523 16 14V12C16 11.4477 15.5523 11 15 11C14.4477 11 14 11.4477 14 12Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/></svg></span>
+                <span class="section-card__label">Торговля</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Основная категория / Работа и услуги|Работа и услуги">
+                <span class="section-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 2C8.34315 2 7 3.34315 7 5V5.00068C5.92115 5.00539 5.32954 5.04261 4.88886 5.33706C4.67048 5.48298 4.48298 5.67048 4.33706 5.88886C4 6.39331 4 7.09554 4 8.5V18C4 19.8856 4 20.8284 4.58579 21.4142C5.17157 22 6.11438 22 8 22H16C17.8856 22 18.8284 22 19.4142 21.4142C20 20.8284 20 19.8856 20 18V8.5C20 7.09554 20 6.39331 19.6629 5.88886C19.517 5.67048 19.3295 5.48298 19.1111 5.33706C18.6705 5.04261 18.0789 5.00539 17 5.00068V5C17 3.34315 15.6569 2 14 2H10ZM10 5C10 4.44772 10.4477 4 11 4H13C13.5523 4 14 4.44772 14 5C14 5.55228 13.5523 6 13 6H11C10.4477 6 10 5.55228 10 5ZM14 16C14 15.4477 13.5523 15 13 15H9C8.44772 15 8 15.4477 8 16C8 16.5523 8.44772 17 9 17H13C13.5523 17 14 16.5523 14 16ZM16 12C16 11.4477 15.5523 11 15 11H9C8.44772 11 8 11.4477 8 12C8 12.5523 8.44772 13 9 13H15C15.5523 13 16 12.5523 16 12Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/></svg></span>
+                <span class="section-card__label">Работа и услуги</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Основная категория / Арбитраж|Арбитраж">
+                <span class="section-card__icon" aria-hidden="true"><svg width="14" height="12" viewBox="0 0 14 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12.5 0C12.6326 0 12.7598 0.0526785 12.8536 0.146447C12.9473 0.240215 13 0.367392 13 0.5C13 0.632608 12.9473 0.759785 12.8536 0.853553C12.7598 0.947321 12.6326 1 12.5 1H12.238L13.964 5.314C13.9877 5.37314 14 5.43627 14 5.5C14 6.16304 13.7366 6.79893 13.2678 7.26777C12.7989 7.73661 12.163 8 11.5 8C10.837 8 10.2011 7.73661 9.73223 7.26777C9.26339 6.79893 9 6.16304 9 5.5C9.00004 5.43627 9.01226 5.37314 9.036 5.314L10.762 1H7.5V9H10.5C10.8978 9 11.2794 9.15804 11.5607 9.43934C11.842 9.72064 12 10.1022 12 10.5C12 10.8978 11.842 11.2794 11.5607 11.5607C11.2794 11.842 10.8978 12 10.5 12H3.5C3.10218 12 2.72064 11.842 2.43934 11.5607C2.15804 11.2794 2 10.8978 2 10.5C2 10.1022 2.15804 9.72064 2.43934 9.43934C2.72064 9.15804 3.10218 9 3.5 9H6.5V1H3.238L4.964 5.314C4.98774 5.37314 4.99996 5.43627 5 5.5C5 6.16304 4.73661 6.79893 4.26777 7.26777C3.79893 7.73661 3.16304 8 2.5 8C1.83696 8 1.20107 7.73661 0.732233 7.26777C0.263392 6.79893 0 6.16304 0 5.5C3.70011e-05 5.43627 0.0122563 5.37314 0.036 5.314L1.762 1H1.5C1.36739 1 1.24021 0.947321 1.14645 0.853553C1.05268 0.759785 1 0.632608 1 0.5C1 0.367392 1.05268 0.240215 1.14645 0.146447C1.24021 0.0526785 1.36739 0 1.5 0H12.5ZM1.238 5H3.762L2.5 1.845L1.238 5ZM10.238 5H12.762L11.5 1.845L10.238 5Z" fill="currentColor"/></svg></span>
+                <span class="section-card__label">Арбитраж</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Тематическая категория -->
+          <section class="section-picker__group">
+            <h3 class="section-picker__group-title">Тематическая категория</h3>
+            <div class="section-picker__grid">
+              <button class="section-card" type="button" data-select-section="Тематическая категория / Тематические вопросы|Тематические вопросы">
+                <span class="section-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_808_51)"><path d="M14 19.5V16.5C14 16.3542 13.9531 16.2344 13.8594 16.1406C13.7656 16.0469 13.6458 16 13.5 16H10.5C10.3542 16 10.2344 16.0469 10.1406 16.1406C10.0469 16.2344 10 16.3542 10 16.5V19.5C10 19.6458 10.0469 19.7656 10.1406 19.8594C10.2344 19.9531 10.3542 20 10.5 20H13.5C13.6458 20 13.7656 19.9531 13.8594 19.8594C13.9531 19.7656 14 19.6458 14 19.5ZM18 9C18 8.08333 17.7109 7.23438 17.1328 6.45312C16.5547 5.67188 15.8333 5.06771 14.9688 4.64062C14.1042 4.21354 13.2188 4 12.3125 4C9.78125 4 7.84896 5.10938 6.51562 7.32812C6.35938 7.57812 6.40104 7.79688 6.64062 7.98438L8.70312 9.54688C8.77604 9.60938 8.875 9.64062 9 9.64062C9.16667 9.64062 9.29688 9.57812 9.39062 9.45312C9.94271 8.74479 10.3906 8.26562 10.7344 8.01562C11.0885 7.76562 11.5365 7.64062 12.0781 7.64062C12.5781 7.64062 13.0234 7.77604 13.4141 8.04688C13.8047 8.31771 14 8.625 14 8.96875C14 9.36458 13.8958 9.68229 13.6875 9.92188C13.4792 10.1615 13.125 10.3958 12.625 10.625C11.9688 10.9167 11.3672 11.3672 10.8203 11.9766C10.2734 12.5859 10 13.2396 10 13.9375V14.5C10 14.6458 10.0469 14.7656 10.1406 14.8594C10.2344 14.9531 10.3542 15 10.5 15H13.5C13.6458 15 13.7656 14.9531 13.8594 14.8594C13.9531 14.7656 14 14.6458 14 14.5C14 14.3021 14.112 14.0443 14.3359 13.7266C14.5599 13.4089 14.8438 13.151 15.1875 12.9531C15.5208 12.7656 15.776 12.6172 15.9531 12.5078C16.1302 12.3984 16.3698 12.2161 16.6719 11.9609C16.974 11.7057 17.2057 11.4557 17.3672 11.2109C17.5286 10.9661 17.6745 10.651 17.8047 10.2656C17.9349 9.88021 18 9.45833 18 9ZM24 12C24 14.1771 23.4635 16.1849 22.3906 18.0234C21.3177 19.862 19.862 21.3177 18.0234 22.3906C16.1849 23.4635 14.1771 24 12 24C9.82292 24 7.8151 23.4635 5.97656 22.3906C4.13802 21.3177 2.68229 19.862 1.60938 18.0234C0.536458 16.1849 0 14.1771 0 12C0 9.82292 0.536458 7.8151 1.60938 5.97656C2.68229 4.13802 4.13802 2.68229 5.97656 1.60938C7.8151 0.536458 9.82292 0 12 0C14.1771 0 16.1849 0.536458 18.0234 1.60938C19.862 2.68229 21.3177 4.13802 22.3906 5.97656C23.4635 7.8151 24 9.82292 24 12Z" fill="currentColor"/></g></svg></span>
+                <span class="section-card__label">Тематические вопросы</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Тематическая категория / Статьи|Статьи">
+                <span class="section-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2V7L12 7.05441C11.9999 7.47848 11.9998 7.8906 12.0455 8.23052C12.097 8.61372 12.2226 9.051 12.5858 9.41421C12.949 9.77743 13.3863 9.90295 13.7695 9.95447C14.1094 10.0002 14.5215 10.0001 14.9456 10H15L20 10V16C20 18.8284 20 20.2426 19.1213 21.1213C18.2426 22 16.8284 22 14 22H10C7.17157 22 5.75736 22 4.87868 21.1213C4 20.2426 4 18.8284 4 16V8C4 5.17157 4 3.75736 4.87868 2.87868C5.75736 2 7.17157 2 10 2H12ZM14 2.00462V7C14 7.49967 14.0021 7.77383 14.0277 7.96402L14.0287 7.97131L14.036 7.97231C14.2262 7.99788 14.5003 8 15 8H19.9954C19.9852 7.58836 19.9525 7.31595 19.8478 7.06306C19.6955 6.69552 19.4065 6.40649 18.8284 5.82843L16.1716 3.17157C15.5935 2.59351 15.3045 2.30448 14.9369 2.15224C14.684 2.04749 14.4116 2.01481 14 2.00462ZM15 12C15.5523 12 16 12.4477 16 13C16 13.5523 15.5523 14 15 14L9 14C8.44772 14 8 13.5523 8 13C8 12.4477 8.44772 12 9 12L15 12ZM14 17C14 16.4477 13.5523 16 13 16H9C8.44772 16 8 16.4477 8 17C8 17.5523 8.44772 18 9 18H13C13.5523 18 14 17.5523 14 17Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/></svg></span>
+                <span class="section-card__label">Статьи</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Тематическая категория / Софт|Софт">
+                <span class="section-card__icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 2.16626e-08C10.45 2.16626e-08 10.882 0.0760001 11.286 0.213L9 2.5L9.5 4.5L11.5 5L13.786 2.713C14.0346 3.44513 14.0657 4.23362 13.8755 4.98306C13.6853 5.73249 13.282 6.41074 12.7144 6.93573C12.1468 7.46073 11.4392 7.80996 10.6772 7.94116C9.9152 8.07236 9.13153 7.97991 8.421 7.675L3.599 13.302C3.41115 13.521 3.17813 13.6968 2.91593 13.8173C2.65372 13.9378 2.36856 14.0001 2.08 14H2C1.46957 14 0.960859 13.7893 0.585787 13.4142C0.210714 13.0391 1.78271e-07 12.5304 1.78271e-07 12V11.92C-0.000121649 11.6314 0.0621988 11.3463 0.182683 11.0841C0.303168 10.8219 0.478962 10.5889 0.698 10.401L6.324 5.578C6.06277 4.96953 5.95669 4.30572 6.01527 3.64613C6.07385 2.98655 6.29526 2.35183 6.65964 1.79892C7.02402 1.24601 7.51996 0.792205 8.10297 0.478231C8.68598 0.164256 9.33782 -6.88858e-05 10 2.16626e-08ZM2 11C1.73478 11 1.48043 11.1054 1.29289 11.2929C1.10536 11.4804 1 11.7348 1 12C1 12.2652 1.10536 12.5196 1.29289 12.7071C1.48043 12.8946 1.73478 13 2 13C2.26522 13 2.51957 12.8946 2.70711 12.7071C2.89464 12.5196 3 12.2652 3 12C3 11.7348 2.89464 11.4804 2.70711 11.2929C2.51957 11.1054 2.26522 11 2 11Z" fill="currentColor"/></svg></span>
+                <span class="section-card__label">Софт</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Игровая категория -->
+          <section class="section-picker__group">
+            <h3 class="section-picker__group-title">Игровая категория</h3>
+            <div class="section-picker__grid">
+              <button class="section-card" type="button" data-select-section="Игровая категория / PUBG|PUBG">
+                <span class="section-card__icon" aria-hidden="true"><svg width="24" height="18" viewBox="0 0 24 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.42519 17.5C1.31819 17.253 1.29319 17.1 1.29419 16.7C1.29419 16.324 1.30919 16.222 1.50219 15.284C1.57346 14.9466 1.64014 14.6082 1.70219 14.269C1.60219 14.213 1.22119 13.893 1.00219 13.682C0.512194 13.21 0.203194 12.744 0.0601945 12.267C0.00119447 12.072 -0.00680553 11.985 0.00419447 11.675C0.0171945 11.334 0.0241945 11.297 0.131194 11.076C0.201335 10.9364 0.28759 10.8055 0.388194 10.686C0.528194 10.536 0.533194 10.525 0.576194 10.221C0.600194 10.05 0.648194 9.728 0.681194 9.506C0.735195 9.146 0.737194 9.082 0.699194 8.914C0.586027 8.40644 0.614391 7.87755 0.781195 7.385C1.13919 6.395 2.17119 5.704 3.78119 5.378C5.00719 5.129 6.59619 5.113 8.15519 5.333C9.69219 5.551 11.4992 6.048 13.1662 6.713C13.3802 6.799 13.5582 6.865 13.5622 6.861C13.5762 6.847 12.2822 6.193 11.9522 6.047C10.7764 5.5201 9.54446 5.12859 8.28019 4.88C7.47219 4.727 7.22019 4.707 6.14719 4.707C5.21619 4.707 5.07919 4.714 4.68719 4.78C4.40512 4.82291 4.12593 4.88302 3.85119 4.96C3.75119 4.99 3.79519 4.914 3.93319 4.819C4.44919 4.463 5.29319 4.129 6.16319 3.933C7.01619 3.742 7.01419 3.756 6.18619 3.768C5.77919 3.774 5.44619 3.77 5.44619 3.759C5.44619 3.748 5.47119 3.718 5.50119 3.691C5.61836 3.56858 5.7324 3.44321 5.84319 3.315C6.33619 2.755 7.09619 2.095 7.76619 1.648C9.04419 0.794 10.3192 0.303 11.8902 0.06C12.4002 -0.02 13.9512 -0.02 14.4902 0.06C16.1722 0.305 17.4542 0.767 18.6302 1.55C19.1842 1.92 19.4942 2.174 19.9692 2.651C20.9222 3.609 21.5822 4.671 22.1602 6.178C22.4702 6.986 22.7612 7.938 22.9162 8.652L22.9882 8.983L23.1522 9.098C23.2422 9.161 23.3352 9.25 23.3582 9.296C23.3812 9.342 23.5242 9.744 23.6742 10.19C23.8252 10.635 23.9602 11.004 23.9742 11.01C23.9882 11.016 24.0002 11.121 24.0002 11.244C24.0002 11.457 23.9962 11.469 23.9142 11.508C23.8082 11.558 22.8772 11.763 22.7542 11.763C22.6272 11.763 22.5242 11.653 22.4322 11.42L22.2552 10.984C22.2012 10.856 22.0832 10.568 21.9922 10.346C21.6902 9.607 21.6972 9.621 21.5982 9.58C21.5182 9.547 21.4702 9.554 21.2052 9.644C21.0392 9.701 20.8552 9.774 20.7982 9.809C20.7348 9.85594 20.6823 9.91595 20.6442 9.98496C20.6061 10.054 20.5832 10.1304 20.5772 10.209C20.5762 10.3 20.8072 10.971 20.8662 11.049C20.9332 11.138 22.4572 12.159 22.5542 12.18C22.6142 12.193 22.8072 12.166 23.0822 12.106L23.5202 12.012C23.5232 12.012 23.5362 12.227 23.5482 12.49C23.5692 12.94 23.5662 12.976 23.5052 13.097C23.4012 13.301 23.5022 13.257 21.8352 13.82C20.5212 14.264 20.2712 14.317 19.4822 14.317C18.6417 14.3296 17.8144 14.1065 17.0942 13.673C16.6142 13.39 16.0422 12.906 15.8702 12.636C15.7372 12.427 15.7102 12.596 16.2102 10.441C16.3102 10.014 16.4042 9.66 16.4212 9.654C16.4382 9.649 16.5112 9.754 16.5842 9.89C16.6572 10.026 16.7482 10.156 16.7862 10.18C16.8242 10.204 17.0732 10.32 17.3382 10.439C17.7472 10.621 17.8532 10.656 18.0332 10.667C18.1904 10.682 18.3485 10.6512 18.4887 10.5785C18.6288 10.5058 18.745 10.3941 18.8232 10.257C18.9062 10.126 18.9202 10.057 19.0362 9.187L19.1942 8.009C19.2922 7.284 19.2842 7.052 19.1482 6.761C18.9952 6.434 18.8202 6.287 18.2672 6.02C17.3492 5.576 17.4052 5.585 16.9882 5.816C16.8302 5.904 16.6982 5.977 16.6952 5.98C16.7996 5.98004 16.9039 5.97804 17.0082 5.974L17.3262 5.964L17.8462 6.204C18.2542 6.394 18.4012 6.479 18.5242 6.596C18.8252 6.886 18.9172 7.251 18.8342 7.837C18.7822 8.207 18.7492 8.295 18.6042 8.452C18.4192 8.654 18.2702 8.721 18.0082 8.722C17.8002 8.722 17.7652 8.712 17.2762 8.482C16.7672 8.242 16.7602 8.24 16.4862 8.233L16.2102 8.226L16.1712 8.382L16.0052 9.067C15.8432 9.74 15.5282 11.043 15.2702 12.105C15.1602 12.559 15.0122 13.168 14.9432 13.46C14.7842 14.128 14.7292 14.32 14.6362 14.535C14.4172 15.038 13.9472 15.525 13.4362 15.78C12.8582 16.067 12.3602 16.122 11.6082 15.985C10.1261 15.705 8.63089 15.4998 7.12819 15.37C6.52219 15.317 4.47319 15.317 4.07719 15.37C3.25119 15.481 2.89019 15.56 2.54219 15.707C2.2016 15.8457 1.90774 16.0789 1.69519 16.379C1.52119 16.636 1.44219 17.089 1.50419 17.471C1.53319 17.648 1.49619 17.662 1.42519 17.5ZM1.74219 14.106C1.74219 14.078 1.80219 13.741 1.90719 13.177C2.00719 12.639 2.11919 12.429 2.48319 12.091C3.08719 11.531 4.24119 11.167 5.81419 11.041C6.37119 10.996 8.26519 11.027 8.88619 11.091C10.1732 11.222 10.6562 11.286 11.7662 11.471C12.6722 11.622 12.6522 11.621 12.4662 11.544C11.7863 11.2831 11.1015 11.0351 10.4122 10.8C9.19019 10.388 8.47119 10.222 7.20519 10.06C6.58019 9.98 4.70919 9.979 4.12319 10.059C2.99319 10.213 2.17319 10.441 1.55519 10.776C1.03219 11.058 0.660194 11.419 0.506194 11.796C0.416194 12.016 0.431195 12.498 0.536195 12.752C0.660195 13.051 0.868194 13.338 1.18619 13.652C1.62219 14.08 1.74219 14.178 1.74219 14.106ZM1.18419 10.016C1.33419 9.909 1.83319 9.686 2.14719 9.586C2.67219 9.417 3.10419 9.33 3.95219 9.219C4.44919 9.154 6.56919 9.126 7.23619 9.176L7.95219 9.229C8.23819 9.251 8.26819 9.219 8.34419 8.811L8.52819 7.837C8.71819 6.837 8.77619 6.519 8.77719 6.462C8.77719 6.357 8.67019 6.272 8.49619 6.245C7.7042 6.116 6.22119 6.047 5.24119 6.092C3.03819 6.192 1.65819 6.72 1.13919 7.658C1.01841 7.85988 0.943639 8.08592 0.920195 8.32C0.908194 8.44533 0.911528 8.48033 0.930194 8.425C1.07319 7.989 1.45019 7.545 1.85619 7.331C2.09319 7.206 2.11619 7.199 2.11619 7.243C2.11619 7.258 2.05319 7.301 1.97619 7.339C1.79419 7.42633 1.62319 7.624 1.46319 7.932C1.31019 8.227 1.27019 8.4 1.16619 9.223C1.1357 9.46986 1.1037 9.71653 1.07019 9.963C1.04919 10.098 1.06219 10.103 1.18419 10.016ZM10.7702 9.832C10.8362 9.78 10.8482 9.747 10.8482 9.596C10.8482 9.437 10.8382 9.412 10.7462 9.33C10.6262 9.222 10.5582 9.216 10.4482 9.302C10.2872 9.43 10.3262 9.742 10.5172 9.846C10.6272 9.906 10.6772 9.903 10.7702 9.832ZM18.1192 7.922C18.3422 7.772 18.4382 7.501 18.3702 7.21C18.2522 6.695 17.7082 6.48 17.4042 6.826C17.1212 7.148 17.2382 7.736 17.6242 7.926C17.8022 8.014 17.9852 8.013 18.1192 7.922ZM17.7982 7.602C17.6112 7.5 17.5532 7.169 17.6952 7.016C17.8032 6.899 17.9802 6.901 18.0952 7.022C18.2612 7.194 18.2672 7.442 18.1112 7.573C18.0062 7.661 17.9212 7.669 17.7982 7.602ZM11.2502 7.456C11.3482 7.317 11.2862 7.01 11.1452 6.935C11.0552 6.886 10.9412 6.896 10.8882 6.957C10.7482 7.117 10.7462 7.269 10.8852 7.433C10.9852 7.553 11.1752 7.565 11.2512 7.456H11.2502Z" fill="currentColor"/></svg></span>
+                <span class="section-card__label">PUBG</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Игровая категория / Counter-Strike 2|Counter-Strike 2">
+                <span class="section-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_806_12)"><path d="M21.7102 3.23498C21.7072 3.2353 21.7042 3.23494 21.7014 3.23395C21.6986 3.23296 21.6961 3.23134 21.6939 3.22924C21.6918 3.22713 21.6902 3.22457 21.6892 3.22176C21.6882 3.21895 21.6879 3.21595 21.6882 3.21298C21.6902 3.13198 21.6922 2.84298 21.6932 2.78898C21.6932 2.65998 21.5502 2.60598 21.4812 2.70598L21.2522 3.03898C21.2502 3.04245 21.2473 3.04526 21.2437 3.04704C21.2402 3.04882 21.2362 3.0495 21.2322 3.04898H14.6822C14.676 3.04911 14.6699 3.04803 14.6641 3.04579C14.6584 3.04355 14.6531 3.0402 14.6487 3.03593C14.6442 3.03165 14.6406 3.02655 14.6382 3.02089C14.6357 3.01524 14.6343 3.00915 14.6342 3.00298L14.6212 2.82598C14.6211 2.81894 14.6226 2.81197 14.6254 2.80556C14.6283 2.79914 14.6326 2.79344 14.638 2.78886C14.6433 2.78428 14.6496 2.78094 14.6564 2.77905C14.6632 2.77717 14.6703 2.77681 14.6772 2.77798L15.0122 2.80998C15.0263 2.81113 15.0404 2.80724 15.0519 2.799C15.0635 2.79077 15.0717 2.77871 15.0752 2.76498L15.3192 1.77598C15.321 1.76492 15.319 1.75359 15.3135 1.74379C15.3081 1.734 15.2995 1.72632 15.2892 1.72198L15.0622 1.63698C15.0556 1.63468 15.0498 1.6307 15.0452 1.62543C15.0407 1.62017 15.0375 1.61381 15.0362 1.60698C14.9952 1.43598 14.6592 0.283981 13.0432 0.0269812C12.2562 -0.0980188 11.7412 0.236981 11.4662 0.504981C11.3443 0.62465 11.2423 0.763069 11.1642 0.914981L11.0672 1.12698C11.0472 1.204 11.0319 1.28214 11.0212 1.36098L11.0722 2.34298C11.0725 2.35947 11.0766 2.37566 11.084 2.39038C11.0915 2.40509 11.1021 2.41794 11.1152 2.42798L11.4692 2.58098L11.2732 2.90598C11.2699 2.91751 11.263 2.92766 11.2534 2.93488C11.2439 2.9421 11.2322 2.946 11.2202 2.94598C11.2202 2.94598 10.8032 2.95598 10.5982 2.96598C10.2122 2.98098 9.3532 3.45098 8.7202 4.80398L7.9962 6.35398C7.9902 6.36671 7.9805 6.37734 7.96837 6.38447C7.95624 6.39161 7.94224 6.39492 7.9282 6.39398L7.3502 6.39498C7.3152 6.39498 7.2772 6.42298 7.2622 6.45498L6.3642 8.99998C6.35737 9.0179 6.35535 9.0373 6.35833 9.05624C6.36132 9.07519 6.3692 9.09302 6.3812 9.10798L7.0082 9.49998C7.01645 9.50695 7.02266 9.51602 7.02618 9.52623C7.0297 9.53644 7.0304 9.54741 7.0282 9.55798L6.7002 10.525C6.69603 10.5468 6.68826 10.5677 6.6772 10.587L6.2422 10.969C6.22374 10.9842 6.21132 11.0054 6.2072 11.029L5.6092 12.559C5.6058 12.5722 5.598 12.5838 5.5871 12.592C5.57619 12.6002 5.56283 12.6044 5.5492 12.604L5.2132 12.606C5.17246 12.6061 5.13324 12.6214 5.10326 12.649C5.07327 12.6766 5.0547 12.7144 5.0512 12.755L4.8502 15.043L4.8342 15.164L4.6762 16.072C4.66968 16.0929 4.65799 16.1118 4.6422 16.127L4.0842 16.554C3.78563 16.8525 3.52773 17.189 3.3172 17.555L1.4572 21.479C1.40902 21.5797 1.38245 21.6894 1.3792 21.801L1.5112 22.036C1.5132 22.12 1.4792 22.492 1.4412 22.566L0.817202 23.656C0.810485 23.6691 0.806733 23.6835 0.806215 23.6981C0.805696 23.7128 0.808423 23.7275 0.814202 23.741L0.844202 23.811L0.938202 23.998L2.8292 24C2.9472 24.011 3.0762 23.86 3.0802 23.7L3.1832 22.403L3.1562 22.208L6.7622 17.976C6.8572 17.862 6.9842 17.659 7.0482 17.526L8.7672 13.736C8.77709 13.7153 8.79104 13.6969 8.80822 13.6818C8.82541 13.6667 8.84547 13.6552 8.8672 13.648L8.9762 13.613C9.00851 13.6025 9.04321 13.602 9.07582 13.6114C9.10844 13.6209 9.13748 13.6399 9.1592 13.666C9.3092 13.847 9.6632 14.447 9.8352 14.698C9.9782 14.906 10.6852 15.928 10.9932 16.265C11.0792 16.358 11.3422 16.463 11.4592 16.535C11.4778 16.546 11.4914 16.5639 11.497 16.5849C11.5026 16.6058 11.4998 16.6281 11.4892 16.647L10.4592 18.455L10.0042 20.591C9.98826 20.6406 9.97622 20.6915 9.9682 20.743L9.5562 22.226C9.5592 22.414 9.4162 22.512 9.4032 22.733L9.2532 23.817C9.25307 23.8249 9.25449 23.8327 9.25738 23.84C9.26028 23.8473 9.26459 23.854 9.27007 23.8597C9.27555 23.8654 9.28209 23.8699 9.28932 23.873C9.29655 23.8762 9.30432 23.8779 9.3122 23.878L11.8562 23.892C11.9509 23.8913 12.0462 23.8893 12.1422 23.886L12.2172 23.879C12.3412 23.863 12.7802 23.803 12.9672 23.729C13.0515 23.7029 13.129 23.6585 13.1942 23.599C13.3792 23.405 13.3942 23.321 13.3972 23.201C13.3943 23.1646 13.3848 23.129 13.3692 23.096C13.3548 23.0742 13.3338 23.0577 13.3092 23.049L12.1292 22.693C12.0531 22.6699 11.9865 22.6229 11.9392 22.559L11.6222 22.089C11.6154 22.0728 11.6135 22.055 11.6167 22.0378C11.6199 22.0206 11.6281 22.0046 11.6402 21.992L12.2582 21.383C12.2793 21.3628 12.2956 21.3382 12.3062 21.311L14.2102 16.823C14.2992 16.538 14.2692 16.218 14.2102 15.879C14.1662 15.629 13.5242 14.553 13.3562 14.255L12.0702 12.004C11.9912 11.866 11.8802 11.871 11.8422 11.728L11.7692 10.61C11.7677 10.6043 11.7675 10.5983 11.7686 10.5926C11.7697 10.5868 11.772 10.5813 11.7754 10.5765C11.7789 10.5717 11.7833 10.5678 11.7885 10.5649C11.7936 10.5621 11.7993 10.5604 11.8052 10.56L12.1352 10.532C12.1506 10.5303 12.1653 10.5251 12.1783 10.5168C12.1914 10.5085 12.2023 10.4972 12.2102 10.484L13.3572 8.32898C13.3646 8.31435 13.3683 8.29812 13.3679 8.28173C13.3676 8.26534 13.3632 8.24928 13.3552 8.23498L13.1202 7.94498C13.1125 7.93163 13.1084 7.91652 13.1082 7.90111C13.108 7.8857 13.1118 7.87051 13.1192 7.85698L13.4712 7.47698C13.4783 7.46474 13.49 7.45579 13.5036 7.45205C13.5173 7.44831 13.5318 7.45008 13.5442 7.45698L14.4782 7.98298C14.5352 8.01455 14.5991 8.03171 14.6642 8.03298C14.9242 8.03198 15.3502 7.87898 15.5722 7.74298C15.6305 7.70642 15.6784 7.65545 15.7112 7.59498L16.1692 6.52498C16.1752 6.51098 16.1962 6.51298 16.1992 6.52798L16.3262 7.12298C16.3278 7.13159 16.3312 7.13978 16.3362 7.14703C16.3411 7.15428 16.3474 7.16044 16.3549 7.16512C16.3623 7.16981 16.3706 7.17293 16.3792 7.17428C16.3879 7.17563 16.3967 7.17519 16.4052 7.17298L17.7552 6.87298C17.7721 6.86915 17.7868 6.85882 17.7962 6.84423C17.8055 6.82963 17.8088 6.81194 17.8052 6.79498L17.4862 5.45098C17.4841 5.44177 17.484 5.43224 17.4857 5.42296C17.4874 5.41368 17.491 5.40484 17.4962 5.39698L17.6262 5.19398C17.6426 5.16866 17.6551 5.14102 17.6632 5.11198L17.8222 4.38698C17.8241 4.37781 17.8291 4.36959 17.8364 4.36374C17.8437 4.35789 17.8528 4.35479 17.8622 4.35498L21.5942 4.35998C21.6065 4.3604 21.6188 4.35828 21.6303 4.35375C21.6418 4.34923 21.6522 4.34239 21.6609 4.33367C21.6696 4.32495 21.6764 4.31453 21.681 4.30306C21.6855 4.29159 21.6876 4.27931 21.6872 4.26698V3.63298C21.687 3.63009 21.6875 3.62721 21.6886 3.62452C21.6896 3.62183 21.6913 3.61941 21.6934 3.61741C21.6955 3.61541 21.698 3.6139 21.7007 3.61296C21.7034 3.61202 21.7063 3.61169 21.7092 3.61198H23.1482C23.1605 3.61172 23.1722 3.60665 23.1808 3.59787C23.1894 3.58908 23.1942 3.57728 23.1942 3.56498V3.27998C23.1942 3.26769 23.1894 3.25588 23.1808 3.2471C23.1722 3.23831 23.1605 3.23324 23.1482 3.23298H21.7082L21.7102 3.23498Z" fill="currentColor"/></g></svg></span>
+                <span class="section-card__label">Counter-Strike 2</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Игровая категория / Dota 2|Dota 2">
+                <span class="section-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_806_14)"><path d="M9.81722 23.6066L9.47122 23.3126L9.00322 23.2726C8.41922 23.2246 8.14722 23.1716 7.81722 23.0406L7.55922 22.9376L7.28122 23.0476C7.04522 23.1426 6.46722 23.2286 6.02822 23.2356C6.00422 23.2356 5.96422 23.1796 5.93922 23.1106C5.91122 23.0406 5.86222 22.9736 5.82422 22.9606C5.78922 22.9486 5.52722 23.0066 5.23722 23.0936L4.71222 23.2516L4.52322 23.1606C4.28522 23.0446 4.18522 23.0466 3.78722 23.1676C3.48422 23.2616 3.44622 23.2636 3.20322 23.2116C2.84022 23.1356 2.53722 23.1406 1.85422 23.2376C1.11022 23.3436 1.09422 23.3436 0.87522 23.1936C0.759659 23.1038 0.615269 23.0594 0.46922 23.0686C0.26622 23.0686 0.24422 23.0596 0.22122 22.9646C0.211838 22.8701 0.226635 22.7748 0.26422 22.6876C0.37622 22.4096 0.42022 21.7356 0.43222 20.1246L0.44422 18.6196L0.65522 18.6346L0.86322 18.6496L0.89522 17.7796C0.91122 17.3016 0.92722 16.6106 0.93022 16.2456L0.93522 15.5856L0.82322 15.5056C0.51822 15.2826 0.53222 15.3146 0.40522 14.5876C0.335412 14.1804 0.28668 13.7699 0.25922 13.3576C0.23422 12.8256 0.23622 12.8106 0.33422 12.6996L0.43422 12.5856L0.68222 12.7986C0.82022 12.9156 0.93722 12.9926 0.94822 12.9686C0.98422 12.8556 0.87122 11.5076 0.81322 11.3376C0.775087 11.2391 0.752811 11.1351 0.74722 11.0296C0.74722 10.9616 0.67922 10.7776 0.59422 10.6176L0.44322 10.3286L0.49422 9.81563C0.56122 9.13563 0.47522 8.63563 0.19022 8.03363L0.0652201 7.76263L0.14422 7.08963L0.22822 6.41563L0.14022 6.06663L0.0492201 5.71663L0.15422 5.32563L0.25522 4.93263L0.14022 4.55263L0.0212201 4.17363L0.16422 3.77363C0.30522 3.38463 0.30822 3.36363 0.30522 2.72963C0.30322 2.01563 0.22822 1.55063 0.0802201 1.36463C-0.0467799 1.20263 -0.0257799 1.09163 0.16322 0.918633C0.25322 0.833633 0.32822 0.725633 0.32822 0.680633C0.32822 0.611633 0.35922 0.598633 0.54922 0.594633C0.66922 0.594633 1.03922 0.562633 1.37222 0.524633L1.97922 0.451633L2.77322 0.568633C3.56522 0.683633 3.56622 0.683633 4.65222 0.637633L5.74022 0.590633L5.99722 0.745633L6.25722 0.898633L7.31222 0.883633L8.36822 0.868633L8.72422 0.739633C8.91822 0.668633 9.22922 0.544633 9.41422 0.460633C9.65177 0.359346 9.89561 0.273501 10.1442 0.203633L10.5422 0.0986328L11.0562 0.260633L11.5702 0.424633L12.0142 0.275633L12.4562 0.126633L12.9332 0.284633C13.1962 0.370633 13.6842 0.582633 14.0222 0.756633L14.6332 1.06863L15.2732 1.05063C15.7582 1.03563 15.9242 1.01763 15.9502 0.972633C16.0042 0.840307 16.0486 0.704294 16.0832 0.565633L16.1782 0.214633L16.7832 0.234633C17.2362 0.250633 17.6422 0.298633 18.3842 0.428633L19.3792 0.604633L19.6382 0.500633C19.7782 0.443633 20.0462 0.374633 20.2332 0.350633C20.5462 0.308633 20.6002 0.313633 21.0272 0.421633C21.4252 0.521633 21.5622 0.536633 22.1092 0.536633C22.4542 0.536633 22.8122 0.521633 22.9072 0.505633C23.0702 0.477633 23.0972 0.488633 23.4282 0.727633C23.6212 0.865633 23.7922 1.00063 23.8072 1.02963C23.8242 1.05663 23.8602 1.20263 23.8842 1.35363L23.9302 1.63163L23.7212 2.02763C23.6042 2.24563 23.5072 2.44263 23.5072 2.46563C23.5072 2.48863 23.5552 2.52663 23.6112 2.55363C23.698 2.60926 23.7714 2.68335 23.8262 2.77063L23.9372 2.94063L23.9122 5.22563C23.8972 6.48263 23.8722 7.60363 23.8582 7.71463L23.8312 7.91863L23.4862 7.89663L23.1422 7.86963L23.1132 8.06063C23.0935 8.2011 23.0839 8.34279 23.0842 8.48463C23.0842 8.67663 23.0542 8.77763 22.9242 9.03063L22.7612 9.34163L22.8512 9.47063C22.9012 9.54263 23.0722 9.73563 23.2312 9.90063L23.5232 10.2056L23.4342 10.5286L23.3442 10.8536L23.4512 11.5416C23.5752 12.3686 23.5662 12.5766 23.3632 13.2926C23.3045 13.4877 23.2558 13.6856 23.2172 13.8856C23.2172 13.9606 23.2722 13.9796 23.6442 14.0306C23.8092 14.0516 23.8442 14.0716 23.8442 14.1466C23.8442 14.1956 23.8702 15.2506 23.9042 16.4916C24.0112 20.5666 24.0212 21.4556 23.9712 22.3796C23.9591 22.6773 23.9368 22.9745 23.9042 23.2706C23.8942 23.2796 23.5632 23.1466 23.1662 22.9756L22.4432 22.6676L22.1312 22.8026C21.8092 22.9416 21.7772 22.9776 21.7352 23.2446C21.7062 23.4216 21.7282 23.4136 20.9352 23.5756L20.4682 23.6716L20.0142 23.5196C19.5942 23.3786 19.5372 23.3686 19.2062 23.3906C18.9592 23.4056 18.7892 23.3936 18.6442 23.3506C18.4362 23.2916 18.4362 23.2916 18.0872 23.4526L17.7352 23.6116H16.4352C15.0662 23.6096 14.7842 23.6316 13.8412 23.8066C13.1892 23.9266 12.9602 23.9216 11.8192 23.7846L11.2172 23.7106L10.7962 23.8066C10.5622 23.8606 10.3262 23.9026 10.2702 23.9006C10.2022 23.9006 10.0462 23.7996 9.81922 23.6066H9.81722ZM7.28422 19.9176C8.28922 19.5386 9.11822 19.2226 9.12322 19.2156C9.13622 19.2016 5.20622 15.3896 4.68422 14.9086C4.53922 14.7746 4.40922 14.6716 4.39922 14.6816C4.39022 14.6926 4.07022 15.5466 3.69022 16.5766C3.27022 17.7146 3.01122 18.4756 3.03222 18.5076C3.05722 18.5496 5.42422 20.5986 5.45122 20.6046C5.45422 20.6046 6.27922 20.2956 7.28422 19.9176ZM20.7962 17.8286C21.3192 16.5636 21.7322 15.5186 21.7182 15.5036C21.6992 15.4826 11.8882 8.85763 5.02022 4.22563L4.46922 3.85463L3.56922 4.26163C3.07222 4.48363 2.67322 4.68663 2.68022 4.70863C2.69022 4.73663 6.01122 8.21863 10.0642 12.4486L17.4322 20.1406L18.6382 20.1326L19.8472 20.1246L20.7962 17.8286ZM19.4342 6.97163C19.6072 6.00963 19.7502 5.19063 19.7502 5.15063C19.7502 5.10763 19.4972 4.90163 19.0742 4.60463C18.7022 4.34263 18.3732 4.11463 18.3442 4.09563C18.2912 4.06263 14.4422 5.10363 14.4472 5.14863C14.4512 5.17863 19.0912 8.74763 19.1072 8.73063C19.1152 8.72463 19.2612 7.93163 19.4342 6.97163Z" fill="currentColor"/></g></svg></span>
+                <span class="section-card__label">Dota 2</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Игровая категория / Fortnite|Fortnite">
+                <span class="section-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15.767 14.171L15.864 9.121H12.4V5.197H16.39L16.872 0H7.12799V24L12.399 23.015V14.17L15.767 14.171Z" fill="currentColor"/></svg></span>
+                <span class="section-card__label">Fortnite</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Игровая категория / Valorant|Valorant">
+                <span class="section-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_807_19)"><path d="M23.792 2.15243C23.7526 2.17109 23.7189 2.19971 23.694 2.23543C20.3093 6.46543 16.926 10.6954 13.544 14.9254C13.437 15.0184 13.519 15.2134 13.663 15.1904C16.102 15.1934 18.54 15.1904 20.979 15.1914C21.0843 15.1969 21.1893 15.177 21.2854 15.1335C21.3814 15.09 21.4656 15.0242 21.531 14.9414L23.855 12.0384C23.9612 11.8982 24.0125 11.7239 23.999 11.5484C23.997 8.47143 23.999 5.39543 23.996 2.31843C24.012 2.20843 23.896 2.11343 23.792 2.15243ZM0.0769766 2.16643C-2.34395e-05 2.20443 0.00297656 2.29843 0.000976562 2.37143C0.0023099 5.4461 0.00264323 8.5211 0.00197656 11.5964C-0.0046195 11.765 0.0516947 11.93 0.159977 12.0594L7.79998 21.6094C7.91998 21.7614 8.10798 21.8594 8.30498 21.8564C10.76 21.8564 13.215 21.8594 15.67 21.8564C15.812 21.8764 15.892 21.6824 15.786 21.5914C10.661 15.1764 5.52598 8.76643 0.399977 2.35043C0.319977 2.25643 0.225977 2.07843 0.0779766 2.16643H0.0769766Z" fill="currentColor"/></g></svg></span>
+                <span class="section-card__label">Valorant</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Игровая категория / miHoYo|miHoYo">
+                <span class="section-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_807_21)"><path d="M6.939 8.79981C6.85314 8.79941 6.76805 8.81603 6.68864 8.84871C6.60924 8.88139 6.53709 8.92947 6.47638 8.99019C6.41566 9.0509 6.36758 9.12305 6.3349 9.20245C6.30223 9.28186 6.28561 9.36695 6.286 9.45281C6.28561 9.53868 6.30223 9.62377 6.3349 9.70317C6.36758 9.78258 6.41566 9.85472 6.47638 9.91544C6.53709 9.97615 6.60924 10.0242 6.68864 10.0569C6.76805 10.0896 6.85314 10.1062 6.939 10.1058C7.02487 10.1062 7.10996 10.0896 7.18936 10.0569C7.26877 10.0242 7.34091 9.97615 7.40163 9.91544C7.46235 9.85472 7.51043 9.78258 7.54311 9.70317C7.57578 9.62377 7.5924 9.53868 7.592 9.45281C7.5924 9.36695 7.57578 9.28186 7.54311 9.20245C7.51043 9.12305 7.46235 9.0509 7.40163 8.99019C7.34091 8.92947 7.26877 8.88139 7.18936 8.84871C7.10996 8.81603 7.02487 8.79941 6.939 8.79981ZM1.433 10.6858C1.24479 10.6854 1.05835 10.7222 0.884382 10.794C0.710409 10.8658 0.552324 10.9713 0.419192 11.1043C0.28606 11.2373 0.180501 11.3953 0.108567 11.5693C0.0366327 11.7432 -0.000260246 11.9296 3.40168e-06 12.1178V14.5918C-0.000260834 14.6696 0.0148713 14.7467 0.0445285 14.8187C0.0741857 14.8906 0.117782 14.956 0.172807 15.011C0.227832 15.066 0.293199 15.1096 0.365143 15.1393C0.437087 15.1689 0.514187 15.1841 0.592003 15.1838C0.66982 15.1841 0.74692 15.1689 0.818864 15.1393C0.890808 15.1096 0.956175 15.066 1.0112 15.011C1.06622 14.956 1.10982 14.8906 1.13948 14.8187C1.16914 14.7467 1.18427 14.6696 1.184 14.5918V12.3418C1.184 12.2808 1.19604 12.2204 1.21942 12.164C1.2428 12.1077 1.27707 12.0565 1.32026 12.0134C1.36345 11.9703 1.41472 11.9361 1.47113 11.9128C1.52754 11.8896 1.58799 11.8777 1.649 11.8778C1.71011 11.8777 1.77063 11.8896 1.82711 11.9129C1.88358 11.9363 1.9349 11.9705 1.9781 12.0137C2.02131 12.0569 2.05555 12.1082 2.07888 12.1647C2.1022 12.2212 2.11414 12.2817 2.114 12.3428V14.5918C2.114 14.7488 2.17637 14.8994 2.2874 15.0104C2.39842 15.1214 2.549 15.1838 2.706 15.1838C2.86301 15.1838 3.01359 15.1214 3.12461 15.0104C3.23563 14.8994 3.298 14.7488 3.298 14.5918V12.3418C3.298 12.2808 3.31004 12.2204 3.33342 12.164C3.3568 12.1077 3.39107 12.0565 3.43426 12.0134C3.47745 11.9703 3.52872 11.9361 3.58513 11.9128C3.64154 11.8896 3.70199 11.8777 3.763 11.8778C3.82411 11.8777 3.88463 11.8896 3.94111 11.9129C3.99758 11.9363 4.0489 11.9705 4.0921 12.0137C4.13531 12.0569 4.16955 12.1082 4.19288 12.1647C4.2162 12.2212 4.22814 12.2817 4.228 12.3428V13.5508C4.229 14.4648 4.964 15.1998 5.878 15.1998C6.792 15.1998 7.527 14.4648 7.527 13.5508V11.4898C7.52727 11.412 7.51214 11.3349 7.48248 11.263C7.45282 11.191 7.40922 11.1256 7.3542 11.0706C7.29917 11.0156 7.23381 10.972 7.16186 10.9423C7.08992 10.9127 7.01282 10.8975 6.935 10.8978C6.85719 10.8975 6.78009 10.9127 6.70814 10.9423C6.6362 10.972 6.57083 11.0156 6.51581 11.0706C6.46078 11.1256 6.41719 11.191 6.38753 11.263C6.35787 11.3349 6.34274 11.412 6.343 11.4898V13.5268C6.34313 13.5879 6.3312 13.6484 6.30788 13.7049C6.28455 13.7614 6.25031 13.8127 6.2071 13.8559C6.1639 13.8991 6.11258 13.9334 6.05611 13.9567C5.99963 13.98 5.93911 13.9919 5.878 13.9918C5.81682 13.9921 5.75618 13.9802 5.69959 13.957C5.643 13.9337 5.59157 13.8995 5.54826 13.8563C5.50495 13.813 5.47061 13.7617 5.44723 13.7051C5.42384 13.6486 5.41187 13.588 5.412 13.5268V12.1178C5.41227 11.9296 5.37537 11.7432 5.30344 11.5693C5.23151 11.3953 5.12595 11.2373 4.99281 11.1043C4.85968 10.9713 4.7016 10.8658 4.52762 10.794C4.35365 10.7222 4.16721 10.6854 3.979 10.6858C3.531 10.6858 3.126 10.8878 2.864 11.2108C2.831 11.2508 2.784 11.2898 2.706 11.2898C2.628 11.2898 2.581 11.2518 2.548 11.2108C2.41305 11.0457 2.24289 10.9129 2.04996 10.822C1.85704 10.7312 1.64624 10.6846 1.433 10.6858ZM9.057 9.15981C8.97927 9.15955 8.90225 9.17465 8.83037 9.20424C8.7585 9.23384 8.69317 9.27734 8.63816 9.33226C8.58315 9.38718 8.53953 9.45243 8.50982 9.52426C8.4801 9.59609 8.46487 9.67308 8.465 9.75081V14.5908C8.46461 14.6687 8.47964 14.7459 8.50924 14.818C8.53884 14.89 8.58241 14.9555 8.63745 15.0107C8.69249 15.0658 8.7579 15.1095 8.82991 15.1392C8.90192 15.1689 8.9791 15.1841 9.057 15.1838C9.13482 15.1841 9.21192 15.1689 9.28386 15.1393C9.35581 15.1096 9.42118 15.066 9.4762 15.011C9.53123 14.956 9.57482 14.8906 9.60448 14.8187C9.63414 14.7467 9.64927 14.6696 9.649 14.5918V13.0038C9.649 12.9322 9.67745 12.8635 9.72808 12.8129C9.77872 12.7623 9.84739 12.7338 9.919 12.7338H10.555C10.6266 12.7338 10.6953 12.7623 10.7459 12.8129C10.7966 12.8635 10.825 12.9322 10.825 13.0038V14.5918C10.8247 14.6695 10.8398 14.7466 10.8694 14.8184C10.899 14.8903 10.9425 14.9556 10.9975 15.0107C11.0524 15.0657 11.1176 15.1093 11.1895 15.139C11.2613 15.1687 11.3383 15.1839 11.416 15.1838C11.4938 15.1841 11.5709 15.1689 11.6429 15.1393C11.7148 15.1096 11.7802 15.066 11.8352 15.011C11.8902 14.956 11.9338 14.8906 11.9635 14.8187C11.9931 14.7467 12.0083 14.6696 12.008 14.5918V9.74981C12.0083 9.67199 11.9931 9.59489 11.9635 9.52295C11.9338 9.45101 11.8902 9.38564 11.8352 9.33062C11.7802 9.27559 11.7148 9.23199 11.6429 9.20234C11.5709 9.17268 11.4938 9.15755 11.416 9.15781C11.3382 9.15755 11.2611 9.17268 11.1891 9.20234C11.1172 9.23199 11.0518 9.27559 10.9968 9.33062C10.9418 9.38564 10.8982 9.45101 10.8685 9.52295C10.8389 9.59489 10.8237 9.67199 10.824 9.74981V11.2148C10.824 11.2862 10.7957 11.3548 10.7453 11.4054C10.6949 11.456 10.6264 11.4845 10.555 11.4848H9.918C9.84657 11.4845 9.77815 11.456 9.72773 11.4054C9.67731 11.3548 9.649 11.2862 9.649 11.2148V9.75081C9.64927 9.673 9.63414 9.59589 9.60448 9.52395C9.57482 9.45201 9.53123 9.38664 9.4762 9.33161C9.42118 9.27659 9.35581 9.23299 9.28386 9.20334C9.21192 9.17368 9.13482 9.15955 9.057 9.15981ZM16.841 9.15881C16.7879 9.16171 16.7367 9.17936 16.693 9.20977C16.6494 9.24019 16.6151 9.28216 16.594 9.33098C16.573 9.37981 16.5659 9.43354 16.5737 9.48615C16.5814 9.53876 16.6037 9.58816 16.638 9.62881L17.804 11.7388V14.5918C17.8037 14.6696 17.8189 14.7467 17.8485 14.8187C17.8782 14.8906 17.9218 14.956 17.9768 15.011C18.0318 15.066 18.0972 15.1096 18.1691 15.1393C18.2411 15.1689 18.3182 15.1841 18.396 15.1838C18.4738 15.1841 18.5509 15.1689 18.6229 15.1393C18.6948 15.1096 18.7602 15.066 18.8152 15.011C18.8702 14.956 18.9138 14.8906 18.9435 14.8187C18.9731 14.7467 18.9883 14.6696 18.988 14.5918V11.7388L20.154 9.62881C20.322 9.39581 20.139 9.15881 19.951 9.15881H19.345C19.3012 9.16052 19.2584 9.17289 19.2204 9.19484C19.1824 9.2168 19.1504 9.24768 19.127 9.28481L18.477 10.4728C18.46 10.5028 18.431 10.5138 18.4 10.5138C18.369 10.5138 18.337 10.5038 18.32 10.4738L17.665 9.28381C17.6415 9.24686 17.6094 9.21618 17.5714 9.1944C17.5335 9.17263 17.4908 9.16041 17.447 9.15881H16.841ZM13.065 10.3588C13.033 10.3588 13.012 10.5138 13.012 10.7268C13.012 10.9398 13.053 11.1428 13.094 11.1428C13.134 11.1428 13.134 11.1178 13.331 10.9468C13.528 10.7758 13.559 10.7758 13.559 10.7268C13.559 10.6778 13.486 10.6368 13.314 10.5138C13.143 10.3918 13.098 10.3588 13.065 10.3588ZM16.502 10.3588C16.47 10.3588 16.425 10.3918 16.253 10.5138C16.081 10.6358 16.008 10.6778 16.008 10.7268C16.008 10.7758 16.041 10.7748 16.237 10.9468C16.433 11.1188 16.433 11.1428 16.474 11.1428C16.515 11.1428 16.555 10.9388 16.555 10.7268C16.555 10.5148 16.535 10.3588 16.502 10.3588ZM14.784 10.7018C13.702 10.7018 12.824 11.7078 12.824 12.9468C12.824 14.1858 13.702 15.1918 14.784 15.1918C15.866 15.1918 16.743 14.1868 16.743 12.9468C16.743 11.7068 15.866 10.7018 14.783 10.7018M14.783 11.8198C15.324 11.8198 15.763 12.3258 15.763 12.9468C15.763 13.5688 15.325 14.0728 14.783 14.0728C14.241 14.0728 13.804 13.5688 13.804 12.9468C13.804 12.3268 14.244 11.8198 14.784 11.8198M23.469 10.4898C23.135 10.4898 22.971 10.6368 22.873 10.7098C22.775 10.7828 22.693 10.8568 22.604 10.8568C22.375 10.8568 22.212 10.7018 21.755 10.7018C20.673 10.7018 19.795 11.7068 19.795 12.9468C19.795 14.1868 20.673 15.1918 21.755 15.1918C22.837 15.1918 23.715 14.1868 23.715 12.9468C23.715 12.4948 23.595 12.0528 23.372 11.6798C23.335 11.5838 23.322 11.4858 23.322 11.2938C23.322 11.0288 23.45 10.8338 23.592 10.7338C23.7128 10.6514 23.8539 10.6036 24 10.5958C23.8337 10.5206 23.6514 10.4844 23.469 10.4898ZM21.755 11.8198C22.295 11.8198 22.735 12.3248 22.735 12.9468C22.735 13.5688 22.296 14.0728 21.755 14.0728C21.214 14.0728 20.775 13.5688 20.775 12.9468C20.775 12.3268 21.215 11.8208 21.755 11.8198Z" fill="currentColor"/></g></svg></span>
+                <span class="section-card__label">miHoYo</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Игровая категория / Survival игры|Survival игры">
+                <span class="section-card__icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_807_23)"><path d="M0.579102 0.615297V1.90723C2.83045 2.33036 4.83048 2.9943 6.98929 3.90433V3.90533C7.39013 4.04783 7.67629 4.28364 7.82816 4.56739C7.98254 4.85583 7.99279 5.18333 7.88285 5.45998C7.68826 5.94967 7.10763 6.25914 6.45223 6.09667C6.12895 6.71939 5.70441 7.33489 5.12701 7.93845C5.47018 8.15447 5.82705 8.34792 6.19535 8.51758H9.60941C10.2412 6.8177 10.6399 5.08967 10.8077 3.4883C7.54148 3.01267 4.44454 2.02977 1.50101 0.615234H0.579133L0.579102 0.615297ZM10.4883 7.77155C10.4072 8.02402 10.3215 8.27503 10.2314 8.52445H11.1358V9.10852H6.08301V9.10164H6.06448L6.00688 9.07527C5.48782 8.84048 4.98791 8.5587 4.50295 8.22958L4.40432 8.16317C4.06235 8.30192 3.78854 8.45723 3.60548 8.61136C3.38601 8.7962 3.30663 8.95717 3.30663 9.09867C3.30663 9.24023 3.38601 9.40211 3.60548 9.58695C3.82495 9.77183 4.17323 9.95883 4.61526 10.1163C5.49932 10.4312 6.75516 10.6338 8.14357 10.6338C9.53195 10.6338 10.7888 10.4312 11.6729 10.1163C12.1149 9.95883 12.4632 9.77183 12.6827 9.58695C12.9021 9.40217 12.9815 9.24023 12.9815 9.0987C12.9815 8.95723 12.9021 8.7962 12.6827 8.61139C12.4632 8.42658 12.1149 8.23952 11.6729 8.08211C11.3296 7.95983 10.9299 7.8547 10.4884 7.77155H10.4883ZM3.17488 9.98539C3.01726 12.5605 1.92088 13.2036 0.942383 13.8946C1.5852 14.0364 2.30738 14.158 3.03426 14.131C3.82188 13.8233 4.64185 12.997 5.23441 12.335C4.9796 12.953 4.62191 13.5545 4.15432 14.1593L3.34285 15.3916C4.73466 15.1608 6.04316 14.853 7.38191 13.9424C7.13373 13.2914 6.9451 12.6573 6.81254 12.0303C7.33804 12.8681 7.92123 13.6792 8.5977 14.4258C8.59863 14.4268 8.5997 14.4277 8.60063 14.4287L9.5996 15.3867C10.3864 14.4046 10.9667 13.3387 11.4297 12.2656C11.4249 12.7617 11.3844 13.275 11.2734 13.8154C12.6476 14.1255 14.0214 13.9275 15.3955 13.8945C13.9946 13.3246 13.1844 12.1876 13.041 10.0478C12.7432 10.2937 12.346 10.4962 11.8691 10.666C10.8966 11.0124 9.58819 11.2178 8.14357 11.2178C6.69898 11.2178 5.39145 11.0124 4.41895 10.666C3.9327 10.4928 3.52916 10.2855 3.22951 10.0332C3.21076 10.0174 3.19279 10.0016 3.17482 9.98536L3.17488 9.98539Z" fill="currentColor"/></g></svg></span>
+                <span class="section-card__label">Survival игры</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Игровая категория / Остальные игры|Остальные игры">
+                <span class="section-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="6" cy="12" r="1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="18" cy="12" r="1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+                <span class="section-card__label">Остальные игры</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Общая категория -->
+          <section class="section-picker__group">
+            <h3 class="section-picker__group-title">Общая категория</h3>
+            <div class="section-picker__grid">
+              <button class="section-card" type="button" data-select-section="Общая категория / Оффтопик|Оффтопик">
+                <span class="section-card__icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.5 8.75L9 10L6.5 11.25L5 15L3.5 11.25L1 10L3.5 8.75L5 5L6.5 8.75ZM10 12C10.2652 12 10.5196 12.1054 10.7071 12.2929C10.8946 12.4804 11 12.7348 11 13C11 13.2652 10.8946 13.5196 10.7071 13.7071C10.5196 13.8946 10.2652 14 10 14C9.73478 14 9.48043 13.8946 9.29289 13.7071C9.10536 13.5196 9 13.2652 9 13C9 12.7348 9.10536 12.4804 9.29289 12.2929C9.48043 12.1054 9.73478 12 10 12ZM13 9C13.2652 9 13.5196 9.10536 13.7071 9.29289C13.8946 9.48043 14 9.73478 14 10C14 10.2652 13.8946 10.5196 13.7071 10.7071C13.5196 10.8946 13.2652 11 13 11C12.7348 11 12.4804 10.8946 12.2929 10.7071C12.1054 10.5196 12 10.2652 12 10C12 9.73478 12.1054 9.48043 12.2929 9.29289C12.4804 9.10536 12.7348 9 13 9ZM13.269 3.308L15 4L13.269 4.691L12.5 7L11.73 4.691L10 4L11.73 3.308L12.5 1L13.269 3.308ZM3 2C3.26522 2 3.51957 2.10536 3.70711 2.29289C3.89464 2.48043 4 2.73478 4 3C4 3.26522 3.89464 3.51957 3.70711 3.70711C3.51957 3.89464 3.26522 4 3 4C2.73478 4 2.48043 3.89464 2.29289 3.70711C2.10536 3.51957 2 3.26522 2 3C2 2.73478 2.10536 2.48043 2.29289 2.29289C2.48043 2.10536 2.73478 2 3 2Z" fill="currentColor"/></svg></span>
+                <span class="section-card__label">Оффтопик</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Общая категория / Компьютеры|Компьютеры">
+                <span class="section-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 20H16M2 6C2 5.46957 2.21071 4.96086 2.58579 4.58579C2.96086 4.21071 3.46957 4 4 4H20C20.5304 4 21.0391 4.21071 21.4142 4.58579C21.7893 4.96086 22 5.46957 22 6V15C22 15.5304 21.7893 16.0391 21.4142 16.4142C21.0391 16.7893 20.5304 17 20 17H4C3.46957 17 2.96086 16.7893 2.58579 16.4142C2.21071 16.0391 2 15.5304 2 15V6Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="section-card__label">Компьютеры</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Общая категория / Телефоны|Телефоны">
+                <span class="section-card__icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M11.625 0.96875H4.375C3.82344 0.96875 3.375 1.41719 3.375 1.96875V13.9688C3.375 14.5203 3.82344 14.9688 4.375 14.9688H11.625C12.1766 14.9688 12.625 14.5203 12.625 13.9688V1.96875C12.625 1.41719 12.1766 0.96875 11.625 0.96875ZM8 12.875C7.65469 12.875 7.375 12.5953 7.375 12.25C7.375 11.9047 7.65469 11.625 8 11.625C8.34531 11.625 8.625 11.9047 8.625 12.25C8.625 12.5953 8.34531 12.875 8 12.875Z" fill="currentColor"/></svg></span>
+                <span class="section-card__label">Телефоны</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Общая категория / Веб-разработка|Веб-разработка">
+                <span class="section-card__icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_807_33)"><path d="M6.5 6C6.36739 6 6.24021 6.05268 6.14645 6.14645C6.05268 6.24021 6 6.36739 6 6.5V9.5C6 9.63261 6.05268 9.75979 6.14645 9.85355C6.24021 9.94732 6.36739 10 6.5 10H9.5C9.63261 10 9.75979 9.94732 9.85355 9.85355C9.94732 9.75979 10 9.63261 10 9.5V6.5C10 6.36739 9.94732 6.24021 9.85355 6.14645C9.75979 6.05268 9.63261 6 9.5 6H6.5Z" fill="currentColor"/><path d="M5.5 0.5C5.5 0.367392 5.44732 0.240215 5.35355 0.146447C5.25979 0.0526784 5.13261 0 5 0C4.86739 0 4.74021 0.0526784 4.64645 0.146447C4.55268 0.240215 4.5 0.367392 4.5 0.5V2C3.83696 2 3.20107 2.26339 2.73223 2.73223C2.26339 3.20107 2 3.83696 2 4.5H0.5C0.367392 4.5 0.240215 4.55268 0.146447 4.64645C0.0526784 4.74021 0 4.86739 0 5C0 5.13261 0.0526784 5.25979 0.146447 5.35355C0.240215 5.44732 0.367392 5.5 0.5 5.5H2V6.5H0.5C0.367392 6.5 0.240215 6.55268 0.146447 6.64645C0.0526784 6.74021 0 6.86739 0 7C0 7.13261 0.0526784 7.25979 0.146447 7.35355C0.240215 7.44732 0.367392 7.5 0.5 7.5H2V8.5H0.5C0.367392 8.5 0.240215 8.55268 0.146447 8.64645C0.0526784 8.74021 0 8.86739 0 9C0 9.13261 0.0526784 9.25979 0.146447 9.35355C0.240215 9.44732 0.367392 9.5 0.5 9.5H2V10.5H0.5C0.367392 10.5 0.240215 10.5527 0.146447 10.6464C0.0526784 10.7402 0 10.8674 0 11C0 11.1326 0.0526784 11.2598 0.146447 11.3536C0.240215 11.4473 0.367392 11.5 0.5 11.5H2C2 12.163 2.26339 12.7989 2.73223 13.2678C3.20107 13.7366 3.83696 14 4.5 14V15.5C4.5 15.6326 4.55268 15.7598 4.64645 15.8536C4.74021 15.9473 4.86739 16 5 16C5.13261 16 5.25979 15.9473 5.35355 15.8536C5.44732 15.7598 5.5 15.6326 5.5 15.5V14H6.5V15.5C6.5 15.6326 6.55268 15.7598 6.64645 15.8536C6.74021 15.9473 6.86739 16 7 16C7.13261 16 7.25979 15.9473 7.35355 15.8536C7.44732 15.7598 7.5 15.6326 7.5 15.5V14H8.5V15.5C8.5 15.6326 8.55268 15.7598 8.64645 15.8536C8.74021 15.9473 8.86739 16 9 16C9.13261 16 9.25979 15.9473 9.35355 15.8536C9.44732 15.7598 9.5 15.6326 9.5 15.5V14H10.5V15.5C10.5 15.6326 10.5527 15.7598 10.6464 15.8536C10.7402 15.9473 10.8674 16 11 16C11.1326 16 11.2598 15.9473 11.3536 15.8536C11.4473 15.7598 11.5 15.6326 11.5 15.5V14C12.163 14 12.7989 13.7366 13.2678 13.2678C13.7366 12.7989 14 12.163 14 11.5H15.5C15.6326 11.5 15.7598 11.4473 15.8536 11.3536C15.9473 11.2598 16 11.1326 16 11C16 10.8674 15.9473 10.7402 15.8536 10.6464C15.7598 10.5527 15.6326 10.5 15.5 10.5H14V9.5H15.5C15.6326 9.5 15.7598 9.44732 15.8536 9.35355C15.9473 9.25979 16 9.13261 16 9C16 8.86739 15.9473 8.74021 15.8536 8.64645C15.7598 8.55268 15.6326 8.5 15.5 8.5H14V7.5H15.5C15.6326 7.5 15.7598 7.44732 15.8536 7.35355C15.9473 7.25979 16 7.13261 16 7C16 6.86739 15.9473 6.74021 15.8536 6.64645C15.7598 6.55268 15.6326 6.5 15.5 6.5H14V5.5H15.5C15.6326 5.5 15.7598 5.44732 15.8536 5.35355C15.9473 5.25979 16 5.13261 16 5C16 4.86739 15.9473 4.74021 15.8536 4.64645C15.7598 4.55268 15.6326 4.5 15.5 4.5H14C14 3.83696 13.7366 3.20107 13.2678 2.73223C12.7989 2.26339 12.163 2 11.5 2V0.5C11.5 0.367392 11.4473 0.240215 11.3536 0.146447C11.2598 0.0526784 11.1326 0 11 0C10.8674 0 10.7402 0.0526784 10.6464 0.146447C10.5527 0.240215 10.5 0.367392 10.5 0.5V2H9.5V0.5C9.5 0.367392 9.44732 0.240215 9.35355 0.146447C9.25979 0.0526784 9.13261 0 9 0C8.86739 0 8.74021 0.0526784 8.64645 0.146447C8.55268 0.240215 8.5 0.367392 8.5 0.5V2H7.5V0.5C7.5 0.367392 7.44732 0.240215 7.35355 0.146447C7.25979 0.0526784 7.13261 0 7 0C6.86739 0 6.74021 0.0526784 6.64645 0.146447C6.55268 0.240215 6.5 0.367392 6.5 0.5V2H5.5V0.5ZM6.5 5H9.5C9.89782 5 10.2794 5.15804 10.5607 5.43934C10.842 5.72064 11 6.10218 11 6.5V9.5C11 9.89782 10.842 10.2794 10.5607 10.5607C10.2794 10.842 9.89782 11 9.5 11H6.5C6.10218 11 5.72064 10.842 5.43934 10.5607C5.15804 10.2794 5 9.89782 5 9.5V6.5C5 6.10218 5.15804 5.72064 5.43934 5.43934C5.72064 5.15804 6.10218 5 6.5 5Z" fill="currentColor"/></g></svg></span>
+                <span class="section-card__label">Веб-разработка</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Общая категория / Программирование|Программирование">
+                <span class="section-card__icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 6C0 5.46957 0.210714 4.96086 0.585786 4.58579C0.960859 4.21071 1.46957 4 2 4H14C14.5304 4 15.0391 4.21071 15.4142 4.58579C15.7893 4.96086 16 5.46957 16 6V11C16 11.5304 15.7893 12.0391 15.4142 12.4142C15.0391 12.7893 14.5304 13 14 13H2C1.46957 13 0.960859 12.7893 0.585786 12.4142C0.210714 12.0391 0 11.5304 0 11V6ZM13 6.25V6.75C13 6.888 13.112 7 13.25 7H13.75C13.8163 7 13.8799 6.97366 13.9268 6.92678C13.9737 6.87989 14 6.8163 14 6.75V6.25C14 6.1837 13.9737 6.12011 13.9268 6.07322C13.8799 6.02634 13.8163 6 13.75 6H13.25C13.1837 6 13.1201 6.02634 13.0732 6.07322C13.0263 6.12011 13 6.1837 13 6.25ZM2.25 8C2.1837 8 2.12011 8.02634 2.07322 8.07322C2.02634 8.12011 2 8.1837 2 8.25V8.75C2 8.888 2.112 9 2.25 9H2.75C2.8163 9 2.87989 8.97366 2.92678 8.92678C2.97366 8.87989 3 8.8163 3 8.75V8.25C3 8.1837 2.97366 8.12011 2.92678 8.07322C2.87989 8.02634 2.8163 8 2.75 8H2.25ZM4 8.25V8.75C4 8.888 4.112 9 4.25 9H4.75C4.8163 9 4.87989 8.97366 4.92678 8.92678C4.97366 8.87989 5 8.8163 5 8.75V8.25C5 8.1837 4.97366 8.12011 4.92678 8.07322C4.87989 8.02634 4.8163 8 4.75 8H4.25C4.1837 8 4.12011 8.02634 4.07322 8.07322C4.02634 8.12011 4 8.1837 4 8.25ZM6.25 8C6.1837 8 6.12011 8.02634 6.07322 8.07322C6.02634 8.12011 6 8.1837 6 8.25V8.75C6 8.888 6.112 9 6.25 9H6.75C6.8163 9 6.87989 8.97366 6.92678 8.92678C6.97366 8.87989 7 8.8163 7 8.75V8.25C7 8.1837 6.97366 8.12011 6.92678 8.07322C6.87989 8.02634 6.8163 8 6.75 8H6.25ZM8 8.25V8.75C8 8.888 8.112 9 8.25 9H8.75C8.8163 9 8.87989 8.97366 8.92678 8.92678C8.97366 8.87989 9 8.8163 9 8.75V8.25C9 8.1837 8.97366 8.12011 8.92678 8.07322C8.87989 8.02634 8.8163 8 8.75 8H8.25C8.1837 8 8.12011 8.02634 8.07322 8.07322C8.02634 8.12011 8 8.1837 8 8.25ZM13.25 8C13.1837 8 13.1201 8.02634 13.0732 8.07322C13.0263 8.12011 13 8.1837 13 8.25V8.75C13 8.888 13.112 9 13.25 9H13.75C13.8163 9 13.8799 8.97366 13.9268 8.92678C13.9737 8.87989 14 8.8163 14 8.75V8.25C14 8.1837 13.9737 8.12011 13.9268 8.07322C13.8799 8.02634 13.8163 8 13.75 8H13.25ZM13.25 10C13.1837 10 13.1201 10.0263 13.0732 10.0732C13.0263 10.1201 13 10.1837 13 10.25V10.75C13 10.888 13.112 11 13.25 11H13.75C13.8163 11 13.8799 10.9737 13.9268 10.9268C13.9737 10.8799 14 10.8163 14 10.75V10.25C14 10.1837 13.9737 10.1201 13.9268 10.0732C13.8799 10.0263 13.8163 10 13.75 10H13.25ZM10.25 8C10.1837 8 10.1201 8.02634 10.0732 8.07322C10.0263 8.12011 10 8.1837 10 8.25V8.75C10 8.888 10.112 9 10.25 9H11.75C11.8163 9 11.8799 8.97366 11.9268 8.92678C11.9737 8.87989 12 8.8163 12 8.75V8.25C12 8.1837 11.9737 8.12011 11.9268 8.07322C11.8799 8.02634 11.8163 8 11.75 8H10.25ZM11 10.25V10.75C11 10.888 11.112 11 11.25 11H11.75C11.8163 11 11.8799 10.9737 11.9268 10.9268C11.9737 10.8799 12 10.8163 12 10.75V10.25C12 10.1837 11.9737 10.1201 11.9268 10.0732C11.8799 10.0263 11.8163 10 11.75 10H11.25C11.1837 10 11.1201 10.0263 11.0732 10.0732C11.0263 10.1201 11 10.1837 11 10.25ZM11.25 6C11.1837 6 11.1201 6.02634 11.0732 6.07322C11.0263 6.12011 11 6.1837 11 6.25V6.75C11 6.888 11.112 7 11.25 7H11.75C11.8163 7 11.8799 6.97366 11.9268 6.92678C11.9737 6.87989 12 6.8163 12 6.75V6.25C12 6.1837 11.9737 6.12011 11.9268 6.07322C11.8799 6.02634 11.8163 6 11.75 6H11.25ZM9 6.25V6.75C9 6.888 9.112 7 9.25 7H9.75C9.8163 7 9.87989 6.97366 9.92678 6.92678C9.97366 6.87989 10 6.8163 10 6.75V6.25C10 6.1837 9.97366 6.12011 9.92678 6.07322C9.87989 6.02634 9.8163 6 9.75 6H9.25C9.1837 6 9.12011 6.02634 9.07322 6.07322C9.02634 6.12011 9 6.1837 9 6.25ZM7.25 6C7.1837 6 7.12011 6.02634 7.07322 6.07322C7.02634 6.12011 7 6.1837 7 6.25V6.75C7 6.888 7.112 7 7.25 7H7.75C7.8163 7 7.87989 6.97366 7.92678 6.92678C7.97366 6.87989 8 6.8163 8 6.75V6.25C8 6.1837 7.97366 6.12011 7.92678 6.07322C7.87989 6.02634 7.8163 6 7.75 6H7.25ZM5 6.25V6.75C5 6.888 5.112 7 5.25 7H5.75C5.8163 7 5.87989 6.97366 5.92678 6.92678C5.97366 6.87989 6 6.8163 6 6.75V6.25C6 6.1837 5.97366 6.12011 5.92678 6.07322C5.87989 6.02634 5.8163 6 5.75 6H5.25C5.1837 6 5.12011 6.02634 5.07322 6.07322C5.02634 6.12011 5 6.1837 5 6.25ZM2.25 6C2.1837 6 2.12011 6.02634 2.07322 6.07322C2.02634 6.12011 2 6.1837 2 6.25V6.75C2 6.888 2.112 7 2.25 7H3.75C3.8163 7 3.87989 6.97366 3.92678 6.92678C3.97366 6.87989 4 6.8163 4 6.75V6.25C4 6.1837 3.97366 6.12011 3.92678 6.07322C3.87989 6.02634 3.8163 6 3.75 6H2.25ZM2 10.25V10.75C2 10.888 2.112 11 2.25 11H2.75C2.8163 11 2.87989 10.9737 2.92678 10.9268C2.97366 10.8799 3 10.8163 3 10.75V10.25C3 10.1837 2.97366 10.1201 2.92678 10.0732C2.87989 10.0263 2.8163 10 2.75 10H2.25C2.1837 10 2.12011 10.0263 2.07322 10.0732C2.02634 10.1201 2 10.1837 2 10.25ZM4.25 10C4.1837 10 4.12011 10.0263 4.07322 10.0732C4.02634 10.1201 4 10.1837 4 10.25V10.75C4 10.888 4.112 11 4.25 11H9.75C9.8163 11 9.87989 10.9737 9.92678 10.9268C9.97366 10.8799 10 10.8163 10 10.75V10.25C10 10.1837 9.97366 10.1201 9.92678 10.0732C9.87989 10.0263 9.8163 10 9.75 10H4.25Z" fill="currentColor"/></svg></span>
+                <span class="section-card__label">Программирование</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Общая категория / Графика|Графика">
+                <span class="section-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13.4 2.10041C10.25 1.68041 7.15998 2.70041 4.92998 4.93041C2.69998 7.16041 1.66998 10.2504 2.09998 13.4004C2.62998 17.2904 5.55998 20.6104 9.38998 21.6504C10.25 21.8804 11.14 22.0004 12.01 22.0004H12.15C13.18 21.9804 14.12 21.4504 14.67 20.5704C15.21 19.6904 15.27 18.6204 14.82 17.6904L14.62 17.2704C14.17 16.3304 14.52 15.4704 15.01 14.9904C15.5 14.5104 16.35 14.1504 17.29 14.6004L17.7 14.8004C18.63 15.2504 19.71 15.1904 20.58 14.6504C21.0117 14.3853 21.3693 14.0152 21.6194 13.5745C21.8694 13.1338 22.0038 12.637 22.01 12.1304C22.02 11.2104 21.9 10.2804 21.66 9.37041C20.62 5.54041 17.31 2.62041 13.41 2.08041L13.4 2.10041ZM7.32998 14.7604C6.77998 14.7604 6.32998 14.3104 6.32998 13.7604C6.32998 13.2104 6.77998 12.7604 7.32998 12.7604C7.87998 12.7604 8.32998 13.2104 8.32998 13.7604C8.32998 14.3104 7.87998 14.7604 7.32998 14.7604ZM7.39998 11.1804C6.77998 11.1804 6.27998 10.6804 6.27998 10.0604C6.27998 9.44041 6.77998 8.94041 7.39998 8.94041C8.01998 8.94041 8.51998 9.44041 8.51998 10.0604C8.51998 10.6804 8.01998 11.1804 7.39998 11.1804ZM10.21 8.57041C9.87846 8.57041 9.56052 8.43872 9.3261 8.2043C9.09168 7.96988 8.95998 7.65193 8.95998 7.32041C8.95998 6.98889 9.09168 6.67095 9.3261 6.43653C9.56052 6.20211 9.87846 6.07041 10.21 6.07041C10.5415 6.07041 10.8594 6.20211 11.0939 6.43653C11.3283 6.67095 11.46 6.98889 11.46 7.32041C11.46 7.65193 11.3283 7.96988 11.0939 8.2043C10.8594 8.43872 10.5415 8.57041 10.21 8.57041ZM14.27 8.93041C13.51 8.93041 12.89 8.31041 12.89 7.55041C12.89 6.79041 13.51 6.17041 14.27 6.17041C15.03 6.17041 15.65 6.79041 15.65 7.55041C15.65 8.31041 15.03 8.93041 14.27 8.93041Z" fill="currentColor"/></svg></span>
+                <span class="section-card__label">Графика</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Общая категория / Жизнь форума|Жизнь форума">
+                <span class="section-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 3C4.239 3 2 5.216 2 7.95C2 10.157 2.875 15.395 11.488 20.69C11.6425 20.7833 11.8195 20.8327 12 20.8327C12.1805 20.8327 12.3575 20.7833 12.512 20.69C21.126 15.395 22 10.157 22 7.95C22 5.216 19.761 3 17 3C14.239 3 12 6 12 6C12 6 9.761 3 7 3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="section-card__label">Жизнь форума</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+              <button class="section-card" type="button" data-select-section="Общая категория / Тестовый раздел|Тестовый раздел">
+                <span class="section-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20.4999 5C19.6699 5 18.9999 5.67 18.9999 6.5V11H17.9999V4.5C17.9999 3.67 17.3299 3 16.4999 3C15.6699 3 14.9999 3.67 14.9999 4.5V11H13.9999V3.5C13.9999 2.67 13.3299 2 12.4999 2C11.6699 2 10.9999 2.67 10.9999 3.5V11H9.9999V4.5C9.9999 3.67 9.3299 3 8.4999 3C7.6699 3 6.9999 3.67 6.9999 4.5V16.31L4.7799 12.71C4.3399 12 3.4199 11.78 2.7099 12.22C1.9999 12.66 1.7799 13.58 2.2199 14.29L5.5299 19.63C5.97785 20.3543 6.60336 20.9521 7.34714 21.3669C8.09091 21.7817 8.9283 21.9996 9.7799 22H16.9999C19.7599 22 21.9999 19.76 21.9999 17V6.5C21.9999 5.67 21.3299 5 20.4999 5Z" fill="currentColor"/></svg></span>
+                <span class="section-card__label">Тестовый раздел</span>
+                <span class="section-card__arrow" aria-hidden="true">›</span>
+              </button>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- ШАГ 2: ФОРМА СОЗДАНИЯ СТАТЬИ / ТЕМЫ -->
+      <div class="article-composer" data-step="composer" hidden>
+        <div class="article-composer__topbar">
+          <nav class="article-composer__breadcrumbs" aria-label="Хлебные крошки">
+            <button class="article-composer__crumb-btn" type="button" data-back-to-picker>Форум</button>
+            <span class="article-composer__crumb-sep">/</span>
+            <span data-crumb-category>Тематическая категория</span>
+            <span class="article-composer__crumb-sep">/</span>
+            <span class="article-composer__crumb-current" data-crumb-section>Тематические вопросы</span>
+          </nav>
+
+          <button
+            class="article-composer__close"
+            type="button"
+            aria-label="Закрыть окно"
+            data-close-create-post
+          >
+            ✕
+          </button>
+        </div>
+
+        <form class="article-composer__panel" data-article-form>
+          <div class="article-composer__head">
+            <h2 class="article-composer__heading" data-composer-heading>
+              Создать тему в разделе: Тематические вопросы
+            </h2>
+            <button class="article-composer__change-btn" type="button" data-back-to-picker>
+              Сменить раздел
+            </button>
+          </div>
+
+          <div class="article-composer__field">
+            <label class="article-composer__label" for="article-title-input">Заголовок:</label>
+            <p class="article-composer__hint">Будьте конкретны. Представьте, что вы задаёте вопрос другому человеку.</p>
+            <input
+              class="article-composer__input"
+              id="article-title-input"
+              type="text"
+              placeholder=""
+            />
+          </div>
+
+          <div class="article-composer__rules">
+            <h3 class="article-composer__rules-title">Не забудьте ознакомиться с правилами раздела!</h3>
+            <p class="article-composer__rules-text">
+              Нарушение правил может привести к удалению темы или получением баллов.<br />
+              Убедитесь, что вы ознакомились с правилами раздела <strong data-rules-section>Тематические вопросы</strong> перед созданием темы.
+            </p>
+            <button class="article-composer__rules-btn" type="button">Правила раздела</button>
+          </div>
+
+          <!-- Тулбар + область текста -->
+          <!-- Toolbar редактора -->
+<div class="article-editor__toolbar" data-editor-toolbar>
+  <div class="article-editor__group">
+    <button type="button" class="article-editor__btn" data-format="bold" title="Жирный">
+      <b>B</b>
+    </button>
+    <button type="button" class="article-editor__btn" data-format="italic" title="Курсив">
+      <i>I</i>
+    </button>
+    <button type="button" class="article-editor__btn" data-format="strikethrough" title="Зачёркнутый">
+      <s>S</s>
+    </button>
+    <button type="button" class="article-editor__btn" data-format="underline" title="Подчёркнутый">
+      <u>U</u>
+    </button>
+  </div>
+
+  <div class="article-editor__group">
+    <button type="button" class="article-editor__btn" data-format="size" title="Размер текста">
+      A↕
+    </button>
+    <button type="button" class="article-editor__btn" data-format="color" title="Цвет текста">
+      🎨
+    </button>
+  </div>
+
+  <div class="article-editor__group">
+    <button type="button" class="article-editor__btn" data-format="bullet-list" title="Маркированный список">
+      •≡
+    </button>
+    <button type="button" class="article-editor__btn" data-format="numbered-list" title="Нумерованный список">
+      1≡
+    </button>
+  </div>
+
+  <div class="article-editor__group">
+    <button type="button" class="article-editor__btn" data-format="image" title="Вставить изображение">
+      🖼️
+    </button>
+    <button type="button" class="article-editor__btn" data-format="link" title="Вставить ссылку">
+      🔗
+    </button>
+  </div>
+
+  <div class="article-editor__group">
+    <button type="button" class="article-editor__btn" data-format="quote" title="Цитата">
+      ❝
+    </button>
+    <button type="button" class="article-editor__btn" data-format="code" title="Код">
+      &lt;/&gt;
+    </button>
+    <button type="button" class="article-editor__btn" data-format="spoiler" title="Спойлер">
+      👁️
+    </button>
+  </div>
+
+  <div class="article-editor__group">
+    <button type="button" class="article-editor__btn" data-emoji-trigger data-format="emoji" title="Смайлы">
+      ☺
+    </button>
+  </div>
+</div>
+
+<!-- Textarea редактора -->
+<textarea class="article-editor__textarea" data-editor-textarea placeholder="Напишите содержание статьи..."></textarea>
+
+<!-- Emoji Picker -->
+<div class="emoji-picker" data-emoji-picker hidden>
+  <div class="emoji-picker__grid">
+    <button type="button" class="emoji-picker__btn" data-emoji="😀">😀</button>
+    <button type="button" class="emoji-picker__btn" data-emoji="😂">😂</button>
+    <button type="button" class="emoji-picker__btn" data-emoji="😍">😍</button>
+    <button type="button" class="emoji-picker__btn" data-emoji="🤔">🤔</button>
+    <button type="button" class="emoji-picker__btn" data-emoji="😎">😎</button>
+    <button type="button" class="emoji-picker__btn" data-emoji="😢">😢</button>
+    <button type="button" class="emoji-picker__btn" data-emoji="😡">😡</button>
+    <button type="button" class="emoji-picker__btn" data-emoji="👍">👍</button>
+    <button type="button" class="emoji-picker__btn" data-emoji="👎">👎</button>
+    <button type="button" class="emoji-picker__btn" data-emoji="❤️">❤️</button>
+    <button type="button" class="emoji-picker__btn" data-emoji="🔥">🔥</button>
+    <button type="button" class="emoji-picker__btn" data-emoji="✨">✨</button>
+    <!-- Добавь больше эмодзи по необходимости -->
+  </div>
+</div>
+
+<!-- Color Picker -->
+<div class="color-picker" data-color-picker hidden>
+  <input type="color" class="color-picker__input" data-color-input value="#228e5d">
+  <div class="color-picker__presets">
+    <button type="button" class="color-picker__preset" data-color="#ff0000" style="background: #ff0000"></button>
+    <button type="button" class="color-picker__preset" data-color="#00ff00" style="background: #00ff00"></button>
+    <button type="button" class="color-picker__preset" data-color="#0000ff" style="background: #0000ff"></button>
+    <button type="button" class="color-picker__preset" data-color="#ffff00" style="background: #ffff00"></button>
+    <button type="button" class="color-picker__preset" data-color="#ff00ff" style="background: #ff00ff"></button>
+    <button type="button" class="color-picker__preset" data-color="#00ffff" style="background: #00ffff"></button>
+  </div>
+</div>
+
+<!-- Size Selector -->
+<div class="size-selector" data-size-selector hidden>
+  <button type="button" class="size-selector__btn" data-size="12">12px</button>
+  <button type="button" class="size-selector__btn" data-size="14">14px</button>
+  <button type="button" class="size-selector__btn" data-size="16">16px</button>
+  <button type="button" class="size-selector__btn" data-size="18">18px</button>
+  <button type="button" class="size-selector__btn" data-size="20">20px</button>
+  <button type="button" class="size-selector__btn" data-size="24">24px</button>
+  <button type="button" class="size-selector__btn" data-size="28">28px</button>
+  <button type="button" class="size-selector__btn" data-size="32">32px</button>
+</div>
+
+          <div class="article-composer__field">
+            <label class="article-composer__label" for="article-tags-input">Метки:</label>
+            <p class="article-composer__hint">Несколько меток могут быть разделены запятыми</p>
+            <input
+              class="article-composer__input"
+              id="article-tags-input"
+              type="text"
+            />
+          </div>
+
+          <div class="article-composer__actions">
+            <button class="article-composer__btn article-composer__btn--primary" type="submit">
+              Создать тему
+            </button>
+            <button class="article-composer__btn article-composer__btn--secondary" type="button">
+              Предварительный просмотр
+            </button>
+          </div>
+
+          <div class="article-composer__schedule">
+            <label class="article-composer__check">
+              <input type="checkbox" data-schedule-toggle />
+              <span>Отложить публикацию темы</span>
+            </label>
+            <div class="article-composer__schedule-inputs">
+              <input class="article-composer__mini-input" type="text" value="30-11-2026" aria-label="Дата публикации" />
+              <input class="article-composer__mini-input article-composer__mini-input--time" type="text" value="19 : 14" aria-label="Время публикации" />
+            </div>
+          </div>
+
+          <div class="article-composer__settings">
+            <div class="article-composer__settings-title">Настройки:</div>
+            <label class="article-composer__check">
+              <input type="checkbox" />
+              <span>Не оповещать подписчиков о создании темы</span>
+            </label>
+            <label class="article-composer__check">
+              <input type="checkbox" />
+              <span>Скрывать контакты в теме</span>
+            </label>
+            <label class="article-composer__check">
+              <input type="checkbox" checked />
+              <span>Разрешить просить "Личный" (если есть "хайд" в теме)</span>
+            </label>
+            <label class="article-composer__check">
+              <input type="checkbox" checked />
+              <span>Подписаться на тему...</span>
+            </label>
+            <label class="article-composer__check">
+              <input type="checkbox" />
+              <span>и получать уведомления на электронную почту</span>
+            </label>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Окно для незарегистрированных пользователей -->
+<div class="auth-required-modal" data-auth-required-modal hidden>
+  <div class="auth-required-modal__backdrop" data-auth-required-close></div>
+
+  <div class="auth-required-modal__dialog" data-auth-required-dialog role="dialog" aria-modal="true" aria-labelledby="auth-required-title" aria-describedby="auth-required-text" tabindex="-1">
+    <button class="auth-required-modal__close" type="button" data-auth-required-close aria-label="Закрыть окно">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18"/>
+      </svg>
+    </button>
+
+    <div class="auth-required-modal__icon" aria-hidden="true">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/>
+        <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/>
+        <circle cx="12" cy="15" r="1.4" fill="currentColor" stroke="none"/>
+        <path d="M12 16.4v1.6"/>
+      </svg>
+    </div>
+
+    <h2 class="auth-required-modal__title" id="auth-required-title">Требуется аккаунт</h2>
+    <p class="auth-required-modal__text" id="auth-required-text" data-auth-required-message>
+      Это действие доступно только зарегистрированным пользователям. Создайте аккаунт или войдите в существующий, чтобы продолжить.
+    </p>
+
+    <ul class="auth-required-modal__perks">
+      <li class="auth-required-modal__perks-item">
+        <span class="auth-required-modal__perks-check" aria-hidden="true">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
+        </span>
+        Лайки и репосты
+      </li>
+      <li class="auth-required-modal__perks-item">
+        <span class="auth-required-modal__perks-check" aria-hidden="true">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
+        </span>
+        Комментарии
+      </li>
+      <li class="auth-required-modal__perks-item">
+        <span class="auth-required-modal__perks-check" aria-hidden="true">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
+        </span>
+        Свои темы
+      </li>
+      <li class="auth-required-modal__perks-item">
+        <span class="auth-required-modal__perks-check" aria-hidden="true">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
+        </span>
+        Закладки
+      </li>
+    </ul>
+
+    <div class="auth-required-modal__actions">
+      <a class="auth-required-modal__btn auth-required-modal__btn--primary" href="profile.html#register" data-auth-required-primary>
+        Зарегистрироваться
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="auth-required-modal__btn auth-required-modal__btn--ghost" href="profile.html#login">
+        Уже есть аккаунт? Войти
+      </a>
+    </div>
+
+    <p class="auth-required-modal__note">
+      Читать форум можно и без аккаунта ·
+      <button class="auth-required-modal__note-dismiss" type="button" data-auth-required-close>продолжить чтение</button>
+    </p>
+  </div>
+</div>
 </body>
 </html> 

@@ -10,26 +10,33 @@
         left: rem(12);
         top: 50%;
         transform: translateY(-50%);
-        pointer-events: none;
-
         display: flex;
         align-items: center;
         justify-content: center;
         width: rem(16);
         height: rem(16);
         line-height: 0;
-
-        font-size: rem(16);
-        color: var(--color-text-light);
-        opacity: 0.7;
-        transition: opacity var(--transition-duration) ease;
+        pointer-events: none;
         z-index: 1;
+        color: var(--color-text-secondary);
+        opacity: 0.85;
+        transition:
+            color var(--transition-duration) ease,
+            opacity var(--transition-duration) ease;
 
         svg {
             display: block;
-            color: var(--color-text-light);
             width: rem(16);
             height: rem(16);
+
+            // Перекрашиваем захардкоженные stroke="#33363F" в цвет темы
+            path,
+            circle,
+            line,
+            polyline,
+            rect {
+                stroke: currentColor;
+            }
         }
     }
 
@@ -38,16 +45,27 @@
         height: rem(38);
         padding: rem(8) rem(14) rem(8) rem(38);
         font-size: var(--font-size-sm);
-        color: var(--color-text-main);
+        color: var(--color-text-light);
+        caret-color: var(--color-accent);
 
-        // Стеклянный фон — всегда
-        background-color: rgba(255, 255, 255, 0.12);
+        // Многослойное стекло: диагональный блик + полупрозрачная база
+        background:
+            linear-gradient(
+                135deg,
+                rgba(255, 255, 255, 0.10) 0%,
+                rgba(255, 255, 255, 0.03) 55%,
+                rgba(255, 255, 255, 0.06) 100%
+            ),
+            rgba(255, 255, 255, 0.04);
         backdrop-filter: blur(14px) saturate(160%);
         -webkit-backdrop-filter: blur(14px) saturate(160%);
 
-        border: rem(1) solid rgba(255, 255, 255, 0.18);
+        border: rem(1) solid rgba(255, 255, 255, 0.14);
         border-radius: var(--border-radius-md);
-        box-shadow: inset 0 rem(1) rem(2) rgba(255, 255, 255, 0.06);
+        box-shadow:
+            inset 0 rem(1) 0 rgba(255, 255, 255, 0.12),
+            inset 0 rem(-1) 0 rgba(0, 0, 0, 0.25),
+            0 rem(2) rem(8) rgba(0, 0, 0, 0.25);
 
         transition:
             background-color var(--transition-duration) ease,
@@ -56,29 +74,45 @@
 
         &::placeholder {
             color: var(--color-text-secondary);
+            opacity: 1;
+        }
+
+        &.is-typing::placeholder {
+            color: #a9a9a9;
         }
 
         @include hover {
-            background-color: rgba(255, 255, 255, 0.16);
             border-color: rgba(255, 255, 255, 0.24);
+            box-shadow:
+                inset 0 rem(1) 0 rgba(255, 255, 255, 0.16),
+                inset 0 rem(-1) 0 rgba(0, 0, 0, 0.25),
+                0 rem(3) rem(10) rgba(0, 0, 0, 0.3);
         }
 
         &:focus {
             outline: none;
-            background-color: rgba(255, 255, 255, 0.2);
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(255, 255, 255, 0.06) 0%,
+                    rgba(255, 255, 255, 0.02) 100%
+                ),
+                rgba(0, 0, 0, 0.35);
             border-color: var(--color-primary);
             box-shadow:
-                inset 0 rem(1) rem(2) rgba(255, 255, 255, 0.06),
-                0 0 0 rem(3) rgba(34, 142, 93, 0.18);
+                inset 0 rem(1) 0 rgba(255, 255, 255, 0.08),
+                0 0 0 rem(3) rgba(34, 142, 93, 0.18),
+                0 rem(3) rem(12) rgba(0, 0, 0, 0.35);
         }
     }
 
-    // 🔑 подсветка иконки через :has() — работает независимо от порядка в DOM
     &:has(.search-box__input:hover) .search-box__icon {
         opacity: 1;
+        color: var(--color-text-light);
     }
 
     &:has(.search-box__input:focus) .search-box__icon {
         opacity: 1;
+        color: var(--color-accent);
     }
 }
