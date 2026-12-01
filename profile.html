@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Личный кабинет — mrlarp</title>
+  <link rel="stylesheet" href="styles/main.css" />
+  <script type="module" defer src="javascript/main.js"></script>
+</head>
+<body class="profile-page">
+
+  <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+    <symbol id="i-like" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9.92 21.08 13.45 21.07c2.5 0 3.76 0 4.75-.65 1-.64 1.5-1.79 2.53-4.08l.2-.42c1.13-2.54 1.7-3.81 1.1-4.73-.58-.9-1.97-.9-4.76-.9h-.8c-1.24 0-1.85 0-2.15-.35-.3-.33-.22-1.02-.04-2.4.14-1.17.12-2.47-.41-3.37-.47-.79-1.42-1.1-2.3-1.2-.76-.1-1.14-.14-1.47.14-.33.28-.36.8-.41 1.81-.03.54-.1 1.12-.26 1.65-.2.73-.63 1.62-.98 2.3-.2.32-.36.66-.48 1.02-.06.24-.06.5-.06 1.04v8.15c0 .94 0 1.41.3 1.7.29.3.76.3 1.7.3M5.12 20.42v-9.53c0-.14-.01-.24-.02-.3a.42.42 0 0 0-.35-.35l-.3-.01c-.6 0-.9 0-1.15.06a1.9 1.9 0 0 0-1.43 1.43c-.06.25-.06.55-.06 1.16v5.55c0 .6 0 .9.06 1.15a1.9 1.9 0 0 0 1.43 1.43c.38.07.77.09 1.16.07.15 0 .22 0 .29-.02a.42.42 0 0 0 .35-.35c.02-.07.02-.14.02-.3"/>
+    </symbol>
+    <symbol id="i-comment" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 19c3.771 0 5.657 0 6.828-1.172C21.999 16.656 22 14.771 22 11s0-5.657-1.172-6.828C19.656 3.001 17.771 3 14 3h-4C6.229 3 4.343 3 3.172 4.172 2.001 5.344 2 7.229 2 11s0 5.657 1.172 6.828c.653.654 1.528.943 2.828 1.07"/>
+      <path d="M14 19c-1.236 0-2.598.5-3.841 1.145-1.998 1.037-2.997 1.556-3.489 1.225-.492-.331-.399-1.355-.212-3.404L6.5 17.5"/>
+    </symbol>
+    <symbol id="i-repost" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 18.5h4.5c3.287 0 4.931 0 6.038-.908a4 4 0 0 0 .554-.554C20 15.93 20 14.288 20 11M16 5.5h-4.5c-3.287 0-4.931 0-6.038.908a4 4 0 0 0-.554.554C4 8.07 4 9.712 4 13"/>
+      <path d="M13.5 2S17 4.578 17 5.5 13.5 9 13.5 9M10.5 15S7 17.578 7 18.5 10.5 22 10.5 22"/>
+    </symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 7h16M9.5 7V5.2A1.2 1.2 0 0 1 10.7 4h2.6a1.2 1.2 0 0 1 1.2 1.2V7"/>
+      <path d="M6.5 7l.8 12.1A1.5 1.5 0 0 0 8.8 20.5h6.4a1.5 1.5 0 0 0 1.5-1.4L17.5 7M10.5 11v6M13.5 11v6"/>
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/>
+    </symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 20h4l10-10a2.8 2.8 0 1 0-4-4L4 16v4Z"/><path d="M13.5 6.5l4 4"/>
+    </symbol>
+    <symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 15V4M8.5 7.5 12 4l3.5 3.5"/><path d="M5 13v5.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V13"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h1.2l1-1.8a1 1 0 0 1 .9-.5h6.8a1 1 0 0 1 .9.5L17.3 6h1.2A2.5 2.5 0 0 1 21 8.5v8A2.5 2.5 0 0 1 18.5 19h-13A2.5 2.5 0 0 1 3 16.5v-8Z"/><circle cx="12" cy="12.2" r="3.4"/>
+    </symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/>
+    </symbol>
+    <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M10 13.5a4 4 0 0 0 5.7 0l2.8-2.8a4 4 0 1 0-5.7-5.7L11.4 6.4"/><path d="M14 10.5a4 4 0 0 0-5.7 0l-2.8 2.8a4 4 0 1 0 5.7 5.7l1.4-1.4"/>
+    </symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 9a6 6 0 1 1 12 0c0 3.2.7 5 1.5 6H4.5C5.3 14 6 12.2 6 9Z"/><path d="M10 18.5a2 2 0 0 0 4 0"/>
+    </symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M19 12H5M11 6l-6 6 6 6"/>
+    </symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/>
+    </symbol>
+  </svg>
+
+  <!-- ================= HEADER (как на index) ================= -->
+  <header class="header" data-header>
+    <div class="header__inner container">
+      <div class="header__left">
+        <a class="header__logo" href="index.html" aria-label="На главную">
+          <img class="header__logo-img" src="img/logo.png" alt="Логотип FORUM BLOG" width="28" height="28" decoding="async" />
+        </a>
+
+        <nav class="header__nav" aria-label="Навигация по сайту">
+          <ul class="header__nav-list">
+            <li class="header__nav-item header__nav-item--has-dropdown" data-dropdown>
+              <button class="header__nav-link header__nav-link--dropdown" type="button" aria-expanded="false" data-dropdown-toggle>
+                <span>Соц. сети</span>
+                <span class="header__caret" aria-hidden="true">⌄</span>
+              </button>
+
+              <div class="header__dropdown header__dropdown--grid" data-dropdown-menu>
+                <div class="header__dropdown-section">
+                  <h3 class="header__dropdown-heading">Официальные</h3>
+                  <ul class="header__dropdown-list">
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://lolz.live/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="avatar.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">LOLZTEAM</span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://lzt.market/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="avatar.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">LZT</span>
+                        <span class="header__dropdown-tag header__dropdown-tag--danger">SCAM</span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://lolz.live/blog/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="avatar.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">LOLZTEAM DEV BLOG</span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://vk.com/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="avatar.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">Группа ВКонтакте</span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://youtube.com/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="avatar.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">YouTube канал</span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="avatar.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">LOLZTEAM TG чат</span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://discord.com/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="avatar.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">Discord сервер</span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://ulta.gg/" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="avatar.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">УЛЬТА</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="header__dropdown-section">
+                  <h3 class="header__dropdown-heading">Сообщество</h3>
+                  <ul class="header__dropdown-list">
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://t.me/chronicles" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="avatar.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">ХРОНИКИ LOLZ</span>
+                      </a>
+                    </li>
+                    <li class="header__dropdown-item">
+                      <a class="header__dropdown-link" href="https://t.me/xh" target="_blank" rel="noopener noreferrer">
+                        <img class="header__dropdown-avatar" src="avatar.png" alt="" width="26" height="26" />
+                        <span class="header__dropdown-label">ХН</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+
+            <li class="header__nav-item header__nav-item--has-dropdown" data-dropdown>
+              <button class="header__nav-link header__nav-link--dropdown header__nav-link--dot" type="button" aria-expanded="false" data-dropdown-toggle>
+                <span>Другое</span>
+                <span class="header__caret" aria-hidden="true">⌄</span>
+              </button>
+
+              <ul class="header__dropdown" data-dropdown-menu>
+                <li class="header__dropdown-item"><a class="header__dropdown-link" href="support.html"><span class="header__dropdown-label">Не пришли деньги?</span></a></li>
+                <li class="header__dropdown-item"><a class="header__dropdown-link" href="help.html"><span class="header__dropdown-label">Нужна помощь</span></a></li>
+                <li class="header__dropdown-item"><a class="header__dropdown-link" href="faq.html"><span class="header__dropdown-label">FAQ</span></a></li>
+                <li class="header__dropdown-item"><a class="header__dropdown-link" href="rules.html"><span class="header__dropdown-label">Правила форума</span></a></li>
+                <li class="header__dropdown-item"><a class="header__dropdown-link" href="changelog.html"><span class="header__dropdown-label">Изменения на сайте</span></a></li>
+                <li class="header__dropdown-item"><a class="header__dropdown-link" href="users.html"><span class="header__dropdown-label">Пользователи</span></a></li>
+                <li class="header__dropdown-item"><a class="header__dropdown-link" href="banned.html"><span class="header__dropdown-label">Заблокированные</span></a></li>
+                <li class="header__dropdown-item"><a class="header__dropdown-link" href="ads.html"><span class="header__dropdown-label">Реклама</span></a></li>
+                <li class="header__dropdown-item">
+                  <a class="header__dropdown-link" href="notifications.html">
+                    <span class="header__dropdown-label">Уведомления</span>
+                    <span class="header__dropdown-badge">6</span>
+                  </a>
+                </li>
+                <li class="header__dropdown-item"><a class="header__dropdown-link" href="index.html#create-post"><span class="header__dropdown-label">Создать статью</span></a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <form class="header__search search-box" role="search" data-header-search>
+        <label class="visually-hidden" for="header-search-input">Поиск по названиям статей</label>
+        <span class="search-box__icon" aria-hidden="true"><svg width="16" height="16"><use href="#i-search"/></svg></span>
+        <input class="search-box__input" id="header-search-input" type="search" name="q" placeholder="Найти статью..." autocomplete="off" />
+      </form>
+
+      <div class="header__user-panel">
+        <div class="header__notifications" data-notifications>
+          <button class="header__icon-btn header__icon-btn--notifications" type="button" data-notifications-trigger aria-expanded="false" aria-label="Уведомления">
+            <span class="header__icon" aria-hidden="true"><svg width="24" height="24"><use href="#i-bell"/></svg></span>
+            <span class="header__counter">6</span>
+          </button>
+
+          <div class="notifications-popover" data-notifications-popover>
+            <div class="notifications-popover__header">
+              <span class="notifications-popover__title">Уведомления</span>
+              <span class="notifications-popover__badge">6</span>
+            </div>
+
+            <ul class="notifications-popover__list" data-notifications-list>
+              <li class="notifications-popover__item is-unread">
+                <a class="notifications-popover__link" href="post.html?id=101#comments">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="avatar.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--reply">↩</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text"><strong>mrlarp</strong> ответил на ваш комментарий в теме <em>«Как устроена архитектура форума»</em></span>
+                    <span class="notifications-popover__quote">«Согласен, для быстрого старта такой структуры хватает.»</span>
+                    <span class="notifications-popover__time">5 мин. назад</span>
+                  </span>
+                  <span class="notifications-popover__dot"></span>
+                </a>
+              </li>
+              <li class="notifications-popover__item is-unread">
+                <a class="notifications-popover__link" href="post.html?id=102">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="avatar.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--like">👍</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text"><strong>aimlock_228</strong> поставил лайк вашему посту <em>«Гайд по Counter-Strike 2»</em></span>
+                    <span class="notifications-popover__time">18 мин. назад</span>
+                  </span>
+                  <span class="notifications-popover__dot"></span>
+                </a>
+              </li>
+              <li class="notifications-popover__item is-unread">
+                <a class="notifications-popover__link" href="post.html?id=103">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="avatar.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--repost">🔁</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text"><strong>skintrader</strong> сделал репост вашей публикации <em>«Торговля скинами»</em></span>
+                    <span class="notifications-popover__time">42 мин. назад</span>
+                  </span>
+                  <span class="notifications-popover__dot"></span>
+                </a>
+              </li>
+              <li class="notifications-popover__item is-unread">
+                <a class="notifications-popover__link" href="profile.html">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="avatar.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--follow">+</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text"><strong>user_dev33c</strong> подписался на ваш профиль</span>
+                    <span class="notifications-popover__time">1 ч. назад</span>
+                  </span>
+                  <span class="notifications-popover__dot"></span>
+                </a>
+              </li>
+              <li class="notifications-popover__item is-unread">
+                <a class="notifications-popover__link" href="post.html?id=102#comments">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="avatar.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--comment">💬</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text"><strong>s1mple_fan</strong> написал комментарий к вашему посту</span>
+                    <span class="notifications-popover__quote">«А есть разбор для Anubis на стороне атаки?»</span>
+                    <span class="notifications-popover__time">2 ч. назад</span>
+                  </span>
+                  <span class="notifications-popover__dot"></span>
+                </a>
+              </li>
+              <li class="notifications-popover__item is-unread">
+                <a class="notifications-popover__link" href="post.html?id=104">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="avatar.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--mention">@</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text"><strong>trade_guru</strong> отметил вас в посте <em>«Dota 2: патч 7.38»</em></span>
+                    <span class="notifications-popover__quote">«@you подскажи, как лучше собирать этот слот в миде.»</span>
+                    <span class="notifications-popover__time">3 ч. назад</span>
+                  </span>
+                  <span class="notifications-popover__dot"></span>
+                </a>
+              </li>
+              <li class="notifications-popover__item">
+                <a class="notifications-popover__link" href="post.html?id=204">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="avatar.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--like">👍</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text"><strong>kiber_kot</strong> поставил лайк вашему посту <em>«Настройка Sass в проекте»</em></span>
+                    <span class="notifications-popover__time">Вчера, 21:14</span>
+                  </span>
+                </a>
+              </li>
+              <li class="notifications-popover__item">
+                <a class="notifications-popover__link" href="post.html?id=203#comments">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="avatar.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--reply">↩</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text"><strong>night_coder</strong> ответил на ваш комментарий в теме <em>«Оптимизация SQLite»</em></span>
+                    <span class="notifications-popover__quote">«Проверил с индексами — запросы стали в 4 раза быстрее.»</span>
+                    <span class="notifications-popover__time">Вчера, 16:40</span>
+                  </span>
+                </a>
+              </li>
+              <li class="notifications-popover__item">
+                <a class="notifications-popover__link" href="profile.html">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="avatar.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--follow">+</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text"><strong>zero_day</strong> подписался на ваш профиль</span>
+                    <span class="notifications-popover__time">2 дня назад</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+
+            <div class="notifications-popover__footer">
+              <button class="notifications-popover__all-btn" type="button" data-notifications-expand aria-expanded="false">Все уведомления</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="header__auth-buttons">
+          <a class="header__auth-btn header__auth-btn--login" href="auth.html">Войти</a>
+          <a class="header__auth-btn header__auth-btn--register" href="auth.html">Регистрация</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= КНОПКА ОБРАТНО НА ФОРУМ ================= -->
+  <div class="profile-backbar">
+    <div class="container profile-backbar__inner">
+      <a class="profile-back" href="index.html">
+        <span class="profile-back__arrow" aria-hidden="true"><svg width="16" height="16"><use href="#i-arrow-left"/></svg></span>
+        <span class="profile-back__label">Обратно на форум</span>
+      </a>
+
+      <nav class="profile-crumbs" aria-label="Хлебные крошки">
+        <a class="profile-crumbs__link" href="index.html">
+          <svg width="13" height="13" aria-hidden="true"><use href="#i-grid"/></svg>
+          Форум
+        </a>
+        <span class="profile-crumbs__sep" aria-hidden="true">/</span>
+        <span class="profile-crumbs__current">Личный кабинет</span>
+      </nav>
+
+      <span class="profile-backbar__hint">Профиль · <b data-crumb-name>mrlarp</b></span>
+    </div>
+  </div>
+
+  <!-- ================= ЛИЧНЫЙ КАБИНЕТ ================= -->
+  <main class="main profile">
+    <div class="container">
+
+      <section class="profile-hero">
+        <div class="profile-hero__banner" aria-hidden="true">
+          <span class="profile-hero__aurora"></span>
+          <span class="profile-hero__grain"></span>
+        </div>
+
+        <div class="profile-hero__body">
+          <div class="profile-hero__avatar-col">
+            <button class="profile-avatar" type="button" data-avatar-trigger aria-label="Сменить аватар">
+              <span class="profile-avatar__ring" aria-hidden="true"></span>
+              <img class="profile-avatar__img" src="avatar.png" alt="Аватар mrlarp" data-hero-avatar />
+              <span class="profile-avatar__overlay" aria-hidden="true">
+                <svg width="20" height="20"><use href="#i-camera"/></svg>
+                Сменить
+              </span>
+            </button>
+            <span class="profile-hero__presence"><i></i> онлайн</span>
+          </div>
+
+          <div class="profile-hero__identity">
+            <div class="profile-hero__name-row">
+              <h1 class="profile-hero__name" data-hero-name>mrlarp</h1>
+              <button class="profile-hero__rename" type="button" data-edit-open="nickname" aria-label="Сменить ник">
+                <svg width="14" height="14"><use href="#i-pencil"/></svg>
+              </button>
+              <span class="profile-hero__badge">Автор</span>
+            </div>
+            <p class="profile-hero__handle" data-hero-handle>@mrlarp</p>
+            <p class="profile-hero__bio" data-hero-bio>Фронтенд-разработчик. Пишу про SCSS, архитектуру интерфейсов и всё, что ускоряет сборку.</p>
+            <ul class="profile-hero__meta">
+              <li><svg width="14" height="14"><use href="#i-calendar"/></svg> На форуме с марта 2024</li>
+              <li data-hero-location><svg width="14" height="14"><use href="#i-pin"/></svg> <span>Москва</span></li>
+              <li data-hero-link><svg width="14" height="14"><use href="#i-link"/></svg> <a href="https://github.com/mrlarp" target="_blank" rel="noopener noreferrer">github.com/mrlarp</a></li>
+            </ul>
+          </div>
+
+          <div class="profile-hero__actions">
+            <button class="profile-btn profile-btn--primary" type="button" data-edit-open="profile">
+              <svg width="15" height="15"><use href="#i-pencil"/></svg> Редактировать профиль
+            </button>
+            <button class="profile-btn profile-btn--ghost" type="button" data-share>
+              <svg width="15" height="15"><use href="#i-share"/></svg> Поделиться
+            </button>
+          </div>
+        </div>
+
+        <div class="profile-stats">
+          <button class="profile-stat is-active" type="button" data-stat="posts" style="--stat-hue:152">
+            <span class="profile-stat__value" data-count="posts">4</span><span class="profile-stat__label">Посты</span>
+          </button>
+          <button class="profile-stat" type="button" data-stat="followers" style="--stat-hue:210">
+            <span class="profile-stat__value" data-count="followers">8</span><span class="profile-stat__label">Подписчики</span>
+          </button>
+          <button class="profile-stat" type="button" data-stat="following" style="--stat-hue:38">
+            <span class="profile-stat__value" data-count="following">5</span><span class="profile-stat__label">Подписки</span>
+          </button>
+          <button class="profile-stat" type="button" data-stat="likes" style="--stat-hue:344">
+            <span class="profile-stat__value" data-count="likes">4</span><span class="profile-stat__label">Лайки</span>
+          </button>
+          <button class="profile-stat" type="button" data-stat="reposts" style="--stat-hue:188">
+            <span class="profile-stat__value" data-count="reposts">3</span><span class="profile-stat__label">Репосты</span>
+          </button>
+        </div>
+      </section>
+
+      <div class="profile-workspace">
+        <div class="profile-tabs">
+          <div class="profile-tabs__scroller">
+            <div class="profile-tabs__list" role="tablist" aria-label="Содержимое профиля" data-tablist>
+              <button class="profile-tab is-active" type="button" role="tab" aria-selected="true" data-tab="posts">Посты <span class="profile-tab__count" data-count="posts">4</span></button>
+              <button class="profile-tab" type="button" role="tab" aria-selected="false" data-tab="followers">Подписчики <span class="profile-tab__count" data-count="followers">8</span></button>
+              <button class="profile-tab" type="button" role="tab" aria-selected="false" data-tab="following">Подписки <span class="profile-tab__count" data-count="following">5</span></button>
+              <button class="profile-tab" type="button" role="tab" aria-selected="false" data-tab="likes">Лайки <span class="profile-tab__count" data-count="likes">4</span></button>
+              <button class="profile-tab" type="button" role="tab" aria-selected="false" data-tab="reposts">Репосты <span class="profile-tab__count" data-count="reposts">3</span></button>
+              <span class="profile-tabs__indicator" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="profile-toolbar">
+          <div class="profile-search">
+            <span class="profile-search__icon" aria-hidden="true"><svg width="15" height="15"><use href="#i-search"/></svg></span>
+            <input class="profile-search__input" type="search" placeholder="Поиск по постам" autocomplete="off" data-search aria-label="Поиск по разделу" />
+          </div>
+          <label class="profile-sort" data-sort-wrap>
+            <span class="profile-sort__label">Сортировка</span>
+            <select class="profile-sort__select" data-sort>
+              <option value="new">Сначала новые</option>
+              <option value="old">Сначала старые</option>
+              <option value="popular">Популярные</option>
+            </select>
+          </label>
+          <span class="profile-toolbar__result" data-result>4 поста</span>
+        </div>
+
+        <!-- ПОСТЫ -->
+        <section class="profile-panel" data-panel="posts">
+          <div class="profile-item" data-date="2026-11-27" data-popularity="410">
+            <article class="post-card" data-post-id="201">
+              <div class="post-card__header">
+                <div class="post-card__author">
+                  <a class="post-card__author-link" href="profile.html"><img class="post-card__avatar" src="avatar.png" alt="" width="22" height="22" /><span class="post-card__username">mrlarp</span></a>
+                  <span class="post-card__topic">Веб-разработка</span>
+                </div>
+                <div class="post-card__meta"><time class="post-card__date" datetime="2026-11-27">27.11.2026</time></div>
+              </div>
+              <div class="post-card__body">
+                <h2 class="post-card__title"><a class="post-card__title-link" href="post.html?id=201">Как устроена архитектура форума и мини-блога</a></h2>
+                <p class="post-card__excerpt">Краткий обзор разделов ленты, карточек публикаций, системы уведомлений и личного кабинета пользователя.</p>
+              </div>
+              <div class="post-card__footer">
+                <div class="post-card__actions">
+                  <button class="post-card__action" type="button" data-action="like" aria-pressed="false"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-like"/></svg><span class="post-card__action-count" data-likes-count>24</span></button>
+                  <a class="post-card__action" href="post.html?id=201#comments"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-comment"/></svg><span class="post-card__action-count">8</span></a>
+                  <button class="post-card__action" type="button" data-action="repost" aria-pressed="false"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-repost"/></svg><span class="post-card__action-count" data-reposts-count>3</span></button>
+                  <button class="profile-icon-btn" type="button" data-action="delete" aria-label="Удалить пост"><svg width="14" height="14"><use href="#i-trash"/></svg></button>
+                </div>
+                <div class="post-card__stats"><span class="post-card__views">410 просмотров</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="profile-item" data-date="2026-11-24" data-popularity="1240">
+            <article class="post-card" data-post-id="202">
+              <div class="post-card__header">
+                <div class="post-card__author">
+                  <a class="post-card__author-link" href="profile.html"><img class="post-card__avatar" src="avatar.png" alt="" width="22" height="22" /><span class="post-card__username">mrlarp</span></a>
+                  <span class="post-card__topic">Веб-разработка</span>
+                </div>
+                <div class="post-card__meta"><time class="post-card__date" datetime="2026-11-24">24.11.2026</time></div>
+              </div>
+              <div class="post-card__body">
+                <h2 class="post-card__title"><a class="post-card__title-link" href="post.html?id=202">SCSS-миксины для адаптива: fluid() и rem()</a></h2>
+                <p class="post-card__excerpt">Разбираю пару хелперов, которые убирают десятки медиазапросов и держат типографику в узде на любом экране.</p>
+              </div>
+              <div class="post-card__footer">
+                <div class="post-card__actions">
+                  <button class="post-card__action" type="button" data-action="like" aria-pressed="true"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-like"/></svg><span class="post-card__action-count" data-likes-count>56</span></button>
+                  <a class="post-card__action" href="post.html?id=202#comments"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-comment"/></svg><span class="post-card__action-count">12</span></a>
+                  <button class="post-card__action" type="button" data-action="repost" aria-pressed="false"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-repost"/></svg><span class="post-card__action-count" data-reposts-count>9</span></button>
+                  <button class="profile-icon-btn" type="button" data-action="delete" aria-label="Удалить пост"><svg width="14" height="14"><use href="#i-trash"/></svg></button>
+                </div>
+                <div class="post-card__stats"><span class="post-card__views">1 240 просмотров</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="profile-item" data-date="2026-11-19" data-popularity="2410">
+            <article class="post-card" data-post-id="203">
+              <div class="post-card__header">
+                <div class="post-card__author">
+                  <a class="post-card__author-link" href="profile.html"><img class="post-card__avatar" src="avatar.png" alt="" width="22" height="22" /><span class="post-card__username">mrlarp</span></a>
+                  <span class="post-card__topic">Программирование</span>
+                </div>
+                <div class="post-card__meta"><time class="post-card__date" datetime="2026-11-19">19.11.2026</time></div>
+              </div>
+              <div class="post-card__body">
+                <h2 class="post-card__title"><a class="post-card__title-link" href="post.html?id=203">Оптимизация SQLite: индексы, которые реально работают</a></h2>
+                <p class="post-card__excerpt">Составные индексы, покрывающие запросы и EXPLAIN QUERY PLAN на живых данных форума.</p>
+              </div>
+              <div class="post-card__footer">
+                <div class="post-card__actions">
+                  <button class="post-card__action" type="button" data-action="like" aria-pressed="false"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-like"/></svg><span class="post-card__action-count" data-likes-count>87</span></button>
+                  <a class="post-card__action" href="post.html?id=203#comments"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-comment"/></svg><span class="post-card__action-count">31</span></a>
+                  <button class="post-card__action" type="button" data-action="repost" aria-pressed="true"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-repost"/></svg><span class="post-card__action-count" data-reposts-count>12</span></button>
+                  <button class="profile-icon-btn" type="button" data-action="delete" aria-label="Удалить пост"><svg width="14" height="14"><use href="#i-trash"/></svg></button>
+                </div>
+                <div class="post-card__stats"><span class="post-card__views">2 410 просмотров</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="profile-item" data-date="2026-11-12" data-popularity="780">
+            <article class="post-card" data-post-id="204">
+              <div class="post-card__header">
+                <div class="post-card__author">
+                  <a class="post-card__author-link" href="profile.html"><img class="post-card__avatar" src="avatar.png" alt="" width="22" height="22" /><span class="post-card__username">mrlarp</span></a>
+                  <span class="post-card__topic">Веб-разработка</span>
+                </div>
+                <div class="post-card__meta"><time class="post-card__date" datetime="2026-11-12">12.11.2026</time></div>
+              </div>
+              <div class="post-card__body">
+                <h2 class="post-card__title"><a class="post-card__title-link" href="post.html?id=204">Настройка Sass в проекте без боли</a></h2>
+                <p class="post-card__excerpt">Структура partial-файлов, единая точка входа и порядок импортов, который не ломается через полгода.</p>
+              </div>
+              <div class="post-card__footer">
+                <div class="post-card__actions">
+                  <button class="post-card__action" type="button" data-action="like" aria-pressed="false"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-like"/></svg><span class="post-card__action-count" data-likes-count>33</span></button>
+                  <a class="post-card__action" href="post.html?id=204#comments"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-comment"/></svg><span class="post-card__action-count">6</span></a>
+                  <button class="post-card__action" type="button" data-action="repost" aria-pressed="false"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-repost"/></svg><span class="post-card__action-count" data-reposts-count>4</span></button>
+                  <button class="profile-icon-btn" type="button" data-action="delete" aria-label="Удалить пост"><svg width="14" height="14"><use href="#i-trash"/></svg></button>
+                </div>
+                <div class="post-card__stats"><span class="post-card__views">780 просмотров</span></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ПОДПИСЧИКИ -->
+        <section class="profile-panel" data-panel="followers" hidden>
+          <article class="person-card"><img class="person-card__avatar" src="avatar.png" alt="" width="48" height="48" /><div class="person-card__info"><div class="person-card__row"><span class="person-card__name">aimlock_228</span><span class="person-card__badge">Взаимно</span></div><span class="person-card__handle">@aimlock_228</span><p class="person-card__bio">Играю в CS с 1.6. Разбираю демки и раскладки.</p><div class="person-card__meta">34 поста · 512 подписчиков</div></div><button class="person-card__follow is-following" type="button" data-action="follow" aria-pressed="true">Подписаны</button></article>
+          <article class="person-card"><img class="person-card__avatar" src="avatar.png" alt="" width="48" height="48" /><div class="person-card__info"><div class="person-card__row"><span class="person-card__name">s1mple_fan</span><span class="person-card__badge">Взаимно</span></div><span class="person-card__handle">@s1mple_fan</span><p class="person-card__bio">Смотрю всё, что движется на сервере. Иногда пишу разборы.</p><div class="person-card__meta">18 постов · 240 подписчиков</div></div><button class="person-card__follow is-following" type="button" data-action="follow" aria-pressed="true">Подписаны</button></article>
+          <article class="person-card"><img class="person-card__avatar" src="avatar.png" alt="" width="48" height="48" /><div class="person-card__info"><div class="person-card__row"><span class="person-card__name">skintrader</span></div><span class="person-card__handle">@skintrader</span><p class="person-card__bio">Торговля скинами, гарант-сделки, арбитраж.</p><div class="person-card__meta">76 постов · 1 830 подписчиков</div></div><button class="person-card__follow" type="button" data-action="follow" aria-pressed="false">Подписаться</button></article>
+          <article class="person-card"><img class="person-card__avatar" src="avatar.png" alt="" width="48" height="48" /><div class="person-card__info"><div class="person-card__row"><span class="person-card__name">user_dev33c</span><span class="person-card__badge">Взаимно</span></div><span class="person-card__handle">@user_dev33c</span><p class="person-card__bio">Бэкенд на Node и SQLite. Люблю маленькие быстрые сервисы.</p><div class="person-card__meta">41 пост · 690 подписчиков</div></div><button class="person-card__follow is-following" type="button" data-action="follow" aria-pressed="true">Подписаны</button></article>
+          <article class="person-card"><img class="person-card__avatar" src="avatar.png" alt="" width="48" height="48" /><div class="person-card__info"><div class="person-card__row"><span class="person-card__name">trade_guru</span></div><span class="person-card__handle">@trade_guru</span><p class="person-card__bio">Помогаю не потерять деньги на сделках.</p><div class="person-card__meta">122 поста · 4 210 подписчиков</div></div><button class="person-card__follow" type="button" data-action="follow" aria-pressed="false">Подписаться</button></article>
+          <article class="person-card"><img class="person-card__avatar" src="avatar.png" alt="" width="48" height="48" /><div class="person-card__info"><div class="person-card__row"><span class="person-card__name">kiber_kot</span><span class="person-card__badge">Взаимно</span></div><span class="person-card__handle">@kiber_kot</span><p class="person-card__bio">Дизайн-системы, тёмные темы и слишком много CSS.</p><div class="person-card__meta">57 постов · 1 520 подписчиков</div></div><button class="person-card__follow is-following" type="button" data-action="follow" aria-pressed="true">Подписаны</button></article>
+          <article class="person-card"><img class="person-card__avatar" src="avatar.png" alt="" width="48" height="48" /><div class="person-card__info"><div class="person-card__row"><span class="person-card__name">night_coder</span></div><span class="person-card__handle">@night_coder</span><p class="person-card__bio">Ночные коммиты и утренние рефакторинги.</p><div class="person-card__meta">29 постов · 388 подписчиков</div></div><button class="person-card__follow" type="button" data-action="follow" aria-pressed="false">Подписаться</button></article>
+          <article class="person-card"><img class="person-card__avatar" src="avatar.png" alt="" width="48" height="48" /><div class="person-card__info"><div class="person-card__row"><span class="person-card__name">zero_day</span></div><span class="person-card__handle">@zero_day</span><p class="person-card__bio">Безопасность, реверс и разбор уязвимостей.</p><div class="person-card__meta">12 постов · 905 подписчиков</div></div><button class="person-card__follow" type="button" data-action="follow" aria-pressed="false">Подписаться</button></article>
+        </section>
+
+        <!-- ПОДПИСКИ -->
+        <section class="profile-panel" data-panel="following" hidden>
+          <article class="person-card"><img class="person-card__avatar" src="avatar.png" alt="" width="48" height="48" /><div class="person-card__info"><div class="person-card__row"><span class="person-card__name">aimlock_228</span><span class="person-card__badge">Взаимно</span></div><span class="person-card__handle">@aimlock_228</span><p class="person-card__bio">Играю в CS с 1.6. Разбираю демки и раскладки.</p><div class="person-card__meta">34 поста · 512 подписчиков</div></div><button class="person-card__follow is-following" type="button" data-action="follow" aria-pressed="true">Подписаны</button></article>
+          <article class="person-card"><img class="person-card__avatar" src="avatar.png" alt="" width="48" height="48" /><div class="person-card__info"><div class="person-card__row"><span class="person-card__name">s1mple_fan</span><span class="person-card__badge">Взаимно</span></div><span class="person-card__handle">@s1mple_fan</span><p class="person-card__bio">Смотрю всё, что движется на сервере. Иногда пишу разборы.</p><div class="person-card__meta">18 постов · 240 подписчиков</div></div><button class="person-card__follow is-following" type="button" data-action="follow" aria-pressed="true">Подписаны</button></article>
+          <article class="person-card"><img class="person-card__avatar" src="avatar.png" alt="" width="48" height="48" /><div class="person-card__info"><div class="person-card__row"><span class="person-card__name">user_dev33c</span><span class="person-card__badge">Взаимно</span></div><span class="person-card__handle">@user_dev33c</span><p class="person-card__bio">Бэкенд на Node и SQLite. Люблю маленькие быстрые сервисы.</p><div class="person-card__meta">41 пост · 690 подписчиков</div></div><button class="person-card__follow is-following" type="button" data-action="follow" aria-pressed="true">Подписаны</button></article>
+          <article class="person-card"><img class="person-card__avatar" src="avatar.png" alt="" width="48" height="48" /><div class="person-card__info"><div class="person-card__row"><span class="person-card__name">kiber_kot</span><span class="person-card__badge">Взаимно</span></div><span class="person-card__handle">@kiber_kot</span><p class="person-card__bio">Дизайн-системы, тёмные темы и слишком много CSS.</p><div class="person-card__meta">57 постов · 1 520 подписчиков</div></div><button class="person-card__follow is-following" type="button" data-action="follow" aria-pressed="true">Подписаны</button></article>
+          <article class="person-card"><img class="person-card__avatar" src="avatar.png" alt="" width="48" height="48" /><div class="person-card__info"><div class="person-card__row"><span class="person-card__name">pixel_witch</span></div><span class="person-card__handle">@pixel_witch</span><p class="person-card__bio">Иллюстрация, иконки и немного 3D для интерфейсов.</p><div class="person-card__meta">63 поста · 2 740 подписчиков</div></div><button class="person-card__follow is-following" type="button" data-action="follow" aria-pressed="true">Подписаны</button></article>
+        </section>
+
+        <!-- ЛАЙКИ -->
+        <section class="profile-panel" data-panel="likes" hidden>
+          <div class="profile-item" data-date="2026-11-30" data-popularity="96">
+            <span class="profile-item__caption profile-item__caption--likes"><i></i>Вы лайкнули · 30.11.2026</span>
+            <article class="post-card" data-post-id="102">
+              <div class="post-card__header"><div class="post-card__author"><a class="post-card__author-link" href="profile.html"><img class="post-card__avatar" src="avatar.png" alt="" width="22" height="22" /><span class="post-card__username">aimlock_228</span></a><span class="post-card__topic">Counter-Strike 2</span></div><div class="post-card__meta"><time class="post-card__date" datetime="2026-11-29">29.11.2026</time></div></div>
+              <div class="post-card__body"><h2 class="post-card__title"><a class="post-card__title-link" href="post.html?id=102">Гайд по Counter-Strike 2: раскладки и тактики</a></h2><p class="post-card__excerpt">Свежий разбор смоков на Mirage и Anubis, тайминги пиков и экономика пистолетных раундов после патча.</p></div>
+              <div class="post-card__footer"><div class="post-card__actions"><button class="post-card__action" type="button" data-action="like" aria-pressed="true"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-like"/></svg><span class="post-card__action-count" data-likes-count>5</span></button><a class="post-card__action" href="post.html?id=102#comments"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-comment"/></svg><span class="post-card__action-count">2</span></a><button class="post-card__action" type="button" data-action="repost" aria-pressed="false"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-repost"/></svg><span class="post-card__action-count" data-reposts-count>0</span></button></div><div class="post-card__stats"><span class="post-card__views">96 просмотров</span></div></div>
+            </article>
+          </div>
+
+          <div class="profile-item" data-date="2026-11-28" data-popularity="2410">
+            <span class="profile-item__caption profile-item__caption--likes"><i></i>Вы лайкнули · 28.11.2026</span>
+            <article class="post-card" data-post-id="103">
+              <div class="post-card__header"><div class="post-card__author"><a class="post-card__author-link" href="profile.html"><img class="post-card__avatar" src="avatar.png" alt="" width="22" height="22" /><span class="post-card__username">skintrader</span></a><span class="post-card__topic">Торговля</span></div><div class="post-card__meta"><time class="post-card__date" datetime="2026-11-22">22.11.2026</time></div></div>
+              <div class="post-card__body"><h2 class="post-card__title"><a class="post-card__title-link" href="post.html?id=103">Торговля скинами — как не попасть на скам</a></h2><p class="post-card__excerpt">Проверка гаранта, красные флаги в переписке и безопасные сделки через посредников форума.</p></div>
+              <div class="post-card__footer"><div class="post-card__actions"><button class="post-card__action" type="button" data-action="like" aria-pressed="true"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-like"/></svg><span class="post-card__action-count" data-likes-count>87</span></button><a class="post-card__action" href="post.html?id=103#comments"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-comment"/></svg><span class="post-card__action-count">31</span></a><button class="post-card__action" type="button" data-action="repost" aria-pressed="false"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-repost"/></svg><span class="post-card__action-count" data-reposts-count>12</span></button></div><div class="post-card__stats"><span class="post-card__views">2 410 просмотров</span></div></div>
+            </article>
+          </div>
+
+          <div class="profile-item" data-date="2026-11-26" data-popularity="5320">
+            <span class="profile-item__caption profile-item__caption--likes"><i></i>Вы лайкнули · 26.11.2026</span>
+            <article class="post-card" data-post-id="110">
+              <div class="post-card__header"><div class="post-card__author"><a class="post-card__author-link" href="profile.html"><img class="post-card__avatar" src="avatar.png" alt="" width="22" height="22" /><span class="post-card__username">trade_guru</span></a><span class="post-card__topic">Dota 2</span></div><div class="post-card__meta"><time class="post-card__date" datetime="2026-11-25">25.11.2026</time></div></div>
+              <div class="post-card__body"><h2 class="post-card__title"><a class="post-card__title-link" href="post.html?id=110">Dota 2: патч 7.38 — разбор изменений</a></h2><p class="post-card__excerpt">Что поменялось в экономике линий, какие герои вернулись в мету и почему саппортам стало легче.</p></div>
+              <div class="post-card__footer"><div class="post-card__actions"><button class="post-card__action" type="button" data-action="like" aria-pressed="true"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-like"/></svg><span class="post-card__action-count" data-likes-count>142</span></button><a class="post-card__action" href="post.html?id=110#comments"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-comment"/></svg><span class="post-card__action-count">47</span></a><button class="post-card__action" type="button" data-action="repost" aria-pressed="false"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-repost"/></svg><span class="post-card__action-count" data-reposts-count>21</span></button></div><div class="post-card__stats"><span class="post-card__views">5 320 просмотров</span></div></div>
+            </article>
+          </div>
+
+          <div class="profile-item" data-date="2026-11-20" data-popularity="1890">
+            <span class="profile-item__caption profile-item__caption--likes"><i></i>Вы лайкнули · 20.11.2026</span>
+            <article class="post-card" data-post-id="118">
+              <div class="post-card__header"><div class="post-card__author"><a class="post-card__author-link" href="profile.html"><img class="post-card__avatar" src="avatar.png" alt="" width="22" height="22" /><span class="post-card__username">night_coder</span></a><span class="post-card__topic">Графика</span></div><div class="post-card__meta"><time class="post-card__date" datetime="2026-11-18">18.11.2026</time></div></div>
+              <div class="post-card__body"><h2 class="post-card__title"><a class="post-card__title-link" href="post.html?id=118">Тёмная тема без выжженных глаз: контраст и глубина</a></h2><p class="post-card__excerpt">Как собрать палитру из семи оттенков, чтобы текст читался, а акценты не спорили друг с другом.</p></div>
+              <div class="post-card__footer"><div class="post-card__actions"><button class="post-card__action" type="button" data-action="like" aria-pressed="true"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-like"/></svg><span class="post-card__action-count" data-likes-count>64</span></button><a class="post-card__action" href="post.html?id=118#comments"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-comment"/></svg><span class="post-card__action-count">15</span></a><button class="post-card__action" type="button" data-action="repost" aria-pressed="false"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-repost"/></svg><span class="post-card__action-count" data-reposts-count>7</span></button></div><div class="post-card__stats"><span class="post-card__views">1 890 просмотров</span></div></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- РЕПОСТЫ -->
+        <section class="profile-panel" data-panel="reposts" hidden>
+          <div class="profile-item" data-date="2026-11-27" data-popularity="940">
+            <span class="profile-item__caption profile-item__caption--reposts"><i></i>Вы сделали репост · 27.11.2026</span>
+            <article class="post-card" data-post-id="121">
+              <div class="post-card__header"><div class="post-card__author"><a class="post-card__author-link" href="profile.html"><img class="post-card__avatar" src="avatar.png" alt="" width="22" height="22" /><span class="post-card__username">user_dev33c</span></a><span class="post-card__topic">Программирование</span></div><div class="post-card__meta"><time class="post-card__date" datetime="2026-11-26">26.11.2026</time></div></div>
+              <div class="post-card__body"><h2 class="post-card__title"><a class="post-card__title-link" href="post.html?id=121">Пишем свой IntersectionObserver-ленивец</a></h2><p class="post-card__excerpt">Подгрузка ленты без сторонних библиотек: sentinel, дебаунс и аккуратная работа с DOM.</p></div>
+              <div class="post-card__footer"><div class="post-card__actions"><button class="post-card__action" type="button" data-action="like" aria-pressed="false"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-like"/></svg><span class="post-card__action-count" data-likes-count>39</span></button><a class="post-card__action" href="post.html?id=121#comments"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-comment"/></svg><span class="post-card__action-count">9</span></a><button class="post-card__action" type="button" data-action="repost" aria-pressed="true"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-repost"/></svg><span class="post-card__action-count" data-reposts-count>6</span></button></div><div class="post-card__stats"><span class="post-card__views">940 просмотров</span></div></div>
+            </article>
+          </div>
+
+          <div class="profile-item" data-date="2026-11-23" data-popularity="2260">
+            <span class="profile-item__caption profile-item__caption--reposts"><i></i>Вы сделали репост · 23.11.2026</span>
+            <article class="post-card" data-post-id="133">
+              <div class="post-card__header"><div class="post-card__author"><a class="post-card__author-link" href="profile.html"><img class="post-card__avatar" src="avatar.png" alt="" width="22" height="22" /><span class="post-card__username">s1mple_fan</span></a><span class="post-card__topic">Valorant</span></div><div class="post-card__meta"><time class="post-card__date" datetime="2026-11-21">21.11.2026</time></div></div>
+              <div class="post-card__body"><h2 class="post-card__title"><a class="post-card__title-link" href="post.html?id=133">Valorant: экономика раундов простыми словами</a></h2><p class="post-card__excerpt">Когда форсить, когда сейвиться и как считать бюджет команды на три раунда вперёд.</p></div>
+              <div class="post-card__footer"><div class="post-card__actions"><button class="post-card__action" type="button" data-action="like" aria-pressed="false"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-like"/></svg><span class="post-card__action-count" data-likes-count>71</span></button><a class="post-card__action" href="post.html?id=133#comments"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-comment"/></svg><span class="post-card__action-count">22</span></a><button class="post-card__action" type="button" data-action="repost" aria-pressed="true"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-repost"/></svg><span class="post-card__action-count" data-reposts-count>14</span></button></div><div class="post-card__stats"><span class="post-card__views">2 260 просмотров</span></div></div>
+            </article>
+          </div>
+
+          <div class="profile-item" data-date="2026-11-17" data-popularity="3740">
+            <span class="profile-item__caption profile-item__caption--reposts"><i></i>Вы сделали репост · 17.11.2026</span>
+            <article class="post-card" data-post-id="140">
+              <div class="post-card__header"><div class="post-card__author"><a class="post-card__author-link" href="profile.html"><img class="post-card__avatar" src="avatar.png" alt="" width="22" height="22" /><span class="post-card__username">kiber_kot</span></a><span class="post-card__topic">Веб-разработка</span></div><div class="post-card__meta"><time class="post-card__date" datetime="2026-11-15">15.11.2026</time></div></div>
+              <div class="post-card__body"><h2 class="post-card__title"><a class="post-card__title-link" href="post.html?id=140">Собираем дизайн-систему на CSS-переменных</a></h2><p class="post-card__excerpt">Токены, слои и правила именования, которые переживут редизайн и переезд на другой фреймворк.</p></div>
+              <div class="post-card__footer"><div class="post-card__actions"><button class="post-card__action" type="button" data-action="like" aria-pressed="true"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-like"/></svg><span class="post-card__action-count" data-likes-count>108</span></button><a class="post-card__action" href="post.html?id=140#comments"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-comment"/></svg><span class="post-card__action-count">26</span></a><button class="post-card__action" type="button" data-action="repost" aria-pressed="true"><svg class="post-card__action-icon" width="16" height="16"><use href="#i-repost"/></svg><span class="post-card__action-count" data-reposts-count>19</span></button></div><div class="post-card__stats"><span class="post-card__views">3 740 просмотров</span></div></div>
+            </article>
+          </div>
+        </section>
+
+        <div class="profile-empty" data-empty hidden>
+          <span class="profile-empty__icon" aria-hidden="true"><svg width="24" height="24"><use href="#i-search"/></svg></span>
+          <h3 class="profile-empty__title">Ничего не найдено</h3>
+          <p class="profile-empty__text" data-empty-text>Попробуйте изменить запрос.</p>
+          <button class="profile-btn profile-btn--ghost profile-empty__action" type="button" data-empty-clear>Сбросить поиск</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= РЕДАКТИРОВАНИЕ ================= -->
+  <div class="profile-edit" data-edit hidden>
+    <div class="profile-edit__backdrop" data-edit-close></div>
+    <div class="profile-edit__dialog" role="dialog" aria-modal="true" aria-labelledby="profile-edit-title" tabindex="-1" data-edit-dialog>
+      <button class="profile-edit__close" type="button" data-edit-close aria-label="Закрыть"><svg width="14" height="14"><use href="#i-close"/></svg></button>
+
+      <h2 class="profile-edit__title" id="profile-edit-title">Редактирование профиля</h2>
+      <p class="profile-edit__subtitle">Ник и аватар видят все участники форума.</p>
+
+      <div class="profile-edit__avatar-row">
+        <img class="profile-edit__avatar" src="avatar.png" alt="Текущий аватар" data-edit-avatar />
+        <div class="profile-edit__avatar-actions">
+          <button class="profile-btn profile-btn--primary profile-btn--sm" type="button" data-avatar-upload>Загрузить новый</button>
+          <button class="profile-btn profile-btn--ghost profile-btn--sm" type="button" data-avatar-reset>Вернуть базовый</button>
+          <span class="profile-edit__hint">PNG, JPG или WEBP до 2 МБ. Базовый — <code>avatar.png</code>.</span>
+        </div>
+        <input type="file" accept="image/png,image/jpeg,image/webp" hidden data-avatar-input />
+      </div>
+
+      <form class="profile-edit__form" data-edit-form novalidate>
+        <label class="profile-field">
+          <span class="profile-field__label">Ник <span class="profile-field__counter" data-nick-counter>6/20</span></span>
+          <input class="profile-field__input" type="text" maxlength="20" autocomplete="off" data-nick value="mrlarp" />
+          <span class="profile-field__error" data-nick-error hidden></span>
+        </label>
+
+        <label class="profile-field">
+          <span class="profile-field__label">О себе <span class="profile-field__counter" data-bio-counter>0/160</span></span>
+          <textarea class="profile-field__input profile-field__input--area" rows="3" maxlength="160" data-bio>Фронтенд-разработчик. Пишу про SCSS, архитектуру интерфейсов и всё, что ускоряет сборку.</textarea>
+        </label>
+
+        <div class="profile-edit__grid">
+          <label class="profile-field">
+            <span class="profile-field__label">Город</span>
+            <input class="profile-field__input" type="text" maxlength="40" data-location value="Москва" />
+          </label>
+          <label class="profile-field">
+            <span class="profile-field__label">Ссылка</span>
+            <input class="profile-field__input" type="text" maxlength="80" data-link value="github.com/mrlarp" placeholder="github.com/username" />
+          </label>
+        </div>
+
+        <div class="profile-edit__actions">
+          <button class="profile-btn profile-btn--primary" type="submit">Сохранить изменения</button>
+          <button class="profile-btn profile-btn--ghost" type="button" data-edit-close>Отмена</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="profile-toasts" data-toasts aria-live="polite"></div>
+</body>
+</html>

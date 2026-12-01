@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Вход и регистрация</title>
+  <link rel="stylesheet" href="styles/main.css" />
+  <script type="module" defer src="javascript/main.js"></script>
+</head>
+<body class="auth-page">
+  <!-- Мерцающие зелёные огни на фоне -->
+  <div class="auth-glows" aria-hidden="true">
+    <span class="auth-glows__orb auth-glows__orb--1"></span>
+    <span class="auth-glows__orb auth-glows__orb--2"></span>
+    <span class="auth-glows__orb auth-glows__orb--3"></span>
+  </div>
+
+  <main class="auth-card" data-mode="login">
+    <!-- Левая колонка: форма входа -->
+    <section class="auth-card__panel auth-card__panel--login" aria-label="Вход в аккаунт">
+      <div class="auth-card__inner">
+        <header class="auth-card__header">
+          <h1 class="auth-card__title">С возвращением в Hide</h1>
+          <p class="auth-card__subtitle">
+            Войдите в свой аккаунт, чтобы продолжить общение и следить за новыми темами.
+          </p>
+        </header>
+
+        <form href="profile.html" class="auth-form" novalidate>
+          <label class="auth-field">
+            <input
+              class="auth-field__input"
+              type="email"
+              name="email"
+              placeholder="Электронная почта"
+              autocomplete="email"
+              required
+            />
+          </label>
+
+          <label class="auth-field">
+            <input
+              class="auth-field__input"
+              type="password"
+              name="password"
+              placeholder="Пароль"
+              autocomplete="current-password"
+              required
+            />
+          </label>
+
+          <label class="auth-checkbox">
+            <input class="auth-checkbox__input" type="checkbox" name="remember" />
+            <span class="auth-checkbox__box" aria-hidden="true"></span>
+            <span class="auth-checkbox__label">Запомнить меня</span>
+          </label>
+
+          <button class="auth-submit" type="submit">
+            <span>Войти</span>
+          </button>
+
+          <p class="auth-switch">
+            Ещё нет аккаунта?
+            <button class="auth-switch__btn" type="button" data-switch-mode="register">
+              Зарегистрироваться
+            </button>
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Правая колонка: форма регистрации -->
+    <section class="auth-card__panel auth-card__panel--register" aria-label="Регистрация">
+      <div class="auth-card__inner">
+        <header class="auth-card__header">
+          <h1 class="auth-card__title">Приветствую в Hide</h1>
+          <p class="auth-card__subtitle">
+            Создайте аккаунт, чтобы открывать новые темы, делиться опытом и общаться с сообществом.
+          </p>
+        </header>
+
+        <form href="profile.html" class="auth-form" novalidate>
+          <label class="auth-field">
+            <input
+              class="auth-field__input"
+              type="text"
+              name="username"
+              placeholder="Никнейм"
+              autocomplete="username"
+              required
+            />
+          </label>
+
+          <label class="auth-field">
+            <input
+              class="auth-field__input"
+              type="email"
+              name="email"
+              placeholder="Электронная почта"
+              autocomplete="email"
+              required
+            />
+          </label>
+
+          <label class="auth-field">
+            <input
+              class="auth-field__input"
+              type="password"
+              name="password"
+              placeholder="Пароль"
+              autocomplete="new-password"
+              required
+            />
+          </label>
+
+          <label class="auth-field">
+            <input
+              class="auth-field__input"
+              type="password"
+              name="confirm_password"
+              placeholder="Повторите пароль"
+              autocomplete="new-password"
+              required
+            />
+          </label>
+
+          <label class="auth-checkbox">
+            <input class="auth-checkbox__input" type="checkbox" name="notifications" />
+            <span class="auth-checkbox__box" aria-hidden="true"></span>
+            <span class="auth-checkbox__label">Получать уведомления</span>
+          </label>
+
+          <button class="auth-submit" type="submit">
+            <span>Зарегистрироваться</span>
+          </button>
+
+          <p class="auth-switch">
+            Уже есть аккаунт?
+            <button class="auth-switch__btn" type="button" data-switch-mode="login">
+              Войти
+            </button>
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Скользящая шторка с космонавтом -->
+    <div class="auth-card__overlay" aria-hidden="true">
+      <div class="auth-card__visual">
+        <img
+          class="auth-card__image"
+          src="img/auth.png"
+          alt="Астронавт на планете"
+        />
+        <div class="auth-card__visual-glow"></div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

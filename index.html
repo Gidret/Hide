@@ -177,7 +177,7 @@
                     </a>
                   </li>
                   <li class="header__dropdown-item">
-                    <a class="header__dropdown-link" href="notifications.html">
+                    <a class="header__dropdown-link" href="">
                       <span class="header__dropdown-icon" aria-hidden="true">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
                       </span>
@@ -219,23 +219,207 @@
         />
       </form>
 
-      <!-- 4. Быстрые иконки + Кнопки входа и регистрации справа -->
-      <div class="header__user-panel" data-header-auth>
-        <a class="header__icon-btn" href="notifications.html" aria-label="Уведомления">
-          <span class="header__icon" aria-hidden="true">🔔</span>
-          <span class="header__counter" data-unread-count>1</span>
-        </a>
+     <!-- 4. Быстрые иконки + Кнопки входа и регистрации справа -->
+<div class="header__user-panel" data-header-auth>
+        <div class="header__notifications" data-notifications>
+          <button
+            class="header__icon-btn header__icon-btn--notifications"
+            type="button"
+            aria-label="Уведомления"
+            aria-haspopup="true"
+            aria-expanded="false"
+            data-notifications-trigger
+          >
+            <span class="header__icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M13.7525 10.6659C13.7006 10.6034 13.6497 10.5409 13.5997 10.4806C12.9122 9.64906 12.4963 9.14719 12.4963 6.79313C12.4963 5.57438 12.2047 4.57437 11.63 3.82437C11.2063 3.27031 10.6334 2.85 9.87845 2.53938C9.86873 2.53397 9.86006 2.52688 9.85282 2.51844C9.58126 1.60906 8.83814 1 8.00001 1C7.16189 1 6.41907 1.60906 6.14751 2.5175C6.14028 2.52565 6.13172 2.53251 6.1222 2.53781C4.36032 3.26312 3.50407 4.65469 3.50407 6.79219C3.50407 9.14719 3.08876 9.64906 2.40064 10.4797C2.35064 10.54 2.2997 10.6012 2.24782 10.665C2.11382 10.8266 2.02892 11.0232 2.00317 11.2316C1.97742 11.4399 2.01189 11.6513 2.10251 11.8406C2.29532 12.2469 2.70626 12.4991 3.17532 12.4991H12.8281C13.295 12.4991 13.7031 12.2472 13.8966 11.8428C13.9876 11.6534 14.0224 11.4419 13.9969 11.2333C13.9713 11.0247 13.8865 10.8278 13.7525 10.6659ZM8.00001 15C8.45158 14.9996 8.89464 14.8771 9.28219 14.6453C9.66973 14.4135 9.98732 14.0811 10.2013 13.6834C10.2113 13.6644 10.2163 13.643 10.2157 13.6215C10.2151 13.5999 10.2089 13.5789 10.1978 13.5604C10.1867 13.542 10.1709 13.5267 10.1522 13.5161C10.1334 13.5055 10.1122 13.5 10.0906 13.5H5.91001C5.88843 13.4999 5.86719 13.5054 5.84837 13.516C5.82955 13.5266 5.81378 13.5418 5.80261 13.5603C5.79144 13.5788 5.78524 13.5998 5.78462 13.6214C5.784 13.643 5.78898 13.6644 5.79907 13.6834C6.01299 14.0811 6.33053 14.4134 6.71801 14.6452C7.1055 14.877 7.54849 14.9996 8.00001 15Z" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="header__counter" data-unread-count>6</span>
+          </button>
+
+          <div class="notifications-popover" role="region" aria-label="Уведомления" data-notifications-popover>
+            <div class="notifications-popover__header">
+              <span class="notifications-popover__title">Уведомления</span>
+              <span class="notifications-popover__badge" data-unread-count>6</span>
+            </div>
+
+            <ul class="notifications-popover__list" data-notifications-list>
+              <!-- Ответ на комментарий -->
+              <li class="notifications-popover__item is-unread">
+                <a class="notifications-popover__link" href="post.html?id=101#comment-12">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--reply" aria-hidden="true">↩</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text">
+                      <strong>mrlarp</strong> ответил на ваш комментарий в теме <em>«Как устроена архитектура форума»</em>
+                    </span>
+                    <span class="notifications-popover__quote">«Согласен, для быстрого старта такой структуры хватает.»</span>
+                    <span class="notifications-popover__time">5 мин. назад</span>
+                  </span>
+                  <span class="notifications-popover__dot" aria-hidden="true"></span>
+                </a>
+              </li>
+
+              <!-- Лайк -->
+              <li class="notifications-popover__item is-unread">
+                <a class="notifications-popover__link" href="post.html?id=102">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--like" aria-hidden="true">👍</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text">
+                      <strong>aimlock_228</strong> поставил лайк вашему посту <em>«Гайд по Counter-Strike 2»</em>
+                    </span>
+                    <span class="notifications-popover__time">18 мин. назад</span>
+                  </span>
+                  <span class="notifications-popover__dot" aria-hidden="true"></span>
+                </a>
+              </li>
+
+              <!-- Репост -->
+              <li class="notifications-popover__item is-unread">
+                <a class="notifications-popover__link" href="post.html?id=103">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--repost" aria-hidden="true">🔁</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text">
+                      <strong>skintrader</strong> сделал репост вашей публикации <em>«Торговля скинами»</em>
+                    </span>
+                    <span class="notifications-popover__time">42 мин. назад</span>
+                  </span>
+                  <span class="notifications-popover__dot" aria-hidden="true"></span>
+                </a>
+              </li>
+
+              <!-- Подписка -->
+              <li class="notifications-popover__item is-unread">
+                <a class="notifications-popover__link" href="profile.html?user=7">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--follow" aria-hidden="true">+</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text">
+                      <strong>user_dev33c</strong> подписался на ваш профиль
+                    </span>
+                    <span class="notifications-popover__time">1 ч. назад</span>
+                  </span>
+                  <span class="notifications-popover__dot" aria-hidden="true"></span>
+                </a>
+              </li>
+
+              <!-- Новый комментарий -->
+              <li class="notifications-popover__item is-unread">
+                <a class="notifications-popover__link" href="post.html?id=101#comments">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--comment" aria-hidden="true">💬</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text">
+                      <strong>s1mple_fan</strong> написал комментарий к вашему посту
+                    </span>
+                    <span class="notifications-popover__quote">«А есть разбор для Anubis на стороне атаки?»</span>
+                    <span class="notifications-popover__time">2 ч. назад</span>
+                  </span>
+                  <span class="notifications-popover__dot" aria-hidden="true"></span>
+                </a>
+              </li>
+
+              <!-- Отметили в посте -->
+              <li class="notifications-popover__item is-unread">
+                <a class="notifications-popover__link" href="post.html?id=104">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--mention" aria-hidden="true">@</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text">
+                      <strong>trade_guru</strong> отметил вас в посте <em>«Dota 2: патч 7.38»</em>
+                    </span>
+                    <span class="notifications-popover__quote">«@you подскажи, как лучше собирать этот слот в миде.»</span>
+                    <span class="notifications-popover__time">3 ч. назад</span>
+                  </span>
+                  <span class="notifications-popover__dot" aria-hidden="true"></span>
+                </a>
+              </li>
+
+              <!-- Старые (прочитанные) уведомления — видны в общем списке при прокрутке -->
+              <li class="notifications-popover__item">
+                <a class="notifications-popover__link" href="post.html?id=99">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--like" aria-hidden="true">👍</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text">
+                      <strong>kiber_kot</strong> поставил лайк вашему посту <em>«Настройка Sass в проекте»</em>
+                    </span>
+                    <span class="notifications-popover__time">Вчера, 21:14</span>
+                  </span>
+                </a>
+              </li>
+
+              <li class="notifications-popover__item">
+                <a class="notifications-popover__link" href="post.html?id=98#comment-4">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--reply" aria-hidden="true">↩</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text">
+                      <strong>night_coder</strong> ответил на ваш комментарий в теме <em>«Оптимизация SQLite»</em>
+                    </span>
+                    <span class="notifications-popover__quote">«Проверил с индексами — запросы стали в 4 раза быстрее.»</span>
+                    <span class="notifications-popover__time">Вчера, 16:40</span>
+                  </span>
+                </a>
+              </li>
+
+              <li class="notifications-popover__item">
+                <a class="notifications-popover__link" href="profile.html?user=14">
+                  <span class="notifications-popover__avatar-wrap">
+                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <span class="notifications-popover__type notifications-popover__type--follow" aria-hidden="true">+</span>
+                  </span>
+                  <span class="notifications-popover__content">
+                    <span class="notifications-popover__text">
+                      <strong>zero_day</strong> подписался на ваш профиль
+                    </span>
+                    <span class="notifications-popover__time">2 дня назад</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+
+            <div class="notifications-popover__footer">
+              <button
+                class="notifications-popover__all-btn"
+                type="button"
+                aria-expanded="false"
+                data-notifications-expand
+              >
+                Все уведомления
+              </button>
+            </div>
+          </div>
+        </div>
 
         <div class="header__auth-buttons">
-          <a class="header__auth-btn header__auth-btn--login" href="profile.html#login" data-open-auth="login">
+          <a class="header__auth-btn header__auth-btn--login" href="auth.html" data-open-auth="login">
             Войти
           </a>
-          <a class="header__auth-btn header__auth-btn--register" href="profile.html#register" data-open-auth="register">
+          <a class="header__auth-btn header__auth-btn--register" href="auth.html" data-open-auth="register">
             Регистрация
           </a>
         </div>
       </div>
-
   </header>
 
       <section class="recently-viewed" data-recently-viewed aria-label="Недавно просмотренные темы">
@@ -879,8 +1063,8 @@
         Читать статьи можно без аккаунта, но ставить лайки, делать репосты и оставлять комментарии доступно только после входа.
       </p>
       <div class="modal__actions">
-        <a class="button button--primary" href="profile.html#login">Войти в аккаунт</a>
-        <a class="button button--secondary" href="profile.html#register">Зарегистрироваться</a>
+        <a class="button button--primary" href="auth.html">Войти в аккаунт</a>
+        <a class="button button--secondary" href="auth.html">Зарегистрироваться</a>
       </div>
     </div>
   </div>
@@ -1426,11 +1610,11 @@
     </ul>
 
     <div class="auth-required-modal__actions">
-      <a class="auth-required-modal__btn auth-required-modal__btn--primary" href="profile.html#register" data-auth-required-primary>
+      <a class="auth-required-modal__btn auth-required-modal__btn--primary" href="auth.html" data-auth-required-primary>
         Зарегистрироваться
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
-      <a class="auth-required-modal__btn auth-required-modal__btn--ghost" href="profile.html#login">
+      <a class="auth-required-modal__btn auth-required-modal__btn--ghost" href="auth.html">
         Уже есть аккаунт? Войти
       </a>
     </div>
