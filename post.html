@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Оцените мой сайт-визитку — Форум-блог</title>
+<link rel="stylesheet" href="styles/main.css" />
+<script type="module" defer src="javascript/PostPage.js"></script>
+<script type="module" defer src="javascript/main.js"></script>
+</head>
+<body class="post-page-body">
+
+<svg class="tp-sprite" aria-hidden="true">
+  <symbol id="t-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></symbol>
+  <symbol id="t-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 1 1 12 0c0 3.2.7 5 1.5 6H4.5C5.3 14 6 12.2 6 9Z"/><path d="M10 18.5a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="t-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="t-dots" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></symbol>
+  <symbol id="t-like" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.9 21h3.6c2.5 0 3.7 0 4.7-.6 1-.7 1.5-1.8 2.5-4.1l.2-.4c1.1-2.5 1.7-3.8 1.1-4.7-.6-.9-2-.9-4.8-.9h-.8c-1.2 0-1.8 0-2.1-.4-.3-.3-.2-1 0-2.4.1-1.2.1-2.5-.4-3.4-.5-.8-1.4-1.1-2.3-1.2-.8-.1-1.1-.1-1.5.1-.3.3-.3.8-.4 1.8 0 .5-.1 1.1-.3 1.7-.2.7-.6 1.6-1 2.3-.2.3-.3.7-.5 1v9.2c0 .9 0 1.4.3 1.7.3.3.8.3 1.7.3M5.1 20.4v-9.5c0-.2 0-.3-.1-.4a.4.4 0 0 0-.3-.2h-.3c-.6 0-.9 0-1.1.1a1.9 1.9 0 0 0-1.4 1.4c-.1.2-.1.5-.1 1.1v5.6c0 .6 0 .9.1 1.1a1.9 1.9 0 0 0 1.4 1.4c.4.1.8.1 1.2.1h.3a.4.4 0 0 0 .3-.4v-.3"/></symbol>
+  <symbol id="t-reply" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 19c3.8 0 5.7 0 6.8-1.2C22 16.7 22 14.8 22 11s0-5.7-1.2-6.8C19.7 3 17.8 3 14 3h-4C6.2 3 4.3 3 3.2 4.2 2 5.3 2 7.2 2 11s0 5.7 1.2 6.8c.6.7 1.5.9 2.8 1.1"/><path d="M14 19c-1.2 0-2.6.5-3.8 1.1-2 1-3 1.6-3.5 1.2-.5-.3-.4-1.3-.2-3.4l.1-.5"/></symbol>
+  <symbol id="t-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 6.1A9.9 9.9 0 0 1 12 6c6.2 0 10 6 10 6a17 17 0 0 1-3.4 4.1M6.4 7.6A17 17 0 0 0 2 12s3.8 6 10 6c1.4 0 2.6-.3 3.7-.8"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+  <symbol id="t-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.8-6 10-6 10 6 10 6-3.8 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.8"/></symbol>
+  <symbol id="t-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1A1.6 1.6 0 0 0 7.5 19.4l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.1-2.7l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 9 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1Z"/></symbol>
+  <symbol id="t-bookmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4.5h12v16l-6-4.2-6 4.2v-16Z"/></symbol>
+  <symbol id="t-sort" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"/></symbol>
+  <symbol id="t-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v14M6 12l6 6 6-6"/></symbol>
+  <symbol id="t-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="t-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M10 13.5a4 4 0 0 0 5.7 0l2.8-2.8a4 4 0 1 0-5.7-5.7L11.4 6.4"/><path d="M14 10.5a4 4 0 0 0-5.7 0l-2.8 2.8a4 4 0 1 0 5.7 5.7l1.4-1.4"/></symbol>
+  <symbol id="t-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4h11l-1.6 3.5L16 11H5"/></symbol>
+  <symbol id="t-quote" viewBox="0 0 24 24" fill="currentColor"><path d="M7.5 6C5 6 3 8 3 10.6c0 2.3 1.7 4 3.9 4 .3 0 .6 0 .8-.1-.5 1.6-1.9 2.8-3.5 3.2L5 19.4c3.6-.9 6.2-4 6.2-8.1C11.2 8 9.7 6 7.5 6Zm10 0C15 6 13 8 13 10.6c0 2.3 1.7 4 3.9 4 .3 0 .6 0 .8-.1-.5 1.6-1.9 2.8-3.5 3.2l.8 1.7c3.6-.9 6.2-4 6.2-8.1C21.2 8 19.7 6 17.5 6Z"/></symbol>
+  <symbol id="t-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4l10-10a2.8 2.8 0 1 0-4-4L4 16v4Z"/><path d="M13.5 6.5l4 4"/></symbol>
+  <symbol id="t-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9.5 7V5.2A1.2 1.2 0 0 1 10.7 4h2.6a1.2 1.2 0 0 1 1.2 1.2V7"/><path d="M6.5 7l.8 12.1A1.5 1.5 0 0 0 8.8 20.5h6.4a1.5 1.5 0 0 0 1.5-1.4L17.5 7"/></symbol>
+  <symbol id="t-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></symbol>
+  <symbol id="t-warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.8 20h18.4Z"/><path d="M12 10v4.2M12 17.2v.3"/></symbol>
+</svg>
+
+<!-- ============ HEADER (из index.html) ============ -->
+<header class="header" data-header>
+  <div class="header__inner container">
+    <div class="header__left">
+      <a class="header__logo" href="index.html" aria-label="На главную">
+        <img class="header__logo-img" src="img/logo.png" alt="Логотип форума" width="28" height="28" decoding="async" data-logo />
+      </a>
+
+      <nav class="header__nav" aria-label="Навигация по сайту">
+        <ul class="header__nav-list">
+          <li class="header__nav-item header__nav-item--has-dropdown" data-dropdown>
+            <button class="header__nav-link header__nav-link--dropdown" type="button" aria-expanded="false" data-dropdown-toggle>
+              <span>Соц. сети</span><span class="header__caret" aria-hidden="true">⌄</span>
+            </button>
+            <div class="header__dropdown header__dropdown--grid" data-dropdown-menu>
+              <div class="header__dropdown-section">
+                <h3 class="header__dropdown-heading">Официальные</h3>
+                <ul class="header__dropdown-list">
+                  <li class="header__dropdown-item"><a class="header__dropdown-link" href="https://lolz.live/" target="_blank" rel="noopener noreferrer"><span class="header__dropdown-icon" style="--i-h:152">L</span><span class="header__dropdown-label">LOLZTEAM</span></a></li>
+                  <li class="header__dropdown-item"><a class="header__dropdown-link" href="https://lzt.market/" target="_blank" rel="noopener noreferrer"><span class="header__dropdown-icon" style="--i-h:344">M</span><span class="header__dropdown-label">LZT</span><span class="header__dropdown-tag header__dropdown-tag--danger">SCAM</span></a></li>
+                  <li class="header__dropdown-item"><a class="header__dropdown-link" href="https://lolz.live/blog/" target="_blank" rel="noopener noreferrer"><span class="header__dropdown-icon" style="--i-h:188">D</span><span class="header__dropdown-label">DEV BLOG</span></a></li>
+                  <li class="header__dropdown-item"><a class="header__dropdown-link" href="https://vk.com/" target="_blank" rel="noopener noreferrer"><span class="header__dropdown-icon" style="--i-h:210">V</span><span class="header__dropdown-label">Группа ВКонтакте</span></a></li>
+                  <li class="header__dropdown-item"><a class="header__dropdown-link" href="https://youtube.com/" target="_blank" rel="noopener noreferrer"><span class="header__dropdown-icon" style="--i-h:355">Y</span><span class="header__dropdown-label">YouTube канал</span></a></li>
+                  <li class="header__dropdown-item"><a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer"><span class="header__dropdown-icon" style="--i-h:200">T</span><span class="header__dropdown-label">TG чат</span></a></li>
+                  <li class="header__dropdown-item"><a class="header__dropdown-link" href="https://discord.com/" target="_blank" rel="noopener noreferrer"><span class="header__dropdown-icon" style="--i-h:236">D</span><span class="header__dropdown-label">Discord сервер</span></a></li>
+                  <li class="header__dropdown-item"><a class="header__dropdown-link" href="https://ulta.gg/" target="_blank" rel="noopener noreferrer"><span class="header__dropdown-icon" style="--i-h:38">U</span><span class="header__dropdown-label">УЛЬТА</span></a></li>
+                </ul>
+              </div>
+              <div class="header__dropdown-section">
+                <h3 class="header__dropdown-heading">Сообщество</h3>
+                <ul class="header__dropdown-list">
+                  <li class="header__dropdown-item"><a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer"><span class="header__dropdown-icon" style="--i-h:265">Х</span><span class="header__dropdown-label">ХРОНИКИ LOLZ</span></a></li>
+                  <li class="header__dropdown-item"><a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer"><span class="header__dropdown-icon" style="--i-h:96">Н</span><span class="header__dropdown-label">ХН</span></a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="header__nav-item header__nav-item--has-dropdown" data-dropdown>
+            <button class="header__nav-link header__nav-link--dropdown header__nav-link--dot" type="button" aria-expanded="false" data-dropdown-toggle>
+              <span>Другое</span><span class="header__caret" aria-hidden="true">⌄</span>
+            </button>
+            <ul class="header__dropdown" data-dropdown-menu>
+              <li class="header__dropdown-item"><a class="header__dropdown-link" href="support.html"><span class="header__dropdown-label">Не пришли деньги?</span></a></li>
+              <li class="header__dropdown-item"><a class="header__dropdown-link" href="help.html"><span class="header__dropdown-label">Нужна помощь</span></a></li>
+              <li class="header__dropdown-item"><a class="header__dropdown-link" href="faq.html"><span class="header__dropdown-label">FAQ</span></a></li>
+              <li class="header__dropdown-item"><a class="header__dropdown-link" href="rules.html"><span class="header__dropdown-label">Правила форума</span></a></li>
+              <li class="header__dropdown-item"><a class="header__dropdown-link" href="changelog.html"><span class="header__dropdown-label">Изменения на сайте</span></a></li>
+              <li class="header__dropdown-item"><a class="header__dropdown-link" href="users.html"><span class="header__dropdown-label">Пользователи</span></a></li>
+              <li class="header__dropdown-item"><a class="header__dropdown-link" href="banned.html"><span class="header__dropdown-label">Заблокированные</span></a></li>
+              <li class="header__dropdown-item"><a class="header__dropdown-link" href="ads.html"><span class="header__dropdown-label">Реклама</span></a></li>
+              <li class="header__dropdown-item"><a class="header__dropdown-link" href="notifications.html"><span class="header__dropdown-label">Уведомления</span><span class="header__dropdown-badge">6</span></a></li>
+              <li class="header__dropdown-item"><a class="header__dropdown-link" href="index.html#create-post"><span class="header__dropdown-label">Создать статью</span></a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <form class="header__search search-box" role="search" data-header-search>
+      <label class="visually-hidden" for="header-search-input">Поиск по названиям статей</label>
+      <span class="search-box__icon" aria-hidden="true"><svg width="16" height="16"><use href="#t-search"/></svg></span>
+      <input class="search-box__input" id="header-search-input" type="search" name="q" placeholder="Найти статью..." autocomplete="off" />
+    </form>
+
+    <div class="header__user-panel">
+      <div class="header__notifications" data-notifications>
+        <button class="header__icon-btn header__icon-btn--notifications" type="button" data-notifications-trigger aria-expanded="false" aria-label="Уведомления">
+          <span class="header__icon" aria-hidden="true"><svg width="24" height="24"><use href="#t-bell"/></svg></span>
+          <span class="header__counter">6</span>
+        </button>
+        <div class="notifications-popover" data-notifications-popover>
+          <div class="notifications-popover__header">
+            <span class="notifications-popover__title">Уведомления</span>
+            <span class="notifications-popover__badge">6</span>
+          </div>
+          <ul class="notifications-popover__list" data-notifications-list></ul>
+          <div class="notifications-popover__footer">
+            <button class="notifications-popover__all-btn" type="button" data-notifications-expand aria-expanded="false">Все уведомления</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="header__auth-buttons">
+        <a class="header__auth-btn header__auth-btn--login" href="auth.html">Войти</a>
+        <a class="header__auth-btn header__auth-btn--register" href="auth.html">Регистрация</a>
+      </div>
+    </div>
+  </div>
+  <div class="tp-progress" aria-hidden="true"><i data-progress></i></div>
+</header>
+
+<!-- ============ ТЕМА ============ -->
+<main class="main">
+  <div class="post-page" data-post-page>
+
+    <nav class="post-crumbs" aria-label="Хлебные крошки" data-crumbs></nav>
+
+    <section class="thread-head" data-thread-head></section>
+
+    <div class="thread-bar">
+      <div class="thread-bar__group">
+        <button class="thread-bar__btn" type="button" data-open-settings>
+          <svg width="14" height="14"><use href="#t-gear"/></svg><span>Настройки темы</span>
+        </button>
+        <button class="thread-bar__btn" type="button" data-subscribe aria-pressed="false">
+          <svg width="14" height="14"><use href="#t-bookmark"/></svg><span data-subscribe-label>Подписаться на тему</span>
+        </button>
+        <button class="thread-bar__btn" type="button" data-toggle-search aria-pressed="false">
+          <svg width="14" height="14"><use href="#t-search"/></svg><span>Поиск</span>
+        </button>
+        <div class="thread-bar__sort" data-sort-wrap>
+          <button class="thread-bar__btn" type="button" data-sort-toggle aria-expanded="false">
+            <svg width="14" height="14"><use href="#t-sort"/></svg><span data-sort-label>Сортировать</span><svg class="thread-bar__caret" width="11" height="11"><use href="#t-chev"/></svg>
+          </button>
+          <ul class="thread-bar__menu" data-sort-menu hidden>
+            <li><button type="button" data-sort="order" class="is-active">По порядку</button></li>
+            <li><button type="button" data-sort="new">Сначала новые</button></li>
+            <li><button type="button" data-sort="popular">Популярные</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="thread-bar__group thread-bar__group--right">
+        <span class="thread-bar__count" data-posts-count>0 сообщений</span>
+        <button class="thread-bar__btn thread-bar__btn--accent" type="button" data-to-last>
+          <svg width="14" height="14"><use href="#t-down"/></svg><span>К последнему</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="thread-find" data-find hidden>
+      <span class="thread-find__icon" aria-hidden="true"><svg width="15" height="15"><use href="#t-search"/></svg></span>
+      <input class="thread-find__input" type="search" placeholder="Искать в этой теме..." autocomplete="off" data-find-input aria-label="Поиск по теме" />
+      <span class="thread-find__result" data-find-result></span>
+      <button class="thread-find__close" type="button" data-find-close aria-label="Закрыть поиск"><svg width="13" height="13"><use href="#t-close"/></svg></button>
+    </div>
+
+    <div class="thread-list" data-thread-list></div>
+
+    <section class="thread-compose" data-compose>
+      <div class="thread-compose__head">
+        <img class="thread-compose__ava" src="" alt="" width="38" height="38" data-compose-ava />
+        <div class="thread-compose__who">
+          <span class="thread-compose__title">Ответить в теме</span>
+          <span class="thread-compose__reply" data-reply-chip hidden>
+            <svg width="12" height="12"><use href="#t-reply"/></svg>
+            в ответ <b data-reply-name></b>
+            <button type="button" data-reply-cancel aria-label="Отменить ответ"><svg width="10" height="10"><use href="#t-close"/></svg></button>
+          </span>
+        </div>
+        <button class="thread-compose__preview-btn" type="button" data-preview-toggle aria-pressed="false">Предпросмотр</button>
+      </div>
+
+      <div class="article-editor">
+        <div class="article-editor__toolbar" data-compose-toolbar>
+          <div class="article-editor__group">
+            <button class="article-editor__btn" type="button" data-fmt="bold" title="Жирный (Ctrl+B)"><b>B</b></button>
+            <button class="article-editor__btn" type="button" data-fmt="italic" title="Курсив (Ctrl+I)"><i>I</i></button>
+            <button class="article-editor__btn" type="button" data-fmt="strike" title="Зачёркнутый"><s>S</s></button>
+            <button class="article-editor__btn" type="button" data-fmt="underline" title="Подчёркнутый"><u>U</u></button>
+          </div>
+          <div class="article-editor__group">
+            <button class="article-editor__btn" type="button" data-fmt="quote" title="Цитата"><svg width="13" height="13"><use href="#t-quote"/></svg></button>
+            <button class="article-editor__btn" type="button" data-fmt="code" title="Код">&lt;/&gt;</button>
+            <button class="article-editor__btn" type="button" data-fmt="spoiler" title="Спойлер"><svg width="13" height="13"><use href="#t-eye"/></svg></button>
+            <button class="article-editor__btn" type="button" data-fmt="link" title="Ссылка"><svg width="13" height="13"><use href="#t-link"/></svg></button>
+          </div>
+          <div class="article-editor__group">
+            <button class="article-editor__btn" type="button" data-fmt="bullet" title="Список">•≡</button>
+            <button class="article-editor__btn" type="button" data-fmt="number" title="Нумерованный список">1≡</button>
+            <button class="article-editor__btn" type="button" data-emoji-toggle title="Смайлы">☺</button>
+          </div>
+        </div>
+        <textarea class="article-editor__textarea" data-compose-input rows="4" maxlength="4000" placeholder="Напишите ответ. Поддерживается [b], [i], [quote], [spoiler], [code]..."></textarea>
+        <div class="tp-emoji" data-emoji hidden></div>
+      </div>
+
+      <div class="tp-preview" data-preview hidden></div>
+
+      <div class="thread-compose__foot">
+        <span class="thread-compose__hint">Ctrl + Enter — отправить</span>
+        <span class="thread-compose__count" data-compose-count>0 / 4000</span>
+        <button class="thread-compose__submit" type="button" data-compose-submit>Отправить ответ</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<!-- меню сообщения -->
+<div class="tp-menu" data-post-menu hidden></div>
+
+<!-- настройки темы -->
+<div class="tp-modal" data-settings-modal hidden>
+  <div class="tp-modal__backdrop" data-modal-close></div>
+  <div class="tp-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="settings-title" tabindex="-1">
+    <button class="tp-modal__close" type="button" data-modal-close aria-label="Закрыть"><svg width="14" height="14"><use href="#t-close"/></svg></button>
+    <h2 class="tp-modal__title" id="settings-title">Настройки темы</h2>
+    <p class="tp-modal__sub">Применяются сразу и только к этой теме.</p>
+    <div class="tp-settings">
+      <label class="tp-toggle"><input type="checkbox" data-setting="signatures" checked /><span class="tp-toggle__box"><svg width="11" height="11"><use href="#t-check"/></svg></span><span class="tp-toggle__text"><b>Показывать подписи</b><i>Блок с описанием автора под сообщением</i></span></label>
+      <label class="tp-toggle"><input type="checkbox" data-setting="avatars" checked /><span class="tp-toggle__box"><svg width="11" height="11"><use href="#t-check"/></svg></span><span class="tp-toggle__text"><b>Показывать аватары</b><i>Колонка с аватаром и ролью слева</i></span></label>
+      <label class="tp-toggle"><input type="checkbox" data-setting="compact" /><span class="tp-toggle__box"><svg width="11" height="11"><use href="#t-check"/></svg></span><span class="tp-toggle__text"><b>Компактный вид</b><i>Меньше отступов, больше сообщений на экране</i></span></label>
+      <label class="tp-toggle"><input type="checkbox" data-setting="collapse" /><span class="tp-toggle__box"><svg width="11" height="11"><use href="#t-check"/></svg></span><span class="tp-toggle__text"><b>Сворачивать длинные</b><i>Сообщения длиннее 600 символов — под кат</i></span></label>
+      <label class="tp-toggle"><input type="checkbox" data-setting="motion" checked /><span class="tp-toggle__box"><svg width="11" height="11"><use href="#t-check"/></svg></span><span class="tp-toggle__text"><b>Анимации</b><i>Плавное появление и подсветка действий</i></span></label>
+    </div>
+    <div class="tp-modal__actions">
+      <button class="tp-btn tp-btn--ghost" type="button" data-settings-reset>Сбросить</button>
+      <button class="tp-btn tp-btn--primary" type="button" data-modal-close>Готово</button>
+    </div>
+  </div>
+</div>
+
+<!-- жалоба -->
+<div class="tp-modal" data-report-modal hidden>
+  <div class="tp-modal__backdrop" data-modal-close></div>
+  <div class="tp-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="report-title" tabindex="-1">
+    <button class="tp-modal__close" type="button" data-modal-close aria-label="Закрыть"><svg width="14" height="14"><use href="#t-close"/></svg></button>
+    <h2 class="tp-modal__title" id="report-title">Пожаловаться на сообщение</h2>
+    <p class="tp-modal__sub" data-report-target></p>
+    <div class="tp-reasons" data-report-reasons>
+      <label class="tp-reason"><input type="radio" name="reason" value="Спам или реклама" checked /><span>Спам или реклама</span></label>
+      <label class="tp-reason"><input type="radio" name="reason" value="Оскорбления" /><span>Оскорбления и токсичность</span></label>
+      <label class="tp-reason"><input type="radio" name="reason" value="Не по теме" /><span>Сообщение не по теме</span></label>
+      <label class="tp-reason"><input type="radio" name="reason" value="Обман" /><span>Обман или мошенничество</span></label>
+      <label class="tp-reason"><input type="radio" name="reason" value="Другое" /><span>Другое</span></label>
+    </div>
+    <textarea class="tp-modal__area" data-report-text rows="3" maxlength="400" placeholder="Комментарий для модератора (необязательно)"></textarea>
+    <div class="tp-modal__actions">
+      <button class="tp-btn tp-btn--ghost" type="button" data-modal-close>Отмена</button>
+      <button class="tp-btn tp-btn--danger" type="button" data-report-submit>Отправить жалобу</button>
+    </div>
+  </div>
+</div>
+
+<!-- просмотр вложения -->
+<div class="tp-lightbox" data-lightbox hidden>
+  <button class="tp-lightbox__close" type="button" data-lightbox-close aria-label="Закрыть"><svg width="18" height="18"><use href="#t-close"/></svg></button>
+  <figure class="tp-lightbox__fig">
+    <div class="tp-lightbox__stage" data-lightbox-stage></div>
+    <figcaption data-lightbox-cap></figcaption>
+  </figure>
+</div>
+
+<div class="tp-toasts" data-toasts aria-live="polite"></div>
+</body>
+</html>
