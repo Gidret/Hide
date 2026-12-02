@@ -1,3 +1,7 @@
+<p align="center">
+ <img width="100%" src="img/logo.png" />
+</p>
+
 # Hide — форум-блог
 
 Полноценное веб-приложение форума-блога: многостраничный фронтенд (MPA) на модульном JavaScript + SCSS, интегрированный с REST API на Go (Clean Architecture) и базой данных MySQL 8.0.
