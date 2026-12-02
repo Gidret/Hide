@@ -1,0 +1,27 @@
+import Header from './components/Header.js';
+import NotificationsPopover from './components/NotificationsPopover.js';
+import AuthRequiredModal from './components/AuthRequiredModal.js';
+import RecentlyViewed from './components/RecentlyViewed.js';
+import FeedCollections from './features/feed/FeedCollections.js';
+import FeedCategory from './features/feed/FeedCategory.js';
+import FeedSort from './features/feed/FeedSort.js';
+import SearchBox from './components/SearchBox.js';
+import FeedList from './features/feed/FeedList.js';
+import CreatePostModal from './features/post-editor/CreatePostModal.js';
+import AuthView from './pages/AuthView.js';
+import Profile from './pages/Profile.js';
+import PostPage from './pages/PostPage.js';
+
+new Header();
+new NotificationsPopover();
+new AuthRequiredModal();
+new RecentlyViewed();
+new FeedCollections();
+new FeedCategory();
+new FeedSort();
+new SearchBox();
+new FeedList();
+new CreatePostModal();
+new AuthView();
+new Profile();
+new PostPage();

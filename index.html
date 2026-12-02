@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Лента — Форум-блог</title>
-  <link rel="stylesheet" href="styles/main.css" />
-  <script type="module" defer src="javascript/main.js"></script>
+  <link rel="stylesheet" href="src/styles/main.css" />
+  <script type="module" defer src="src/js/main.js"></script>
 </head>
 <body>
   <header class="header" data-header>
@@ -63,13 +63,13 @@
                     </li>
                     <li class="header__dropdown-item">
                       <a class="header__dropdown-link" href="https://vk.com/" target="_blank" rel="noopener noreferrer">
-                        <img class="header__dropdown-avatar" src="assets/images/avatar-default.png" alt="" width="26" height="26" />
+                        <img class="header__dropdown-avatar" src="img/avatar-default.svg" alt="" width="26" height="26" />
                         <span class="header__dropdown-label">Группа ВКонтакте</span>
                       </a>
                     </li>
                     <li class="header__dropdown-item">
                       <a class="header__dropdown-link" href="https://youtube.com/" target="_blank" rel="noopener noreferrer">
-                        <img class="header__dropdown-avatar" src="assets/images/avatar-default.png" alt="" width="26" height="26" />
+                        <img class="header__dropdown-avatar" src="img/avatar-default.svg" alt="" width="26" height="26" />
                         <span class="header__dropdown-label">YouTube канал</span>
                       </a>
                     </li>
@@ -87,7 +87,7 @@
                     </li>
                     <li class="header__dropdown-item">
                       <a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer">
-                        <img class="header__dropdown-avatar" src="assets/images/avatar-default.png" alt="" width="26" height="26" />
+                        <img class="header__dropdown-avatar" src="img/avatar-default.svg" alt="" width="26" height="26" />
                         <span class="header__dropdown-label">УЛЬТА</span>
                       </a>
                     </li>
@@ -99,13 +99,13 @@
                   <ul class="header__dropdown-list">
                     <li class="header__dropdown-item">
                       <a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer">
-                        <img class="header__dropdown-avatar" src="assets/images/avatar-default.png" alt="" width="26" height="26" />
+                        <img class="header__dropdown-avatar" src="img/avatar-default.svg" alt="" width="26" height="26" />
                         <span class="header__dropdown-label">ХРОНИКИ CMOGATIREIY</span>
                       </a>
                     </li>
                     <li class="header__dropdown-item">
                       <a class="header__dropdown-link" href="https://t.me/" target="_blank" rel="noopener noreferrer">
-                        <img class="header__dropdown-avatar" src="assets/images/avatar-default.png" alt="" width="26" height="26" />
+                        <img class="header__dropdown-avatar" src="img/avatar-default.svg" alt="" width="26" height="26" />
                         <span class="header__dropdown-label">HD</span>
                       </a>
                     </li>
@@ -182,7 +182,7 @@
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
                       </span>
                       <span class="header__dropdown-label">Уведомления</span>
-                      <span class="header__dropdown-badge" data-unread-count>1</span>
+                      <span class="header__dropdown-badge" data-unread-count hidden>0</span>
                     </a>
                   </li>
                   <li class="header__dropdown-item">
@@ -235,13 +235,13 @@
                 <path d="M13.7525 10.6659C13.7006 10.6034 13.6497 10.5409 13.5997 10.4806C12.9122 9.64906 12.4963 9.14719 12.4963 6.79313C12.4963 5.57438 12.2047 4.57437 11.63 3.82437C11.2063 3.27031 10.6334 2.85 9.87845 2.53938C9.86873 2.53397 9.86006 2.52688 9.85282 2.51844C9.58126 1.60906 8.83814 1 8.00001 1C7.16189 1 6.41907 1.60906 6.14751 2.5175C6.14028 2.52565 6.13172 2.53251 6.1222 2.53781C4.36032 3.26312 3.50407 4.65469 3.50407 6.79219C3.50407 9.14719 3.08876 9.64906 2.40064 10.4797C2.35064 10.54 2.2997 10.6012 2.24782 10.665C2.11382 10.8266 2.02892 11.0232 2.00317 11.2316C1.97742 11.4399 2.01189 11.6513 2.10251 11.8406C2.29532 12.2469 2.70626 12.4991 3.17532 12.4991H12.8281C13.295 12.4991 13.7031 12.2472 13.8966 11.8428C13.9876 11.6534 14.0224 11.4419 13.9969 11.2333C13.9713 11.0247 13.8865 10.8278 13.7525 10.6659ZM8.00001 15C8.45158 14.9996 8.89464 14.8771 9.28219 14.6453C9.66973 14.4135 9.98732 14.0811 10.2013 13.6834C10.2113 13.6644 10.2163 13.643 10.2157 13.6215C10.2151 13.5999 10.2089 13.5789 10.1978 13.5604C10.1867 13.542 10.1709 13.5267 10.1522 13.5161C10.1334 13.5055 10.1122 13.5 10.0906 13.5H5.91001C5.88843 13.4999 5.86719 13.5054 5.84837 13.516C5.82955 13.5266 5.81378 13.5418 5.80261 13.5603C5.79144 13.5788 5.78524 13.5998 5.78462 13.6214C5.784 13.643 5.78898 13.6644 5.79907 13.6834C6.01299 14.0811 6.33053 14.4134 6.71801 14.6452C7.1055 14.877 7.54849 14.9996 8.00001 15Z" fill="currentColor"/>
               </svg>
             </span>
-            <span class="header__counter" data-unread-count>6</span>
+            <span class="header__counter" data-unread-count hidden>0</span>
           </button>
 
           <div class="notifications-popover" role="region" aria-label="Уведомления" data-notifications-popover>
             <div class="notifications-popover__header">
               <span class="notifications-popover__title">Уведомления</span>
-              <span class="notifications-popover__badge" data-unread-count>6</span>
+              <span class="notifications-popover__badge" data-unread-count>0</span>
             </div>
 
             <ul class="notifications-popover__list" data-notifications-list>
@@ -249,7 +249,7 @@
               <li class="notifications-popover__item is-unread">
                 <a class="notifications-popover__link" href="post.html?id=101#comment-12">
                   <span class="notifications-popover__avatar-wrap">
-                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <img class="notifications-popover__avatar" src="img/avatar-default.svg" alt="" width="34" height="34" />
                     <span class="notifications-popover__type notifications-popover__type--reply" aria-hidden="true">↩</span>
                   </span>
                   <span class="notifications-popover__content">
@@ -267,7 +267,7 @@
               <li class="notifications-popover__item is-unread">
                 <a class="notifications-popover__link" href="post.html?id=102">
                   <span class="notifications-popover__avatar-wrap">
-                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <img class="notifications-popover__avatar" src="img/avatar-default.svg" alt="" width="34" height="34" />
                     <span class="notifications-popover__type notifications-popover__type--like" aria-hidden="true">👍</span>
                   </span>
                   <span class="notifications-popover__content">
@@ -284,7 +284,7 @@
               <li class="notifications-popover__item is-unread">
                 <a class="notifications-popover__link" href="post.html?id=103">
                   <span class="notifications-popover__avatar-wrap">
-                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <img class="notifications-popover__avatar" src="img/avatar-default.svg" alt="" width="34" height="34" />
                     <span class="notifications-popover__type notifications-popover__type--repost" aria-hidden="true">🔁</span>
                   </span>
                   <span class="notifications-popover__content">
@@ -301,7 +301,7 @@
               <li class="notifications-popover__item is-unread">
                 <a class="notifications-popover__link" href="profile.html?user=7">
                   <span class="notifications-popover__avatar-wrap">
-                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <img class="notifications-popover__avatar" src="img/avatar-default.svg" alt="" width="34" height="34" />
                     <span class="notifications-popover__type notifications-popover__type--follow" aria-hidden="true">+</span>
                   </span>
                   <span class="notifications-popover__content">
@@ -318,7 +318,7 @@
               <li class="notifications-popover__item is-unread">
                 <a class="notifications-popover__link" href="post.html?id=101#comments">
                   <span class="notifications-popover__avatar-wrap">
-                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <img class="notifications-popover__avatar" src="img/avatar-default.svg" alt="" width="34" height="34" />
                     <span class="notifications-popover__type notifications-popover__type--comment" aria-hidden="true">💬</span>
                   </span>
                   <span class="notifications-popover__content">
@@ -336,7 +336,7 @@
               <li class="notifications-popover__item is-unread">
                 <a class="notifications-popover__link" href="post.html?id=104">
                   <span class="notifications-popover__avatar-wrap">
-                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <img class="notifications-popover__avatar" src="img/avatar-default.svg" alt="" width="34" height="34" />
                     <span class="notifications-popover__type notifications-popover__type--mention" aria-hidden="true">@</span>
                   </span>
                   <span class="notifications-popover__content">
@@ -354,7 +354,7 @@
               <li class="notifications-popover__item">
                 <a class="notifications-popover__link" href="post.html?id=99">
                   <span class="notifications-popover__avatar-wrap">
-                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <img class="notifications-popover__avatar" src="img/avatar-default.svg" alt="" width="34" height="34" />
                     <span class="notifications-popover__type notifications-popover__type--like" aria-hidden="true">👍</span>
                   </span>
                   <span class="notifications-popover__content">
@@ -369,7 +369,7 @@
               <li class="notifications-popover__item">
                 <a class="notifications-popover__link" href="post.html?id=98#comment-4">
                   <span class="notifications-popover__avatar-wrap">
-                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <img class="notifications-popover__avatar" src="img/avatar-default.svg" alt="" width="34" height="34" />
                     <span class="notifications-popover__type notifications-popover__type--reply" aria-hidden="true">↩</span>
                   </span>
                   <span class="notifications-popover__content">
@@ -385,7 +385,7 @@
               <li class="notifications-popover__item">
                 <a class="notifications-popover__link" href="profile.html?user=14">
                   <span class="notifications-popover__avatar-wrap">
-                    <img class="notifications-popover__avatar" src="assets/images/avatar-default.png" alt="" width="34" height="34" />
+                    <img class="notifications-popover__avatar" src="img/avatar-default.svg" alt="" width="34" height="34" />
                     <span class="notifications-popover__type notifications-popover__type--follow" aria-hidden="true">+</span>
                   </span>
                   <span class="notifications-popover__content">
@@ -412,10 +412,10 @@
         </div>
 
         <div class="header__auth-buttons">
-          <a class="header__auth-btn header__auth-btn--login" href="auth.html" data-open-auth="login">
+          <a class="header__auth-btn header__auth-btn--login" href="auth.html?mode=login" data-open-auth="login">
             Войти
           </a>
-          <a class="header__auth-btn header__auth-btn--register" href="auth.html" data-open-auth="register">
+          <a class="header__auth-btn header__auth-btn--register" href="auth.html?mode=register" data-open-auth="register">
             Регистрация
           </a>
         </div>
@@ -851,198 +851,7 @@
             </div>
           </div>
 
-        <div class="feed__list" data-feed-list>
-  <article class="post-card" data-post-id="101" data-author-id="7" data-following="false">
-    <div class="post-card__header">
-      <div class="post-card__author">
-        <a class="post-card__author-link" href="profile.html?user=7">
-          <img class="post-card__avatar" src="assets/images/avatar-default.png" alt="Аватар пользователя mrlarp" width="22" height="22" />
-          <span class="post-card__username">mrlarp</span>
-        </a>
-        <span class="post-card__topic">Разработка</span>
-      </div>
-      <div class="post-card__meta">
-        <time class="post-card__date" datetime="2026-11-27T16:40:00Z">27.11.2026 (поднята 27.11.2026)</time>
-      </div>
-    </div>
-    <div class="post-card__body">
-      <h2 class="post-card__title">
-        <a class="post-card__title-link" href="post.html?id=101">Как устроена архитектура форума и мини-блога</a>
-      </h2>
-      <p class="post-card__excerpt">Краткий обзор разделов ленты, карточек публикаций, системы уведомлений и личного кабинета пользователя.</p>
-      <details class="post-card__spoiler">
-        <summary class="post-card__spoiler-summary">Спойлер / детали</summary>
-        <div class="post-card__spoiler-content">Дополнительные технические заметки и ссылки по разделу.</div>
-      </details>
-      <button class="post-card__expand" type="button" data-post-expand>Нажмите, чтобы раскрыть...</button>
-    </div>
-    <div class="post-card__footer">
-      <div class="post-card__actions">
-  <button class="post-card__action" type="button" data-action="like" aria-pressed="false">
-    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M4.46 21.0795C3.86 21.0795 3.56 21.0795 3.3 21.0095C2.95607 20.9197 2.64228 20.7399 2.39094 20.4885C2.13959 20.2372 1.95978 19.9234 1.87 19.5795C1.81 19.3395 1.81 19.0295 1.81 18.4295V12.8795C1.81 12.2795 1.81 11.9695 1.87 11.7195C1.95978 11.3755 2.13959 11.0618 2.39094 10.8104C2.64228 10.5591 2.95607 10.3793 3.3 10.2895C3.55 10.2295 3.85 10.2295 4.46 10.2295L4.75 10.2395C4.8349 10.2633 4.91199 10.3091 4.97346 10.3724C5.03493 10.4356 5.07858 10.5139 5.1 10.5995C5.11333 10.6528 5.12 10.7495 5.12 10.8895V20.4195C5.12 20.5528 5.11333 20.6495 5.1 20.7095C5.07705 20.7932 5.03271 20.8695 4.97135 20.9308C4.90998 20.9922 4.8337 21.0365 4.75 21.0595C4.68 21.0795 4.61 21.0795 4.45 21.0795M13.45 21.0695H9.92C8.97 21.0695 8.5 21.0695 8.21 20.7895C7.91 20.4895 7.91 20.0195 7.91 19.0795V10.9295C7.91 10.3995 7.91 10.1295 7.97 9.88947C8.03 9.64947 8.17 9.38947 8.45 8.85947C8.8 8.18947 9.23 7.29947 9.43 6.56947C9.59 6.03947 9.66 5.45947 9.69 4.91947C9.74 3.89947 9.77 3.38947 10.1 3.11947C10.43 2.82947 10.81 2.87947 11.57 2.96947C12.45 3.06947 13.4 3.37947 13.87 4.16947C14.4 5.06947 14.42 6.36947 14.27 7.53947C14.1 8.91947 14.02 9.60947 14.32 9.93947C14.62 10.2695 15.23 10.2795 16.47 10.2795H17.27C20.06 10.2795 21.45 10.2795 22.04 11.1895C22.63 12.1095 22.06 13.3795 20.92 15.9195L20.73 16.3395C19.71 18.6395 19.19 19.7795 18.2 20.4195C17.21 21.0595 15.96 21.0695 13.45 21.0695Z" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    <span class="post-card__action-count" data-likes-count>24</span>
-  </button>
-
-  <button class="post-card__action" type="button" data-action="comment" aria-label="Открыть комментарии">
-    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M14 19C17.771 19 19.657 19 20.828 17.828C21.999 16.656 22 14.771 22 11C22 7.229 22 5.343 20.828 4.172C19.656 3.001 17.771 3 14 3H10C6.229 3 4.343 3 3.172 4.172C2.001 5.344 2 7.229 2 11C2 14.771 2 16.657 3.172 17.828C3.825 18.482 4.7 18.771 6 18.898" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M14 19C12.764 19 11.402 19.5 10.159 20.145C8.161 21.182 7.162 21.701 6.67 21.37C6.178 21.039 6.271 20.015 6.458 17.966L6.5 17.5" stroke-width="2" stroke="currentColor" stroke-linecap="round"/>
-    </svg>
-    <span class="post-card__action-count" data-comments-count>8</span>
-  </button>
-
-  <button class="post-card__action" type="button" data-action="repost" aria-pressed="false">
-    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M8 18.5H12.5C15.787 18.5 17.431 18.5 18.538 17.592C18.7407 17.4253 18.9253 17.2407 19.092 17.038C20 15.93 20 14.288 20 11M16 5.5H11.5C8.213 5.5 6.569 5.5 5.462 6.408C5.25965 6.57409 5.07409 6.75965 4.908 6.962C4 8.07 4 9.712 4 13" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M13.5 2C13.5 2 17 4.578 17 5.5C17 6.422 13.5 9 13.5 9M10.5 15C10.5 15 7 17.578 7 18.5C7 19.422 10.5 22 10.5 22" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    <span class="post-card__action-count" data-reposts-count>34</span>
-  </button>
-</div>
-      <div class="post-card__stats">
-        <span class="post-card__views" data-views-count>410 просмотров</span>
-      </div>
-    </div>
-    <div class="post-card__comment-preview">
-      <img class="post-card__comment-preview-avatar" src="assets/images/avatar-default.png" alt="" width="24" height="24" />
-      <div class="post-card__comment-preview-content">
-        <div class="post-card__comment-preview-head">
-          <span class="post-card__comment-preview-author">user_dev33c</span>
-          <span class="post-card__comment-preview-time">2 ч. назад</span>
-        </div>
-        <p class="post-card__comment-preview-text">Отличная база, дальше удобно навешивать API.</p>
-      </div>
-    </div>
-  </article>
-
-  <article class="post-card" data-post-id="102" data-author-id="12" data-following="false">
-    <div class="post-card__header">
-      <div class="post-card__author">
-        <a class="post-card__author-link" href="profile.html?user=12">
-          <img class="post-card__avatar" src="assets/images/avatar-default.png" alt="Аватар пользователя aimlock_228" width="22" height="22" />
-          <span class="post-card__username">aimlock_228</span>
-        </a>
-        <span class="post-card__topic">Counter-Strike 2</span>
-      </div>
-      <div class="post-card__meta">
-        <time class="post-card__date" datetime="2026-11-29T10:15:00Z">29.11.2026</time>
-      </div>
-    </div>
-    <div class="post-card__body">
-      <h2 class="post-card__title">
-        <a class="post-card__title-link" href="post.html?id=102">Гайд по Counter-Strike 2: раскладки и тактики</a>
-      </h2>
-      <p class="post-card__excerpt">Свежий разбор смоков на Mirage и Anubis, тайминги пиков и экономика пистолетных раундов после патча.</p>
-      <button class="post-card__expand" type="button" data-post-expand>Нажмите, чтобы раскрыть...</button>
-    </div>
-    <div class="post-card__footer">
-      <div class="post-card__actions">
-  <button class="post-card__action" type="button" data-action="like" aria-pressed="false" data-auth-required="like">
-    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M4.46 21.0795C3.86 21.0795 3.56 21.0795 3.3 21.0095C2.95607 20.9197 2.64228 20.7399 2.39094 20.4885C2.13959 20.2372 1.95978 19.9234 1.87 19.5795C1.81 19.3395 1.81 19.0295 1.81 18.4295V12.8795C1.81 12.2795 1.81 11.9695 1.87 11.7195C1.95978 11.3755 2.13959 11.0618 2.39094 10.8104C2.64228 10.5591 2.95607 10.3793 3.3 10.2895C3.55 10.2295 3.85 10.2295 4.46 10.2295L4.75 10.2395C4.8349 10.2633 4.91199 10.3091 4.97346 10.3724C5.03493 10.4356 5.07858 10.5139 5.1 10.5995C5.11333 10.6528 5.12 10.7495 5.12 10.8895V20.4195C5.12 20.5528 5.11333 20.6495 5.1 20.7095C5.07705 20.7932 5.03271 20.8695 4.97135 20.9308C4.90998 20.9922 4.8337 21.0365 4.75 21.0595C4.68 21.0795 4.61 21.0795 4.45 21.0795M13.45 21.0695H9.92C8.97 21.0695 8.5 21.0695 8.21 20.7895C7.91 20.4895 7.91 20.0195 7.91 19.0795V10.9295C7.91 10.3995 7.91 10.1295 7.97 9.88947C8.03 9.64947 8.17 9.38947 8.45 8.85947C8.8 8.18947 9.23 7.29947 9.43 6.56947C9.59 6.03947 9.66 5.45947 9.69 4.91947C9.74 3.89947 9.77 3.38947 10.1 3.11947C10.43 2.82947 10.81 2.87947 11.57 2.96947C12.45 3.06947 13.4 3.37947 13.87 4.16947C14.4 5.06947 14.42 6.36947 14.27 7.53947C14.1 8.91947 14.02 9.60947 14.32 9.93947C14.62 10.2695 15.23 10.2795 16.47 10.2795H17.27C20.06 10.2795 21.45 10.2795 22.04 11.1895C22.63 12.1095 22.06 13.3795 20.92 15.9195L20.73 16.3395C19.71 18.6395 19.19 19.7795 18.2 20.4195C17.21 21.0595 15.96 21.0695 13.45 21.0695Z" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    <span class="post-card__action-count" data-likes-count>24</span>
-  </button>
-
-  <button class="post-card__action" type="button" data-action="comment" aria-label="Открыть комментарии">
-    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M14 19C17.771 19 19.657 19 20.828 17.828C21.999 16.656 22 14.771 22 11C22 7.229 22 5.343 20.828 4.172C19.656 3.001 17.771 3 14 3H10C6.229 3 4.343 3 3.172 4.172C2.001 5.344 2 7.229 2 11C2 14.771 2 16.657 3.172 17.828C3.825 18.482 4.7 18.771 6 18.898" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M14 19C12.764 19 11.402 19.5 10.159 20.145C8.161 21.182 7.162 21.701 6.67 21.37C6.178 21.039 6.271 20.015 6.458 17.966L6.5 17.5" stroke-width="2" stroke="currentColor" stroke-linecap="round"/>
-    </svg>
-    <span class="post-card__action-count" data-comments-count>8</span>
-  </button>
-
-  <button class="post-card__action" type="button" data-action="repost" aria-pressed="false">
-    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M8 18.5H12.5C15.787 18.5 17.431 18.5 18.538 17.592C18.7407 17.4253 18.9253 17.2407 19.092 17.038C20 15.93 20 14.288 20 11M16 5.5H11.5C8.213 5.5 6.569 5.5 5.462 6.408C5.25965 6.57409 5.07409 6.75965 4.908 6.962C4 8.07 4 9.712 4 13" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M13.5 2C13.5 2 17 4.578 17 5.5C17 6.422 13.5 9 13.5 9M10.5 15C10.5 15 7 17.578 7 18.5C7 19.422 10.5 22 10.5 22" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    <span class="post-card__action-count" data-reposts-count>34</span>
-  </button>
-</div>
-      <div class="post-card__stats">
-        <span class="post-card__views" data-views-count>96 просмотров</span>
-      </div>
-    </div>
-    <div class="post-card__comment-preview">
-      <img class="post-card__comment-preview-avatar" src="assets/images/avatar-default.png" alt="" width="24" height="24" />
-      <div class="post-card__comment-preview-content">
-        <div class="post-card__comment-preview-head">
-          <span class="post-card__comment-preview-author">s1mple_fan</span>
-          <span class="post-card__comment-preview-time">40 мин. назад</span>
-        </div>
-        <p class="post-card__comment-preview-text">Раскладки топ, добавил в закладки.</p>
-      </div>
-    </div>
-  </article>
-
-  <article class="post-card" data-post-id="103" data-author-id="3" data-following="false">
-    <div class="post-card__header">
-      <div class="post-card__author">
-        <a class="post-card__author-link" href="profile.html?user=3">
-          <img class="post-card__avatar" src="assets/images/avatar-default.png" alt="Аватар пользователя skintrader" width="22" height="22" />
-          <span class="post-card__username">skintrader</span>
-        </a>
-        <span class="post-card__topic">Торговля</span>
-      </div>
-      <div class="post-card__meta">
-        <time class="post-card__date" datetime="2026-11-22T09:00:00Z">22.11.2026</time>
-      </div>
-    </div>
-    <div class="post-card__body">
-      <h2 class="post-card__title">
-        <a class="post-card__title-link" href="post.html?id=103">Торговля скинами — как не попасть на скам</a>
-      </h2>
-      <p class="post-card__excerpt">Проверка гаранта, красные флаги в переписке и безопасные сделки через посредников форума.</p>
-      <details class="post-card__spoiler">
-        <summary class="post-card__spoiler-summary">Спойлер / чек-лист</summary>
-        <div class="post-card__spoiler-content">Никогда не переходи в «личный Telegram гаранта» — сверяй ID на форуме.</div>
-      </details>
-      <button class="post-card__expand" type="button" data-post-expand>Нажмите, чтобы раскрыть...</button>
-    </div>
-    <div class="post-card__footer">
-      <div class="post-card__actions">
-  <button class="post-card__action" type="button" data-action="like" aria-pressed="false">
-    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M4.46 21.0795C3.86 21.0795 3.56 21.0795 3.3 21.0095C2.95607 20.9197 2.64228 20.7399 2.39094 20.4885C2.13959 20.2372 1.95978 19.9234 1.87 19.5795C1.81 19.3395 1.81 19.0295 1.81 18.4295V12.8795C1.81 12.2795 1.81 11.9695 1.87 11.7195C1.95978 11.3755 2.13959 11.0618 2.39094 10.8104C2.64228 10.5591 2.95607 10.3793 3.3 10.2895C3.55 10.2295 3.85 10.2295 4.46 10.2295L4.75 10.2395C4.8349 10.2633 4.91199 10.3091 4.97346 10.3724C5.03493 10.4356 5.07858 10.5139 5.1 10.5995C5.11333 10.6528 5.12 10.7495 5.12 10.8895V20.4195C5.12 20.5528 5.11333 20.6495 5.1 20.7095C5.07705 20.7932 5.03271 20.8695 4.97135 20.9308C4.90998 20.9922 4.8337 21.0365 4.75 21.0595C4.68 21.0795 4.61 21.0795 4.45 21.0795M13.45 21.0695H9.92C8.97 21.0695 8.5 21.0695 8.21 20.7895C7.91 20.4895 7.91 20.0195 7.91 19.0795V10.9295C7.91 10.3995 7.91 10.1295 7.97 9.88947C8.03 9.64947 8.17 9.38947 8.45 8.85947C8.8 8.18947 9.23 7.29947 9.43 6.56947C9.59 6.03947 9.66 5.45947 9.69 4.91947C9.74 3.89947 9.77 3.38947 10.1 3.11947C10.43 2.82947 10.81 2.87947 11.57 2.96947C12.45 3.06947 13.4 3.37947 13.87 4.16947C14.4 5.06947 14.42 6.36947 14.27 7.53947C14.1 8.91947 14.02 9.60947 14.32 9.93947C14.62 10.2695 15.23 10.2795 16.47 10.2795H17.27C20.06 10.2795 21.45 10.2795 22.04 11.1895C22.63 12.1095 22.06 13.3795 20.92 15.9195L20.73 16.3395C19.71 18.6395 19.19 19.7795 18.2 20.4195C17.21 21.0595 15.96 21.0695 13.45 21.0695Z" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    <span class="post-card__action-count" data-likes-count>24</span>
-  </button>
-
-  <button class="post-card__action" type="button" data-action="comment" aria-label="Открыть комментарии">
-    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M14 19C17.771 19 19.657 19 20.828 17.828C21.999 16.656 22 14.771 22 11C22 7.229 22 5.343 20.828 4.172C19.656 3.001 17.771 3 14 3H10C6.229 3 4.343 3 3.172 4.172C2.001 5.344 2 7.229 2 11C2 14.771 2 16.657 3.172 17.828C3.825 18.482 4.7 18.771 6 18.898" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M14 19C12.764 19 11.402 19.5 10.159 20.145C8.161 21.182 7.162 21.701 6.67 21.37C6.178 21.039 6.271 20.015 6.458 17.966L6.5 17.5" stroke-width="2" stroke="currentColor" stroke-linecap="round"/>
-    </svg>
-    <span class="post-card__action-count" data-comments-count>8</span>
-  </button>
-
-  <button class="post-card__action" type="button" data-action="repost" aria-pressed="false">
-    <svg class="post-card__action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M8 18.5H12.5C15.787 18.5 17.431 18.5 18.538 17.592C18.7407 17.4253 18.9253 17.2407 19.092 17.038C20 15.93 20 14.288 20 11M16 5.5H11.5C8.213 5.5 6.569 5.5 5.462 6.408C5.25965 6.57409 5.07409 6.75965 4.908 6.962C4 8.07 4 9.712 4 13" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M13.5 2C13.5 2 17 4.578 17 5.5C17 6.422 13.5 9 13.5 9M10.5 15C10.5 15 7 17.578 7 18.5C7 19.422 10.5 22 10.5 22" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    <span class="post-card__action-count" data-reposts-count>34</span>
-  </button>
-</div>
-      <div class="post-card__stats">
-        <span class="post-card__views" data-views-count>2 410 просмотров</span>
-      </div>
-    </div>
-    <div class="post-card__comment-preview">
-      <img class="post-card__comment-preview-avatar" src="assets/images/avatar-default.png" alt="" width="24" height="24" />
-      <div class="post-card__comment-preview-content">
-        <div class="post-card__comment-preview-head">
-          <span class="post-card__comment-preview-author">trade_guru</span>
-          <span class="post-card__comment-preview-time">5 ч. назад</span>
-        </div>
-        <p class="post-card__comment-preview-text">Гарант с форума — единственный нормальный вариант.</p>
-      </div>
-    </div>
-  </article>
-</div>
+        <div class="feed__list" data-feed-list></div>
         
         <p class="feed__empty" hidden data-feed-empty>По вашему запросу ничего не найдено.</p>
 
@@ -1052,109 +861,6 @@
       </section>
     </div>
   </main>
-
-  <!-- Модальное окно: пользователь не вошёл в аккаунт -->
-  <div class="modal" id="modal-auth-required" hidden data-modal="auth-required">
-    <div class="modal__backdrop" data-close-modal></div>
-    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="auth-required-title">
-      <button class="modal__close" type="button" aria-label="Закрыть окно" data-close-modal>×</button>
-      <h2 class="modal__title" id="auth-required-title">Вы не вошли в аккаунт</h2>
-      <p class="modal__description">
-        Читать статьи можно без аккаунта, но ставить лайки, делать репосты и оставлять комментарии доступно только после входа.
-      </p>
-      <div class="modal__actions">
-        <a class="button button--primary" href="auth.html">Войти в аккаунт</a>
-        <a class="button button--secondary" href="auth.html">Зарегистрироваться</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Модальное окно: создание новой статьи -->
-  <div class="modal" id="modal-create-post" hidden data-modal="create-post">
-    <div class="modal__backdrop" data-close-modal></div>
-    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="create-post-title">
-      <button class="modal__close" type="button" aria-label="Закрыть окно" data-close-modal>×</button>
-      <h2 class="modal__title" id="create-post-title">Новая статья</h2>
-
-      <form class="post-form" data-create-post-form>
-        <div class="post-form__field">
-          <label class="post-form__label" for="post-title">Заголовок статьи</label>
-          <input
-            class="post-form__input"
-            id="post-title"
-            type="text"
-            name="title"
-            required
-            placeholder="Введите заголовок"
-          />
-        </div>
-
-        <div class="post-form__field">
-          <label class="post-form__label" for="post-topic-select">Тема статьи</label>
-          <select class="post-form__select" id="post-topic-select" name="topic" required data-topic-select>
-            <option value="" selected disabled>Выберите тему</option>
-            <option value="Халява">Халява</option>
-            <option value="Торговля">Торговля</option>
-            <option value="Работа и услуги">Работа и услуги</option>
-            <option value="Арбитраж">Арбитраж</option>
-            <option value="Тематические вопросы">Тематические вопросы</option>
-            <option value="Спроси у Claude Opus">Спроси у Claude Opus</option>
-            <option value="Статьи">Статьи</option>
-            <option value="Софт">Софт</option>
-            <option value="PUBG">PUBG</option>
-            <option value="Counter-Strike 2">Counter-Strike 2</option>
-            <option value="Dota 2">Dota 2</option>
-            <option value="Overwatch">Overwatch</option>
-            <option value="Fortnite">Fortnite</option>
-            <option value="Valorant">Valorant</option>
-            <option value="GTA">GTA</option>
-            <option value="World of Tanks">World of Tanks</option>
-            <option value="miHoYo">miHoYo</option>
-            <option value="Deadlock">Deadlock</option>
-            <option value="Survival игры">Survival игры</option>
-            <option value="Остальные игры">Остальные игры</option>
-            <option value="Оффтопик">Оффтопик</option>
-            <option value="Компьютеры">Компьютеры</option>
-            <option value="Телефоны">Телефоны</option>
-            <option value="Веб-разработка">Веб-разработка</option>
-            <option value="Программирование">Программирование</option>
-            <option value="Графика">Графика</option>
-            <option value="Жизнь форума">Жизнь форума</option>
-            <option value="Тестовый раздел">Тестовый раздел</option>
-            <option value="__custom__">Своя тема...</option>
-          </select>
-        </div>
-
-        <div class="post-form__field" hidden data-custom-topic-field>
-          <label class="post-form__label" for="post-custom-topic">Название своей темы</label>
-          <input
-            class="post-form__input"
-            id="post-custom-topic"
-            type="text"
-            name="customTopic"
-            placeholder="Укажите тему"
-          />
-        </div>
-
-        <div class="post-form__field">
-          <label class="post-form__label" for="post-content">Текст статьи</label>
-          <textarea
-            class="post-form__textarea"
-            id="post-content"
-            name="content"
-            rows="6"
-            required
-            placeholder="Напишите содержание статьи..."
-          ></textarea>
-        </div>
-
-        <div class="post-form__actions">
-          <button class="button button--primary" type="submit">Опубликовать</button>
-          <button class="button button--secondary" type="button" data-close-modal>Отмена</button>
-        </div>
-      </form>
-    </div>
-  </div>
 
   <!-- Модалка создания статьи: шаг 1 (выбор раздела) и шаг 2 (форма) -->
   <div class="create-post-modal" id="create-post-modal" data-create-post-modal hidden>
@@ -1454,50 +1160,6 @@
 <!-- Textarea редактора -->
 <textarea class="article-editor__textarea" data-editor-textarea placeholder="Напишите содержание статьи..."></textarea>
 
-<!-- Emoji Picker -->
-<div class="emoji-picker" data-emoji-picker hidden>
-  <div class="emoji-picker__grid">
-    <button type="button" class="emoji-picker__btn" data-emoji="😀">😀</button>
-    <button type="button" class="emoji-picker__btn" data-emoji="😂">😂</button>
-    <button type="button" class="emoji-picker__btn" data-emoji="😍">😍</button>
-    <button type="button" class="emoji-picker__btn" data-emoji="🤔">🤔</button>
-    <button type="button" class="emoji-picker__btn" data-emoji="😎">😎</button>
-    <button type="button" class="emoji-picker__btn" data-emoji="😢">😢</button>
-    <button type="button" class="emoji-picker__btn" data-emoji="😡">😡</button>
-    <button type="button" class="emoji-picker__btn" data-emoji="👍">👍</button>
-    <button type="button" class="emoji-picker__btn" data-emoji="👎">👎</button>
-    <button type="button" class="emoji-picker__btn" data-emoji="❤️">❤️</button>
-    <button type="button" class="emoji-picker__btn" data-emoji="🔥">🔥</button>
-    <button type="button" class="emoji-picker__btn" data-emoji="✨">✨</button>
-    <!-- Добавь больше эмодзи по необходимости -->
-  </div>
-</div>
-
-<!-- Color Picker -->
-<div class="color-picker" data-color-picker hidden>
-  <input type="color" class="color-picker__input" data-color-input value="#228e5d">
-  <div class="color-picker__presets">
-    <button type="button" class="color-picker__preset" data-color="#ff0000" style="background: #ff0000"></button>
-    <button type="button" class="color-picker__preset" data-color="#00ff00" style="background: #00ff00"></button>
-    <button type="button" class="color-picker__preset" data-color="#0000ff" style="background: #0000ff"></button>
-    <button type="button" class="color-picker__preset" data-color="#ffff00" style="background: #ffff00"></button>
-    <button type="button" class="color-picker__preset" data-color="#ff00ff" style="background: #ff00ff"></button>
-    <button type="button" class="color-picker__preset" data-color="#00ffff" style="background: #00ffff"></button>
-  </div>
-</div>
-
-<!-- Size Selector -->
-<div class="size-selector" data-size-selector hidden>
-  <button type="button" class="size-selector__btn" data-size="12">12px</button>
-  <button type="button" class="size-selector__btn" data-size="14">14px</button>
-  <button type="button" class="size-selector__btn" data-size="16">16px</button>
-  <button type="button" class="size-selector__btn" data-size="18">18px</button>
-  <button type="button" class="size-selector__btn" data-size="20">20px</button>
-  <button type="button" class="size-selector__btn" data-size="24">24px</button>
-  <button type="button" class="size-selector__btn" data-size="28">28px</button>
-  <button type="button" class="size-selector__btn" data-size="32">32px</button>
-</div>
-
           <div class="article-composer__field">
             <label class="article-composer__label" for="article-tags-input">Метки:</label>
             <p class="article-composer__hint">Несколько меток могут быть разделены запятыми</p>
@@ -1531,23 +1193,23 @@
           <div class="article-composer__settings">
             <div class="article-composer__settings-title">Настройки:</div>
             <label class="article-composer__check">
-              <input type="checkbox" />
+              <input type="checkbox" data-setting="no-notify" />
               <span>Не оповещать подписчиков о создании темы</span>
             </label>
             <label class="article-composer__check">
-              <input type="checkbox" />
+              <input type="checkbox" data-setting="hide-contacts" />
               <span>Скрывать контакты в теме</span>
             </label>
             <label class="article-composer__check">
-              <input type="checkbox" checked />
+              <input type="checkbox" data-setting="allow-personal" checked />
               <span>Разрешить просить "Личный" (если есть "хайд" в теме)</span>
             </label>
             <label class="article-composer__check">
-              <input type="checkbox" checked />
+              <input type="checkbox" data-setting="subscribe" checked />
               <span>Подписаться на тему...</span>
             </label>
             <label class="article-composer__check">
-              <input type="checkbox" />
+              <input type="checkbox" data-setting="email-notify" />
               <span>и получать уведомления на электронную почту</span>
             </label>
           </div>
@@ -1610,11 +1272,11 @@
     </ul>
 
     <div class="auth-required-modal__actions">
-      <a class="auth-required-modal__btn auth-required-modal__btn--primary" href="auth.html" data-auth-required-primary>
+      <a class="auth-required-modal__btn auth-required-modal__btn--primary" href="auth.html?mode=register" data-auth-required-primary>
         Зарегистрироваться
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
-      <a class="auth-required-modal__btn auth-required-modal__btn--ghost" href="auth.html">
+      <a class="auth-required-modal__btn auth-required-modal__btn--ghost" href="auth.html?mode=login">
         Уже есть аккаунт? Войти
       </a>
     </div>

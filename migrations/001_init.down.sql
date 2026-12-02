@@ -1,0 +1,16 @@
+DROP TABLE IF EXISTS reports;
+DROP TABLE IF EXISTS personal_requests;
+DROP TABLE IF EXISTS notifications;
+DROP TABLE IF EXISTS thread_subscriptions;
+DROP TABLE IF EXISTS subscriptions;
+DROP TABLE IF EXISTS recent_views;
+DROP TABLE IF EXISTS thread_views;
+DROP TABLE IF EXISTS bookmarks;
+DROP TABLE IF EXISTS thread_reposts;
+DROP TABLE IF EXISTS thread_likes;
+DROP TABLE IF EXISTS comment_likes;
+DROP TABLE IF EXISTS comments;
+DROP TABLE IF EXISTS thread_tags;
+DROP TABLE IF EXISTS threads;
+DROP TABLE IF EXISTS categories;
+DROP TABLE IF EXISTS users;

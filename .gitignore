@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Go build & test artifacts
+/bin/
+/api
+*.exe
+*.test
+coverage.out
+
+# Node dependencies
+node_modules/
+npm-debug.log*
+
+# User uploads
+uploads/*
+!uploads/.gitkeep
+
+# Logs & OS / IDE files
+*.log
+.DS_Store
+.vscode/
+.idea/

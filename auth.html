@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Вход и регистрация</title>
-  <link rel="stylesheet" href="styles/main.css" />
-  <script type="module" defer src="javascript/main.js"></script>
+  <link rel="stylesheet" href="src/styles/main.css" />
+  <script type="module" defer src="src/js/main.js"></script>
 </head>
 <body class="auth-page">
   <!-- Мерцающие зелёные огни на фоне -->
@@ -26,19 +26,19 @@
           </p>
         </header>
 
-        <form href="profile.html" class="auth-form" novalidate>
+        <form class="auth-form auth-form--login" novalidate>
           <label class="auth-field">
             <input
               class="auth-field__input"
-              type="email"
+              type="text"
               name="email"
-              placeholder="Электронная почта"
-              autocomplete="email"
+              placeholder="Email или никнейм"
+              autocomplete="username"
               required
             />
           </label>
 
-          <label class="auth-field">
+          <label class="auth-field auth-field--password">
             <input
               class="auth-field__input"
               type="password"
@@ -47,6 +47,9 @@
               autocomplete="current-password"
               required
             />
+            <button class="auth-field__toggle" type="button" data-toggle-password aria-label="Показать пароль" aria-pressed="false">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.8-6 10-6 10 6 10 6-3.8 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.8"/></svg>
+            </button>
           </label>
 
           <label class="auth-checkbox">
@@ -54,6 +57,8 @@
             <span class="auth-checkbox__box" aria-hidden="true"></span>
             <span class="auth-checkbox__label">Запомнить меня</span>
           </label>
+
+          <p class="auth-form__error" data-auth-error role="alert" hidden></p>
 
           <button class="auth-submit" type="submit">
             <span>Войти</span>
@@ -79,7 +84,7 @@
           </p>
         </header>
 
-        <form href="profile.html" class="auth-form" novalidate>
+        <form class="auth-form auth-form--register" novalidate>
           <label class="auth-field">
             <input
               class="auth-field__input"
@@ -102,7 +107,7 @@
             />
           </label>
 
-          <label class="auth-field">
+          <label class="auth-field auth-field--password">
             <input
               class="auth-field__input"
               type="password"
@@ -111,9 +116,12 @@
               autocomplete="new-password"
               required
             />
+            <button class="auth-field__toggle" type="button" data-toggle-password aria-label="Показать пароль" aria-pressed="false">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.8-6 10-6 10 6 10 6-3.8 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.8"/></svg>
+            </button>
           </label>
 
-          <label class="auth-field">
+          <label class="auth-field auth-field--password">
             <input
               class="auth-field__input"
               type="password"
@@ -122,6 +130,9 @@
               autocomplete="new-password"
               required
             />
+            <button class="auth-field__toggle" type="button" data-toggle-password aria-label="Показать пароль" aria-pressed="false">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.8-6 10-6 10 6 10 6-3.8 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.8"/></svg>
+            </button>
           </label>
 
           <label class="auth-checkbox">
@@ -129,6 +140,8 @@
             <span class="auth-checkbox__box" aria-hidden="true"></span>
             <span class="auth-checkbox__label">Получать уведомления</span>
           </label>
+
+          <p class="auth-form__error" data-auth-error role="alert" hidden></p>
 
           <button class="auth-submit" type="submit">
             <span>Зарегистрироваться</span>

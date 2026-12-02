@@ -4,9 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Оцените мой сайт-визитку — Форум-блог</title>
-<link rel="stylesheet" href="styles/main.css" />
-<script type="module" defer src="javascript/PostPage.js"></script>
-<script type="module" defer src="javascript/main.js"></script>
+<link rel="stylesheet" href="src/styles/main.css" />
+<script type="module" defer src="src/js/main.js"></script>
 </head>
 <body class="post-page-body">
 
@@ -84,7 +83,7 @@
               <li class="header__dropdown-item"><a class="header__dropdown-link" href="users.html"><span class="header__dropdown-label">Пользователи</span></a></li>
               <li class="header__dropdown-item"><a class="header__dropdown-link" href="banned.html"><span class="header__dropdown-label">Заблокированные</span></a></li>
               <li class="header__dropdown-item"><a class="header__dropdown-link" href="ads.html"><span class="header__dropdown-label">Реклама</span></a></li>
-              <li class="header__dropdown-item"><a class="header__dropdown-link" href="notifications.html"><span class="header__dropdown-label">Уведомления</span><span class="header__dropdown-badge">6</span></a></li>
+              <li class="header__dropdown-item"><a class="header__dropdown-link" href="notifications.html"><span class="header__dropdown-label">Уведомления</span><span class="header__dropdown-badge" data-unread-count hidden>0</span></a></li>
               <li class="header__dropdown-item"><a class="header__dropdown-link" href="index.html#create-post"><span class="header__dropdown-label">Создать статью</span></a></li>
             </ul>
           </li>
@@ -102,12 +101,12 @@
       <div class="header__notifications" data-notifications>
         <button class="header__icon-btn header__icon-btn--notifications" type="button" data-notifications-trigger aria-expanded="false" aria-label="Уведомления">
           <span class="header__icon" aria-hidden="true"><svg width="24" height="24"><use href="#t-bell"/></svg></span>
-          <span class="header__counter">6</span>
+          <span class="header__counter" data-unread-count hidden>0</span>
         </button>
         <div class="notifications-popover" data-notifications-popover>
           <div class="notifications-popover__header">
             <span class="notifications-popover__title">Уведомления</span>
-            <span class="notifications-popover__badge">6</span>
+            <span class="notifications-popover__badge" data-unread-count>0</span>
           </div>
           <ul class="notifications-popover__list" data-notifications-list></ul>
           <div class="notifications-popover__footer">
@@ -117,8 +116,8 @@
       </div>
 
       <div class="header__auth-buttons">
-        <a class="header__auth-btn header__auth-btn--login" href="auth.html">Войти</a>
-        <a class="header__auth-btn header__auth-btn--register" href="auth.html">Регистрация</a>
+        <a class="header__auth-btn header__auth-btn--login" href="auth.html?mode=login">Войти</a>
+        <a class="header__auth-btn header__auth-btn--register" href="auth.html?mode=register">Регистрация</a>
       </div>
     </div>
   </div>
@@ -139,7 +138,18 @@
           <svg width="14" height="14"><use href="#t-gear"/></svg><span>Настройки темы</span>
         </button>
         <button class="thread-bar__btn" type="button" data-subscribe aria-pressed="false">
-          <svg width="14" height="14"><use href="#t-bookmark"/></svg><span data-subscribe-label>Подписаться на тему</span>
+          <svg width="14" height="14"><use href="#t-bell"/></svg><span data-subscribe-label>Подписаться на тему</span>
+        </button>
+        <button class="thread-bar__btn" type="button" data-bookmark-thread aria-pressed="false" title="Добавить в закладки">
+          <svg width="14" height="14"><use href="#t-bookmark"/></svg><span>В закладки</span>
+        </button>
+        <button class="thread-bar__btn" type="button" data-repost-thread aria-pressed="false" title="Сделать репост">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+          <span>Репост (<span data-repost-count>0</span>)</span>
+        </button>
+        <button class="thread-bar__btn" type="button" data-bump-thread hidden title="Поднять тему в ленте">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+          <span>Поднять</span>
         </button>
         <button class="thread-bar__btn" type="button" data-toggle-search aria-pressed="false">
           <svg width="14" height="14"><use href="#t-search"/></svg><span>Поиск</span>
